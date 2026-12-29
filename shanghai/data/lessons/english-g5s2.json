@@ -1,0 +1,289 @@
+{
+  "subject": "english",
+  "grade": 5,
+  "semester": 2,
+  "edition": "沪教版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "english-g5s2-u3-l1",
+      "unitId": "english-g5s2-u3",
+      "title": "A Visit to the Museum (Past Tense)",
+      "durationMin": 12,
+      "summary": "认识不同类型博物馆，用一般过去时（visited / saw / bought）描述难忘的参观经历。",
+      "knowledgePoints": [
+        {
+          "title": "一般过去时时间标志词",
+          "content": "出现 yesterday、last Sunday、two days ago 时，句子里的动词要用过去式。",
+          "tip": "记住规则变化加 -ed，不规则单独记。"
+        },
+        {
+          "title": "常见动词过去式",
+          "content": "visit→visited, watch→watched；不规则：go→went, see→saw, buy→bought。",
+          "tip": "疑问句借 did 后，动词变回原形。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "A Fun Day at the Science Museum",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Last Saturday, I went to the Shanghai Science and Technology Museum with my parents.",
+              "translation": "上周六，我和父母去了上海科技馆。"
+            },
+            {
+              "text": "We saw many cool robots there. One robot even played chess with me!",
+              "translation": "我们在那里看到了许多酷酷的机器人。一个机器人甚至还和我下了棋！"
+            },
+            {
+              "text": "I bought a small model plane at the gift shop. We had a wonderful day!",
+              "translation": "我在礼品店买了一个小飞机模型。我们度过了美好的一天！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s2-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "Yesterday I ______ to the insect museum and saw a giant butterfly.",
+          "speakText": "Yesterday I blank to the insect museum and saw a giant butterfly.",
+          "options": ["go", "goes", "went", "going"],
+          "answer": "went",
+          "explanation": "Yesterday 表示过去时间，动词 go 的过去式是不规则变化 went。"
+        },
+        {
+          "id": "en-g5s2-u3-l1-q2",
+          "type": "fill_blank",
+          "prompt": "What did you ______ (see) at the art museum last week?",
+          "speakText": "What did you see at the art museum last week?",
+          "answer": "see",
+          "explanation": "助动词 did 已经体现了过去时，后面的实义动词要恢复原形 see。"
+        },
+        {
+          "id": "en-g5s2-u3-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把下面的动词原形和它正确的过去式配成一对：",
+          "speakText": "Match the verbs with their past tense forms.",
+          "pairs": [
+            { "left": "go", "right": "went", "emoji": "🚶" },
+            { "left": "see", "right": "saw", "emoji": "👀" },
+            { "left": "buy", "right": "bought", "emoji": "🛍️" },
+            { "left": "have", "right": "had", "emoji": "🎉" }
+          ],
+          "answer": "matched",
+          "explanation": "go-went、see-saw、buy-bought、have-had 都是五年级高频不规则过去式。"
+        }
+      ],
+      "visualKey": "en-animals",
+      "preview": {
+        "question": "想说“我昨天去了博物馆”，动词 go 要变成什么？",
+        "visualKey": "en-animals",
+        "emoji": "🏛️",
+        "options": ["goed", "went", "goes"],
+        "hint": "go 的过去式是“变形金刚”，不能直接加 -ed 哦！",
+        "answerReveal": "go 的过去式是 went：I went to the museum yesterday."
+      },
+      "flashcards": [
+        {
+          "front": "不规则过去式速记",
+          "back": "go→went, see→saw, buy→bought, take→took。",
+          "emoji": "⏱️"
+        },
+        {
+          "front": "did 的“照妖镜”",
+          "back": "句子里只要出现 did / didn't，后面动词变回原形。",
+          "emoji": "🪞"
+        }
+      ],
+      "parentPrompt": "让孩子用 3 句英文说说上周末去过的地方：“Last weekend I went to... I saw... I had fun!”"
+    },
+    {
+      "id": "english-g5s2-u4-l1",
+      "unitId": "english-g5s2-u4",
+      "title": "Holiday Plans with be going to",
+      "durationMin": 11,
+      "summary": "掌握一般将来时 be going to / will 的用法，自信谈论周末与假期计划。",
+      "knowledgePoints": [
+        {
+          "title": "be going to 结构",
+          "content": "be going to + 动词原形表示打算或计划要做的事，be 随主语变化为 am/is/are。",
+          "tip": "I am / He is / They are going to + 动原。"
+        },
+        {
+          "title": "常用将来时间词",
+          "content": "tomorrow（明天）、next week（下周）、this summer holiday（这个暑假）。",
+          "tip": "看见 next 或 tomorrow，优先想到将来时。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Our Summer Holiday Plan",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "The summer holiday is coming! We are going to visit Beijing next month.",
+              "translation": "暑假要来了！我们打算下个月去北京旅游。"
+            },
+            {
+              "text": "First, we will climb the Great Wall and take lots of photos.",
+              "translation": "首先，我们将去爬长城并拍很多照片。"
+            },
+            {
+              "text": "Then my brother is going to try Beijing Duck. It will be an exciting trip!",
+              "translation": "然后我弟弟打算尝尝北京烤鸭。这将会是一次令人兴奋的旅行！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s2-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "Look at the plan! We ______ going to visit Suzhou this Sunday.",
+          "speakText": "We blank going to visit Suzhou this Sunday.",
+          "options": ["am", "is", "are", "be"],
+          "answer": "are",
+          "explanation": "主语 We 是复数第一人称，搭配的 be 动词是 are。"
+        },
+        {
+          "id": "en-g5s2-u4-l1-q2",
+          "type": "true_false",
+          "prompt": "“She is going to reads books tomorrow.” 这个英语句子完全正确。",
+          "speakText": "True or false: She is going to reads books tomorrow is correct.",
+          "options": ["正确", "错误"],
+          "answer": "错误",
+          "explanation": "be going to 后面必须接动词原形，应该把 reads 改为 read。"
+        },
+        {
+          "id": "en-g5s2-u4-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把单词排成正确的将来时句子“我打算明天踢足球”：",
+          "speakText": "Put the words in order: I am going to play football tomorrow.",
+          "items": ["tomorrow.", "play football", "going to", "I am"],
+          "correctOrder": ["I am", "going to", "play football", "tomorrow."],
+          "answer": "ordered",
+          "explanation": "将来时计划语序：主语 + be going to + 动词短语 + 将来时间。"
+        }
+      ],
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "明天就要去游乐园了，怎么用英语说“我打算早起”？",
+        "visualKey": "en-food-weather",
+        "emoji": "✈️",
+        "options": ["I went to get up early.", "I am going to get up early.", "I getting up early."],
+        "hint": "表示“打算、计划”，用 be going to！",
+        "answerReveal": "I am going to get up early. 正确表达了明天的计划。"
+      },
+      "flashcards": [
+        {
+          "front": "be going to 口诀",
+          "back": "I 用 am，he/she 用 is，we/you/they 用 are，后面动词用原形。",
+          "emoji": "🗓️"
+        },
+        {
+          "front": "将来时时间标志",
+          "back": "tomorrow, next week, next month, in the future。",
+          "emoji": "🚀"
+        }
+      ],
+      "parentPrompt": "周五晚上一起用英文规划周末：“What are you going to do this Saturday?”"
+    },
+    {
+      "id": "english-g5s2-u5-l1",
+      "unitId": "english-g5s2-u5",
+      "title": "Signs & Public Rules",
+      "durationMin": 11,
+      "summary": "读懂常见公共场所标志，用 What does this sign mean? It means ... 准确解释规则。",
+      "knowledgePoints": [
+        {
+          "title": "询问标志含义句型",
+          "content": "What does this sign mean? 回答：It means we mustn't ... / we should ...",
+          "tip": "mean 后面常接动名词短语，如 No smoking。"
+        },
+        {
+          "title": "must 与 mustn't 辨析",
+          "content": "must 表示“必须”，mustn't 表示“禁止、绝不可以”，常用于公共规则提醒。",
+          "tip": "公共标志牌上出现斜杠红圈，多用 mustn't。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Signs in the Park",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "When we walk in the park, we can see many useful signs.",
+              "translation": "当我们在公园散步时，可以看到许多有用的标志。"
+            },
+            {
+              "text": "Look at that sign on the grass. It means 'Keep off the grass'—we mustn't walk on it.",
+              "translation": "看草坪上的那个标志。它的意思是“请勿践踏草坪”——我们绝不能走在上面。"
+            },
+            {
+              "text": "Near the lake, there is a sign that says 'No swimming'. Following rules keeps everyone safe!",
+              "translation": "湖边有一个写着“禁止游泳”的标志。遵守规则能让每个人都安全！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s2-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "— What does this sign mean? — It ______ we mustn't litter here.",
+          "speakText": "What does this sign mean? It blank we mustn't litter here.",
+          "options": ["mean", "means", "meaning", "meant"],
+          "answer": "means",
+          "explanation": "主语 It 是第三人称单数，一般现在时动词 mean 要加 -s，变成 means。"
+        },
+        {
+          "id": "en-g5s2-u5-l1-q2",
+          "type": "single_choice",
+          "prompt": "In the library, we ______ keep quiet.",
+          "speakText": "In the library, we blank keep quiet.",
+          "options": ["mustn't", "must", "can't", "shouldn't"],
+          "answer": "must",
+          "explanation": "在图书馆里“必须”保持安静，所以选 must。"
+        },
+        {
+          "id": "en-g5s2-u5-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把下面的英文公共标志和对应的中文意思连成一对：",
+          "speakText": "Match the public signs with their Chinese meanings.",
+          "pairs": [
+            { "left": "No littering", "right": "禁止乱扔垃圾", "emoji": "🗑️" },
+            { "left": "Keep quiet", "right": "保持安静", "emoji": "🤫" },
+            { "left": "No swimming", "right": "禁止游泳", "emoji": "🏊" },
+            { "left": "Keep off the grass", "right": "请勿践踏草坪", "emoji": "🌿" }
+          ],
+          "answer": "matched",
+          "explanation": "No + 动词-ing 表示“禁止做某事”，Keep 表示“保持/远离”。"
+        }
+      ],
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "在地铁车厢里看到“禁止饮食”标志，英文通常写什么？",
+        "visualKey": "en-family-school",
+        "emoji": "🚸",
+        "options": ["No eating or drinking", "Keep playing", "Turn left"],
+        "hint": "禁止做某事用 “No + 动词-ing”！",
+        "answerReveal": "No eating or drinking 就是“禁止饮食”。"
+      },
+      "flashcards": [
+        {
+          "front": "No + 动词-ing",
+          "back": "No smoking 禁止吸烟，No littering 禁止乱扔垃圾。",
+          "emoji": "🚭"
+        },
+        {
+          "front": "What does it mean?",
+          "back": "回答时记得加 s：It means ...",
+          "emoji": "💬"
+        }
+      ],
+      "parentPrompt": "坐地铁或逛商场时，找 2 个双语标志牌，考考孩子能不能用英文说出它的含义！"
+    }
+  ]
+}

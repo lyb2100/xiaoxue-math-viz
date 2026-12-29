@@ -1,0 +1,360 @@
+{
+  "subject": "english",
+  "grade": 1,
+  "semester": 1,
+  "edition": "沪教版/牛津上海版五四学制",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "english-g1s1-u1-l1",
+      "unitId": "english-g1s1-u1",
+      "title": "Unit 1 Greetings 礼貌打招呼",
+      "durationMin": 7,
+      "summary": "学会用 Hello、Good morning 打招呼，并介绍自己 I'm ...。",
+      "visualKey": "en-greeting",
+      "preview": {
+        "question": "早上见到老师时，应该用哪句英语打招呼？",
+        "visualKey": "en-greeting",
+        "emoji": "🌅",
+        "options": [
+          "Good morning!",
+          "Goodbye!",
+          "Good night!"
+        ],
+        "hint": "morning 是“早上”的意思哦！",
+        "answerReveal": "Good morning! 就是“早上好！”"
+      },
+      "knowledgePoints": [
+        {
+          "title": "打招呼与告别",
+          "content": "见面说 Hello / Hi / Good morning，告别说 Goodbye / Bye。",
+          "tip": "微笑挥挥手，英语说得更有礼貌。"
+        },
+        {
+          "title": "自我介绍很简单",
+          "content": "想告诉别人你的名字，就说 I'm ...（我是……）。",
+          "tip": "I'm 是 I am 的缩略形式。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Hello, Friend!",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Good morning! I'm Lily.",
+              "translation": "早上好！我是莉莉。"
+            },
+            {
+              "text": "Hi, Lily! I'm Ben.",
+              "translation": "嗨，莉莉！我是本。"
+            },
+            {
+              "text": "Goodbye, Ben!",
+              "translation": "再见，本！"
+            },
+            {
+              "text": "Bye, Lily!",
+              "translation": "拜拜，莉莉！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s1-u1-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听一听，这句话的意思是什么？",
+          "speakText": "Good morning!",
+          "options": [
+            "早上好！",
+            "再见！",
+            "谢谢你！",
+            "晚安！"
+          ],
+          "answer": "早上好！",
+          "explanation": "Good morning! 是早上见面时的问候语。"
+        },
+        {
+          "id": "english-g1s1-u1-l1-q2",
+          "type": "single_choice",
+          "prompt": "想告诉新朋友“我是汤姆”，应该怎么说？",
+          "speakText": "How do you say I am Tom in English?",
+          "options": [
+            "I'm Tom.",
+            "Goodbye, Tom.",
+            "Morning, Tom.",
+            "Touch Tom."
+          ],
+          "answer": "I'm Tom.",
+          "explanation": "用“I'm + 名字”就能介绍自己。"
+        },
+        {
+          "id": "english-g1s1-u1-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把英语问候语和中文意思连起来：",
+          "speakText": "Match the greetings with their Chinese meanings.",
+          "pairs": [
+            {
+              "left": "Hello!",
+              "right": "你好！",
+              "emoji": "👋"
+            },
+            {
+              "left": "Good morning!",
+              "right": "早上好！",
+              "emoji": "🌅"
+            },
+            {
+              "left": "I'm Ben.",
+              "right": "我是本。",
+              "emoji": "👦"
+            },
+            {
+              "left": "Goodbye!",
+              "right": "再见！",
+              "emoji": "🙋"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "每天见面说 Hello/Good morning，放学说 Goodbye！"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Good morning!",
+          "back": "早上好！（上午见面打招呼）",
+          "emoji": "🌅"
+        },
+        {
+          "front": "I'm ...",
+          "back": "我是……（自我介绍）",
+          "emoji": "📛"
+        }
+      ],
+      "parentPrompt": "明天早上起床，和孩子用一句“Good morning!”和“Goodbye!”互相打招呼吧！"
+    },
+    {
+      "id": "english-g1s1-u3-l1",
+      "unitId": "english-g1s1-u3",
+      "title": "Unit 3 My Face 认识我的小五官",
+      "durationMin": 7,
+      "summary": "认读 eye、ear、nose、mouth，听懂指令 Touch your ...。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "“eye”是我们脸上的哪个部位？",
+        "visualKey": "en-family-school",
+        "emoji": "👀",
+        "options": [
+          "眼睛",
+          "鼻子",
+          "嘴巴"
+        ],
+        "hint": "我们用它来看图画书哦！",
+        "answerReveal": "eye 是眼睛！Touch your eyes 摸摸你的眼睛。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "五官单词宝库",
+          "content": "eye 眼睛，ear 耳朵，nose 鼻子，mouth 嘴巴，face 脸。",
+          "tip": "边念单词边轻轻摸自己的小脸。"
+        },
+        {
+          "title": "介绍自己的五官",
+          "content": "用 This is my ...（这是我的……）介绍鼻子或嘴巴。",
+          "tip": "单数用 This is my nose。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Touch Your Face",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look! This is my face.",
+              "translation": "看！这是我的脸。"
+            },
+            {
+              "text": "Touch your nose.",
+              "translation": "摸摸你的鼻子。"
+            },
+            {
+              "text": "This is my mouth.",
+              "translation": "这是我的嘴巴。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s1-u3-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听指令，你要摸哪个部位？",
+          "speakText": "Touch your nose!",
+          "options": [
+            "鼻子",
+            "眼睛",
+            "耳朵",
+            "嘴巴"
+          ],
+          "answer": "鼻子",
+          "explanation": "nose 是“鼻子”，Touch your nose 就是摸摸你的鼻子。"
+        },
+        {
+          "id": "english-g1s1-u3-l1-q2",
+          "type": "single_choice",
+          "prompt": "哪个单词表示“嘴巴”？",
+          "speakText": "Which word means mouth?",
+          "options": [
+            "mouth",
+            "ear",
+            "eye",
+            "face"
+          ],
+          "answer": "mouth",
+          "explanation": "mouth 是嘴巴，ear 是耳朵，eye 是眼睛，face 是脸。"
+        },
+        {
+          "id": "english-g1s1-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "“This is my ear.”的意思是“这是我的耳朵。”",
+          "speakText": "This is my ear.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "ear 是耳朵，This is my ear 就是“这是我的耳朵”。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "eye / ear",
+          "back": "eye 是眼睛，ear 是耳朵。",
+          "emoji": "👀"
+        },
+        {
+          "front": "Touch your ...",
+          "back": "摸摸你的……（小游戏指令）",
+          "emoji": "👆"
+        }
+      ],
+      "parentPrompt": "饭后玩“Touch your...”小游戏，家长喊单词，孩子快快摸对应五官！"
+    },
+    {
+      "id": "english-g1s1-u6-l1",
+      "unitId": "english-g1s1-u6",
+      "title": "Unit 6 Numbers & Fruit 数字与水果",
+      "durationMin": 8,
+      "summary": "认读 1–6 数字与 apple、pear、orange 等水果，用 How many 问数量。",
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "“apple”是下面哪种水果？",
+        "visualKey": "en-food-weather",
+        "emoji": "🍎",
+        "options": [
+          "苹果",
+          "梨子",
+          "橘子"
+        ],
+        "hint": "圆圆红红脆脆的，天天吃一个真健康！",
+        "answerReveal": "apple 是苹果！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "水果单词真好吃",
+          "content": "apple 苹果，pear 梨，peach 桃子，orange 橘子。",
+          "tip": "吃水果时大声读出英文名。"
+        },
+        {
+          "title": "问数量用 How many",
+          "content": "想问“有几个？”，可以说 How many apples?（有几个苹果？）。",
+          "tip": "数数用 one, two, three, four, five, six。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "At the Fruit Shop",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "How many apples?",
+              "translation": "有几个苹果？"
+            },
+            {
+              "text": "One, two, three! Three apples.",
+              "translation": "一、二、三！三个苹果。"
+            },
+            {
+              "text": "Two pears and four oranges, please.",
+              "translation": "请给我两个梨和四个橘子。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s1-u6-l1-q1",
+          "type": "single_choice",
+          "prompt": "“three pears”的意思是（ ）。",
+          "speakText": "three pears",
+          "options": [
+            "三个梨",
+            "两个苹果",
+            "四个桃子",
+            "三个橘子"
+          ],
+          "answer": "三个梨",
+          "explanation": "three 是 3，pear 是梨，three pears 就是三个梨。"
+        },
+        {
+          "id": "english-g1s1-u6-l1-q2",
+          "type": "listen_choice",
+          "prompt": "听一听，你听到了哪个数字？",
+          "speakText": "five",
+          "options": [
+            "5 (five)",
+            "4 (four)",
+            "6 (six)",
+            "3 (three)"
+          ],
+          "answer": "5 (five)",
+          "explanation": "five 是数字 5。"
+        },
+        {
+          "id": "english-g1s1-u6-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把数字单词按从小到大 1→4 排好顺序：",
+          "speakText": "Put the numbers in order from one to four.",
+          "items": [
+            "four",
+            "two",
+            "one",
+            "three"
+          ],
+          "correctOrder": [
+            "one",
+            "two",
+            "three",
+            "four"
+          ],
+          "answer": "ordered",
+          "explanation": "1-one, 2-two, 3-three, 4-four。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "apple / orange",
+          "back": "apple 苹果，orange 橘子。",
+          "emoji": "🍊"
+        },
+        {
+          "front": "How many...?",
+          "back": "有多少个……？（用来问数量）",
+          "emoji": "🔢"
+        }
+      ],
+      "parentPrompt": "餐后吃水果时，让孩子用“one, two, three...”数一数盘里有几块水果！"
+    }
+  ]
+}

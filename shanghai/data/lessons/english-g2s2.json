@@ -1,0 +1,344 @@
+{
+  "subject": "english",
+  "grade": 2,
+  "semester": 2,
+  "edition": "沪教版 / 牛津上海版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "english-g2s2-u2-l1",
+      "unitId": "english-g2s2-u2",
+      "title": "Soft, Hard, Rough and Smooth",
+      "durationMin": 8,
+      "summary": "用触觉形容词 soft, hard, rough, smooth 描述日常物品，学会问答 How does it feel?",
+      "visualKey": "en-touch-feel",
+      "preview": {
+        "question": "毛绒小熊摸起来软软的，用哪个英文单词？",
+        "visualKey": "en-touch-feel",
+        "emoji": "🧸",
+        "options": [
+          "soft",
+          "hard",
+          "rough"
+        ],
+        "hint": "hard 是硬的，soft 才是软的哦！",
+        "answerReveal": "soft！It is soft."
+      },
+      "knowledgePoints": [
+        {
+          "title": "触觉四剑客",
+          "content": "soft软 · hard硬 · rough粗 · smooth光滑。",
+          "tip": "记住：软对硬，粗对光滑。"
+        },
+        {
+          "title": "问答触觉句型",
+          "content": "How does it feel? — It's soft.",
+          "tip": "feel 的意思是“感觉、摸起来”。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Touch and Feel",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Touch this toy bear. How does it feel?",
+              "translation": "摸摸这只玩具熊。它摸起来怎么样？"
+            },
+            {
+              "text": "It is soft and nice.",
+              "translation": "它又软又好。"
+            },
+            {
+              "text": "Now touch the desk. Is it soft?",
+              "translation": "现在摸摸书桌。它是软的吗？"
+            },
+            {
+              "text": "No, it is hard and smooth.",
+              "translation": "不，它又硬又光滑。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s2-u2-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听单词，选出正确的中文意思。",
+          "speakText": "smooth",
+          "options": [
+            "软的",
+            "硬的",
+            "光滑的",
+            "粗糙的"
+          ],
+          "answer": "光滑的",
+          "explanation": "smooth 意为“光滑的”，反义词是 rough（粗糙的）。"
+        },
+        {
+          "id": "english-g2s2-u2-l1-q2",
+          "type": "single_choice",
+          "prompt": "想问对方“这个石头摸起来怎么样？”，应该说（ ）。",
+          "speakText": "How does it feel?",
+          "options": [
+            "How does it feel?",
+            "What colour is it?",
+            "How old are you?",
+            "Where is it?"
+          ],
+          "answer": "How does it feel?",
+          "explanation": "询问触觉感受固定用 How does it feel?。"
+        },
+        {
+          "id": "english-g2s2-u2-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的物品放进对应的触觉框里：",
+          "speakText": "Sort the things into soft or hard.",
+          "bins": [
+            { "id": "soft", "label": "soft（软的）", "emoji": "🧸" },
+            { "id": "hard", "label": "hard（硬的）", "emoji": "🪨" }
+          ],
+          "cardAssignments": [
+            { "text": "a toy bear（玩具熊）", "emoji": "🧸", "binId": "soft" },
+            { "text": "a stone（石头）", "emoji": "🪨", "binId": "hard" },
+            { "text": "a pillow（枕头）", "emoji": "🛏️", "binId": "soft" },
+            { "text": "a desk（木书桌）", "emoji": "🪵", "binId": "hard" }
+          ],
+          "answer": "classified",
+          "explanation": "玩具熊和枕头是 soft（软的）；石头和木书桌是 hard（硬的）。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "soft ↔ hard",
+          "back": "soft 软的，hard 硬的。",
+          "emoji": "🧸"
+        },
+        {
+          "front": "rough ↔ smooth",
+          "back": "rough 粗糙的，smooth 光滑的。",
+          "emoji": "🍎"
+        }
+      ],
+      "parentPrompt": "蒙上眼睛玩 “Touch and Guess”，摸一摸苹果、毛巾和积木，用英语说出 soft 或 hard！"
+    },
+    {
+      "id": "english-g2s2-u4-l1",
+      "unitId": "english-g2s2-u4",
+      "title": "Red Light, Stop! Green Light, Go!",
+      "durationMin": 8,
+      "summary": "认识交通信号灯词汇 light, stop, go, wait，学会用英语提醒和遵守基础交通规则。",
+      "visualKey": "en-traffic-lights",
+      "preview": {
+        "question": "红灯亮了，应该说什么指令？",
+        "visualKey": "en-traffic-lights",
+        "emoji": "🚦",
+        "options": [
+          "Stop!",
+          "Go!",
+          "Jump!"
+        ],
+        "hint": "红灯停，绿灯行，黄灯等一等！",
+        "answerReveal": "Stop! Red light, stop! Green light, go!"
+      },
+      "knowledgePoints": [
+        {
+          "title": "交通信号灯词汇",
+          "content": "light 灯 · stop 停 · go 走/行 · wait 等一等。",
+          "tip": "红停 stop，黄等 wait，绿行 go。"
+        },
+        {
+          "title": "安全提醒句型",
+          "content": "Look at the light. It's green. Let's go!",
+          "tip": "Let's 后面接动词原形。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Traffic Lights",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look at the traffic lights.",
+              "translation": "看交通信号灯。"
+            },
+            {
+              "text": "The light is red. Let's stop!",
+              "translation": "灯是红色的。我们停下来吧！"
+            },
+            {
+              "text": "The light is yellow. Let's wait!",
+              "translation": "灯是黄色的。我们等一等吧！"
+            },
+            {
+              "text": "Now the light is green. Let's go!",
+              "translation": "现在灯是绿色的。我们走吧！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s2-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "黄灯亮了，对应的英文指令是（ ）。",
+          "speakText": "Yellow light, wait.",
+          "options": [
+            "Wait!",
+            "Stop!",
+            "Go!",
+            "Run!"
+          ],
+          "answer": "Wait!",
+          "explanation": "黄灯代表等一等，英文是 Wait!。"
+        },
+        {
+          "id": "english-g2s2-u4-l1-q2",
+          "type": "fill_blank",
+          "prompt": "The light is green. Let's ______!（绿灯了，我们走吧！）",
+          "speakText": "The light is green. Let's go!",
+          "answer": "go",
+          "explanation": "绿灯行，英文用 go。"
+        },
+        {
+          "id": "english-g2s2-u4-l1-q3",
+          "type": "order_sequence",
+          "prompt": "按“红灯停、黄灯等、绿灯行”的顺序把短句排好：",
+          "speakText": "Order red stop, yellow wait, green go.",
+          "items": [
+            "Green light, go!",
+            "Red light, stop!",
+            "Yellow light, wait!"
+          ],
+          "correctOrder": [
+            "Red light, stop!",
+            "Yellow light, wait!",
+            "Green light, go!"
+          ],
+          "answer": "ordered",
+          "explanation": "红灯停（Red light, stop!）→ 黄灯等（Yellow light, wait!）→ 绿灯行（Green light, go!）。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Red / Yellow / Green",
+          "back": "Red stop! Yellow wait! Green go!",
+          "emoji": "🚦"
+        },
+        {
+          "front": "Look at the light.",
+          "back": "看信号灯。",
+          "emoji": "👀"
+        }
+      ],
+      "parentPrompt": "过马路等红绿灯时，请孩子当小交警，大声喊出 Stop! Wait! Go!"
+    },
+    {
+      "id": "english-g2s2-u5-l1",
+      "unitId": "english-g2s2-u5",
+      "title": "Four Seasons in Shanghai",
+      "durationMin": 9,
+      "summary": "掌握四季名称 spring, summer, autumn, winter 与温度形容词 warm, hot, cool, cold。",
+      "visualKey": "en-four-seasons",
+      "preview": {
+        "question": "上海的冬天冷冷的，应该用哪个词描述冬天的天气？",
+        "visualKey": "en-four-seasons",
+        "emoji": "❄️",
+        "options": [
+          "cold",
+          "warm",
+          "hot"
+        ],
+        "hint": "spring warm, summer hot, autumn cool, winter ...?",
+        "answerReveal": "cold！Winter is cold."
+      },
+      "knowledgePoints": [
+        {
+          "title": "四季单词",
+          "content": "spring春 · summer夏 · autumn秋 · winter冬。",
+          "tip": "季节前用介词 in，如 in spring。"
+        },
+        {
+          "title": "四季温度搭配",
+          "content": "春warm暖 · 夏hot热 · 秋cool凉 · 冬cold冷。",
+          "tip": "一个季节配一个温度词，好记又好用。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Four Seasons",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Spring is warm and green.",
+              "translation": "春天是温暖而绿色的。"
+            },
+            {
+              "text": "Summer is hot. I can swim.",
+              "translation": "夏天很热。我可以游泳。"
+            },
+            {
+              "text": "Autumn is cool. Leaves are yellow.",
+              "translation": "秋天很凉爽。树叶是黄色的。"
+            },
+            {
+              "text": "Winter is cold. I wear a coat.",
+              "translation": "冬天很冷。我穿一件外套。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s2-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "“在秋天”用英语怎么说？（ ）",
+          "speakText": "in autumn",
+          "options": [
+            "in autumn",
+            "in spring",
+            "in summer",
+            "in winter"
+          ],
+          "answer": "in autumn",
+          "explanation": "autumn 是“秋天”，季节前用介词 in。"
+        },
+        {
+          "id": "english-g2s2-u5-l1-q2",
+          "type": "fill_blank",
+          "prompt": "Summer is ______. I can swim.（夏天很热，我可以游泳。）",
+          "speakText": "Summer is hot.",
+          "answer": "hot",
+          "explanation": "夏天的温度特征是 hot（热的）。"
+        },
+        {
+          "id": "english-g2s2-u5-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把四季和对应的温度单词连成一对：",
+          "speakText": "Match each season with its temperature.",
+          "pairs": [
+            { "left": "spring", "right": "warm（温暖）", "emoji": "🌸" },
+            { "left": "summer", "right": "hot（炎热）", "emoji": "☀️" },
+            { "left": "autumn", "right": "cool（凉爽）", "emoji": "🍂" },
+            { "left": "winter", "right": "cold（寒冷）", "emoji": "❄️" }
+          ],
+          "answer": "matched",
+          "explanation": "春暖 spring-warm，夏热 summer-hot，秋凉 autumn-cool，冬冷 winter-cold。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "四季口诀",
+          "back": "Spring warm, summer hot, autumn cool, winter cold.",
+          "emoji": "🌈"
+        },
+        {
+          "front": "In spring, I can ...",
+          "back": "在春天，我可以……（fly a kite 放风筝）。",
+          "emoji": "🪁"
+        }
+      ],
+      "parentPrompt": "和孩子聊聊最喜欢的季节，用英语说出 “I like ... It is ...”！"
+    }
+  ]
+}

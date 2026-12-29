@@ -1,0 +1,477 @@
+{
+  "subject": "science",
+  "grade": 3,
+  "semester": 2,
+  "edition": "上海小学科学（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "science-g3s2-u1-l1",
+      "unitId": "science-g3s2-u1",
+      "title": "直线运动、曲线运动与快慢比较",
+      "durationMin": 9,
+      "summary": "学会用方向和距离描述物体位置，区分直线运动与曲线运动，掌握比较快慢的方法。",
+      "visualKey": "sci-generic",
+      "preview": {
+        "question": "两位同学跑 50 米比赛，怎么判断谁跑得更快？",
+        "visualKey": "sci-generic",
+        "emoji": "🏃",
+        "options": [
+          "谁用时短，谁就跑得快",
+          "谁用时长，谁就跑得快",
+          "看谁穿的鞋子颜色鲜艳"
+        ],
+        "hint": "跑步距离都是 50 米（相同距离），比一比时间。",
+        "answerReveal": "相同距离比时间：用时越短，说明运动得越快！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "直线运动与曲线运动",
+          "content": "运动路线是直线的叫直线运动（如直梯上升、苹果落地）；路线是弯曲的叫曲线运动（如荡秋千、过山车转弯）。",
+          "tip": "画出物体前进的轨迹线，一眼就能分辨。"
+        },
+        {
+          "title": "比较运动快慢的两种方法",
+          "content": "相同距离比时间，用时短的快；相同时间比距离，走得远的快。",
+          "tip": "先看哪一个条件“相同”，再比另一个！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g3s2-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "相同时间（比如 10 秒）内，小甲走了 12 米，小乙走了 15 米，谁走得更快？",
+          "speakText": "相同时间 10 秒内，小甲走了 12 米，小乙走了 15 米，谁走得更快？",
+          "options": [
+            "小甲",
+            "小乙",
+            "一样快",
+            "无法比较"
+          ],
+          "answer": "小乙",
+          "explanation": "相同时间比距离，15 米 > 12 米，所以小乙走得更快。"
+        },
+        {
+          "id": "science-g3s2-u1-l1-q2",
+          "type": "fill_blank",
+          "prompt": "苹果从树上垂直落下的运动路线是直线，这属于______运动。",
+          "speakText": "苹果从树上垂直落下的运动路线是直线，这属于什么运动？",
+          "answer": "直线",
+          "explanation": "物体沿直线前进或下落，叫做直线运动。"
+        },
+        {
+          "id": "science-g3s2-u1-l1-q3",
+          "type": "true_false",
+          "prompt": "描述物体的位置时，只说“在 3 米处”就足够清楚了，不需要说方向和参照物。",
+          "speakText": "判断对错：描述物体的位置时，只说在 3 米处就足够清楚了。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "描述位置需要说清楚相对于哪个参照物、在什么方向以及距离有多远。"
+        },
+        {
+          "id": "science-g3s2-u1-l1-q4",
+          "type": "classify_bins",
+          "prompt": "把下面物体的运动路线放进“直线运动”和“曲线运动”篮子里：",
+          "speakText": "把下面物体的运动路线按直线运动和曲线运动分一分类。",
+          "bins": [
+            {
+              "id": "line",
+              "label": "直线运动",
+              "emoji": "➡️"
+            },
+            {
+              "id": "curve",
+              "label": "曲线运动",
+              "emoji": "〰️"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "电梯上下运行",
+              "emoji": "🛗",
+              "binId": "line"
+            },
+            {
+              "text": "公园里荡秋千",
+              "emoji": "🎡",
+              "binId": "curve"
+            },
+            {
+              "text": "百米赛跑冲刺",
+              "emoji": "🏃",
+              "binId": "line"
+            },
+            {
+              "text": "旋转木马转动",
+              "emoji": "🎠",
+              "binId": "curve"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "电梯升降、百米直线冲刺是直线运动；秋千摆动、旋转木马是曲线运动。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "描述位置三要素",
+          "back": "参照物 + 方向 + 距离",
+          "emoji": "🧭"
+        },
+        {
+          "front": "比快慢两句口诀",
+          "back": "同距比时间（短的快）；同时比距离（远的快）。",
+          "emoji": "⏱️"
+        }
+      ],
+      "parentPrompt": "在小区里和孩子玩“找宝藏”：必须用“在你前方 5 步的大树右边”这样带参照物、方向和距离的话来指路。"
+    },
+    {
+      "id": "science-g3s2-u2-l1",
+      "unitId": "science-g3s2-u2",
+      "title": "根、茎、叶、花与种子传播",
+      "durationMin": 10,
+      "summary": "认识植物主要器官的作用，了解种子依靠风力、动物、水力和弹力等不同传播方式。",
+      "visualKey": "sci-plant-parts",
+      "preview": {
+        "question": "蒲公英的种子带着白色“小降落伞”，它靠什么传播到远方？",
+        "visualKey": "sci-plant-parts",
+        "emoji": "🌼",
+        "options": [
+          "风力",
+          "水流",
+          "自己走路"
+        ],
+        "hint": "吹一口气，蒲公英就飞起来啦！",
+        "answerReveal": "蒲公英种子又轻又有绒毛，主要靠风力传播！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "根和茎的分工",
+          "content": "根负责固定植物并吸收水分和矿物质；茎负责支撑植物并向上输送水分和养分。",
+          "tip": "把芹菜放进红墨水里，切开茎能看见输送水分的小管道。"
+        },
+        {
+          "title": "种子的常见传播方式",
+          "content": "风力传播（蒲公英、槭树）、水流传播（莲蓬、椰子）、动物传播（苍耳、浆果）、弹力传播（凤仙花、豌豆）。",
+          "tip": "观察种子的外形特点，就能猜出它靠什么“旅行”。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g3s2-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "把一株植物牢牢固定在土壤里，并吸收水分的器官是（ ）。",
+          "speakText": "把一株植物牢牢固定在土壤里，并吸收水分的器官是什么？",
+          "options": [
+            "花",
+            "根",
+            "果实",
+            "种子"
+          ],
+          "answer": "根",
+          "explanation": "植物的根不仅能吸收土壤里的水分和养分，还能把植物稳稳固定在地上。"
+        },
+        {
+          "id": "science-g3s2-u2-l1-q2",
+          "type": "true_false",
+          "prompt": "植物的茎内部有细小的管道，能把根吸收的水分输送到叶子和花朵。",
+          "speakText": "判断对错：植物的茎内部有细小的管道，能把根吸收的水分输送到叶子和花朵。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "茎具有支撑和运输作用，红墨水染芹菜实验就是很好的证明。"
+        },
+        {
+          "id": "science-g3s2-u2-l1-q3",
+          "type": "fill_blank",
+          "prompt": "苍耳的果实表面长满小刺，容易挂在动物毛皮上被带到远方，这属于______传播。",
+          "speakText": "苍耳的果实长满小刺，容易挂在动物毛皮上被带到远方，这属于什么传播？",
+          "answer": "动物",
+          "explanation": "苍耳靠钩刺附着在人或动物身上，属于动物传播。"
+        },
+        {
+          "id": "science-g3s2-u2-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把下面的植物和它的主要种子传播方式配成一对：",
+          "speakText": "把下面的植物和它的主要种子传播方式配成一对。",
+          "pairs": [
+            {
+              "left": "蒲公英",
+              "right": "风力传播",
+              "emoji": "🌬️"
+            },
+            {
+              "left": "椰子 / 莲蓬",
+              "right": "水流传播",
+              "emoji": "🌊"
+            },
+            {
+              "left": "苍耳",
+              "right": "动物传播",
+              "emoji": "🐕"
+            },
+            {
+              "left": "凤仙花",
+              "right": "弹力传播",
+              "emoji": "💥"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "蒲公英靠风，椰子/莲蓬靠水，苍耳靠动物，凤仙花果荚成熟裂开靠弹力。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "植物六大器官",
+          "back": "根、茎、叶、花、果实、种子。",
+          "emoji": "🌿"
+        },
+        {
+          "front": "种子的旅行方式",
+          "back": "风力、水流、动物、弹力。",
+          "emoji": "🧳"
+        }
+      ],
+      "parentPrompt": "和孩子在家里剪一段白萝卜或芹菜插在有色素的清水里，第二天切开看看水分是怎么向上“爬”的！"
+    },
+    {
+      "id": "science-g3s2-u3-l1",
+      "unitId": "science-g3s2-u3",
+      "title": "蚕宝宝的一生与卵生胎生",
+      "durationMin": 10,
+      "summary": "了解蚕从卵、幼虫、蛹到成虫的四个阶段，学会区分卵生动物和胎生动物。",
+      "visualKey": "sci-generic",
+      "preview": {
+        "question": "小蚕吐丝结茧以后，在茧里变成了什么？",
+        "visualKey": "sci-generic",
+        "emoji": "🐛",
+        "options": [
+          "蛹",
+          "卵",
+          "小鸟"
+        ],
+        "hint": "它安静地待在茧里准备羽化哦！",
+        "answerReveal": "吐丝结茧后变成蛹，最后羽化成蛾（成虫）！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "蚕的一生四个阶段",
+          "content": "蚕的一生要经历：卵 → 幼虫（蚕宝宝） → 蛹 → 成虫（蚕蛾），这叫做完全变态发育。",
+          "tip": "蚕吃桑叶长大，吐丝结茧保护蛹，最后变成蚕蛾产卵。"
+        },
+        {
+          "title": "卵生动物与胎生动物",
+          "content": "靠产卵繁殖后代的动物叫卵生动物（如鸡、鸭、蚕、青蛙）；直接生下幼崽并用乳汁喂养的叫胎生动物（如猫、狗、人、鲸）。",
+          "tip": "记住：蝴蝶、鱼、乌龟都是卵生，哺乳动物大多是胎生。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g3s2-u3-l1-q1",
+          "type": "order_sequence",
+          "prompt": "把蚕的一生四个阶段按正确生长顺序排好：",
+          "speakText": "把蚕的一生四个阶段按正确生长顺序排好。",
+          "items": [
+            "蛹",
+            "成虫（蚕蛾）",
+            "卵",
+            "幼虫（蚕宝宝）"
+          ],
+          "correctOrder": [
+            "卵",
+            "幼虫（蚕宝宝）",
+            "蛹",
+            "成虫（蚕蛾）"
+          ],
+          "answer": "ordered",
+          "explanation": "蚕的一生依次经历：卵 → 幼虫 → 蛹 → 成虫。"
+        },
+        {
+          "id": "science-g3s2-u3-l1-q2",
+          "type": "single_choice",
+          "prompt": "下面哪种动物属于胎生动物？",
+          "speakText": "下面哪种动物属于胎生动物？",
+          "options": [
+            "青蛙",
+            "小鸡",
+            "小狗",
+            "蝴蝶"
+          ],
+          "answer": "小狗",
+          "explanation": "小狗是哺乳动物，直接由母狗生下幼崽，属于胎生动物；其余三种都是卵生。"
+        },
+        {
+          "id": "science-g3s2-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "蝴蝶和蚕一样，一生都要经历卵、幼虫、蛹、成虫四个阶段。",
+          "speakText": "判断对错：蝴蝶和蚕一样，一生都要经历卵、幼虫、蛹、成虫四个阶段。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "蝴蝶和蚕都属于完全变态发育昆虫，有卵、幼虫、蛹、成虫四个阶段。"
+        },
+        {
+          "id": "science-g3s2-u3-l1-q4",
+          "type": "classify_bins",
+          "prompt": "把下面的动物分进“卵生动物”和“胎生动物”两个篮子里：",
+          "speakText": "把下面的动物按卵生和胎生分一分类。",
+          "bins": [
+            {
+              "id": "egg",
+              "label": "卵生动物",
+              "emoji": "🥚"
+            },
+            {
+              "id": "mammal",
+              "label": "胎生动物",
+              "emoji": "🐾"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "蚕",
+              "emoji": "🐛",
+              "binId": "egg"
+            },
+            {
+              "text": "小猫",
+              "emoji": "🐱",
+              "binId": "mammal"
+            },
+            {
+              "text": "乌龟",
+              "emoji": "🐢",
+              "binId": "egg"
+            },
+            {
+              "text": "大象",
+              "emoji": "🐘",
+              "binId": "mammal"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "蚕和乌龟靠产卵繁殖（卵生）；小猫和大象直接生下宝宝并哺乳（胎生）。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "蚕的一生口诀",
+          "back": "卵变幼虫吃桑叶，吐丝变蛹再成蛾。",
+          "emoji": "🦋"
+        },
+        {
+          "front": "卵生 vs 胎生",
+          "back": "下蛋/产卵叫卵生；直接生宝宝吃奶叫胎生。",
+          "emoji": "🥚"
+        }
+      ],
+      "parentPrompt": "和孩子一起找 3 张家人或宠物的成长照片，对比“从小到大”和蚕“变态发育”的不同。"
+    },
+    {
+      "id": "science-g3s2-u4-l1",
+      "unitId": "science-g3s2-u4",
+      "title": "太阳、地球和月球的秘密",
+      "durationMin": 9,
+      "summary": "对比太阳、地球和月球的基本特征，认识月相变化的简单规律。",
+      "visualKey": "sci-generic",
+      "preview": {
+        "question": "我们晚上看到的月亮会发光，它本身是自己发光的吗？",
+        "visualKey": "sci-generic",
+        "emoji": "🌙",
+        "options": [
+          "是自己发光的",
+          "不是，它反射了太阳光",
+          "是地球发出的光"
+        ],
+        "hint": "只有像太阳这样的恒星才会自己发光发热哦！",
+        "answerReveal": "月球本身不发光，我们看到的月光是它反射的太阳光！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "太阳、地球、月球的特征",
+          "content": "太阳是会发光发热的恒星，体积最大；地球是我们居住的蔚蓝色行星，有液态水和大气；月球是地球的天然卫星，表面布满环形山。",
+          "tip": "从大到小排：太阳 > 地球 > 月球。"
+        },
+        {
+          "title": "月相变化规律",
+          "content": "一个月内，月球明亮部分的形状有规律地变化：新月（看不见）→ 蛾眉月 → 上弦月 → 满月 → 下弦月 → 残月。",
+          "tip": "上半月亮面朝西（右），下半月亮面朝东（左）。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g3s2-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "把太阳、地球和月球按实际体积“从大到小”排列，正确的是（ ）。",
+          "speakText": "把太阳、地球和月球按实际体积从大到小排列，哪个正确？",
+          "options": [
+            "太阳 > 地球 > 月球",
+            "地球 > 太阳 > 月球",
+            "月球 > 地球 > 太阳",
+            "太阳 > 月球 > 地球"
+          ],
+          "answer": "太阳 > 地球 > 月球",
+          "explanation": "太阳体积最大，地球次之，月球最小。"
+        },
+        {
+          "id": "science-g3s2-u4-l1-q2",
+          "type": "true_false",
+          "prompt": "在宇宙中看，地球是一个有着广阔蓝色海洋的球体。",
+          "speakText": "判断对错：在宇宙中看，地球是一个有着广阔蓝色海洋的球体。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "地球表面约七成被海洋覆盖，从太空看呈现蔚蓝色。"
+        },
+        {
+          "id": "science-g3s2-u4-l1-q3",
+          "type": "fill_blank",
+          "prompt": "月球表面有很多大大小小、圆圆的凹坑，叫做______。",
+          "speakText": "月球表面有很多大大小小圆圆的凹坑，叫做什么？",
+          "answer": "环形山",
+          "explanation": "月球表面最显著的地形特征是环形山。"
+        },
+        {
+          "id": "science-g3s2-u4-l1-q4",
+          "type": "order_sequence",
+          "prompt": "从农历月初到月中，按先后顺序排好下面的月相：",
+          "speakText": "从农历月初到月中，按先后顺序排好下面的月相。",
+          "items": [
+            "满月（圆圆的）",
+            "新月（几乎看不见）",
+            "上弦月（右半边亮）"
+          ],
+          "correctOrder": [
+            "新月（几乎看不见）",
+            "上弦月（右半边亮）",
+            "满月（圆圆的）"
+          ],
+          "answer": "ordered",
+          "explanation": "农历初一新月，初七初八上弦月，十五左右满月。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "月球会发光吗？",
+          "back": "不会！月光是月球反射的太阳光。",
+          "emoji": "🌕"
+        },
+        {
+          "front": "三球大小排队",
+          "back": "太阳 > 地球 > 月球。",
+          "emoji": "🌍"
+        }
+      ],
+      "parentPrompt": "连续一周晚上陪孩子抬头看月亮，在日历上画出每天的月亮形状，看看它是不是在慢慢变圆或变弯！"
+    }
+  ]
+}

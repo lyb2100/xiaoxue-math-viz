@@ -1,0 +1,872 @@
+{
+  "subject": "chinese",
+  "name": "语文",
+  "edition": "统编版（五四学制）",
+  "grades": [
+    {
+      "grade": 1,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "一年级上册",
+          "units": [
+            {
+              "id": "chinese-g1s1-u1",
+              "title": "第一单元 识字起步",
+              "summary": "通过象形字、常见生活字和简单儿歌激发识字兴趣，认识基本笔画。",
+              "topics": [
+                { "id": "chinese-g1s1-u1-t1", "title": "象形字与图文识字" },
+                { "id": "chinese-g1s1-u1-t2", "title": "常见汉字基本笔画" },
+                { "id": "chinese-g1s1-u1-t3", "title": "口语礼貌与自我介绍" }
+              ]
+            },
+            {
+              "id": "chinese-g1s1-u2",
+              "title": "第二单元 汉语拼音（单韵母与声母）",
+              "summary": "学习单韵母和基础声母的发音、书写及两拼音节拼读。",
+              "topics": [
+                { "id": "chinese-g1s1-u2-t1", "title": "单韵母与四声辨读" },
+                { "id": "chinese-g1s1-u2-t2", "title": "基础声母认读与书写" },
+                { "id": "chinese-g1s1-u2-t3", "title": "两拼音节拼读练习" }
+              ]
+            },
+            {
+              "id": "chinese-g1s1-u3",
+              "title": "第三单元 汉语拼音（复韵母与鼻韵母）",
+              "summary": "掌握复韵母、前后鼻韵母及整体认读音节，能借助拼音读儿歌。",
+              "topics": [
+                { "id": "chinese-g1s1-u3-t1", "title": "复韵母拼读与标调规则" },
+                { "id": "chinese-g1s1-u3-t2", "title": "前后鼻韵母区分" },
+                { "id": "chinese-g1s1-u3-t3", "title": "整体认读音节积累" }
+              ]
+            },
+            {
+              "id": "chinese-g1s1-u4",
+              "title": "第四单元 自然与四季",
+              "summary": "朗读描写自然景象的短文，学习正确停顿和感受季节变化。",
+              "topics": [
+                { "id": "chinese-g1s1-u4-t1", "title": "轻声与停顿朗读" },
+                { "id": "chinese-g1s1-u4-t2", "title": "自然景象词语积累" },
+                { "id": "chinese-g1s1-u4-t3", "title": "认识自然段" }
+              ]
+            },
+            {
+              "id": "chinese-g1s1-u5",
+              "title": "第五单元 校园与生活识字",
+              "summary": "结合偏旁归类识记生活常用字，培养良好学习与生活习惯。",
+              "topics": [
+                { "id": "chinese-g1s1-u5-t1", "title": "偏旁归类识字法" },
+                { "id": "chinese-g1s1-u5-t2", "title": "反义词与量词搭配" },
+                { "id": "chinese-g1s1-u5-t3", "title": "笔顺规则入门" }
+              ]
+            },
+            {
+              "id": "chinese-g1s1-u6",
+              "title": "第六单元 想象与童趣",
+              "summary": "阅读富有想象力的小短文和童谣，感受语言韵律与画面感。",
+              "topics": [
+                { "id": "chinese-g1s1-u6-t1", "title": "叠词与形象表达" },
+                { "id": "chinese-g1s1-u6-t2", "title": "朗读角色语气模仿" },
+                { "id": "chinese-g1s1-u6-t3", "title": "方位词在句子中的运用" }
+              ]
+            },
+            {
+              "id": "chinese-g1s1-u7",
+              "title": "第七单元 儿童成长",
+              "summary": "联系生活体验读懂小故事，学习用完整的一句话表达想法。",
+              "topics": [
+                { "id": "chinese-g1s1-u7-t1", "title": "读懂故事里的人物想法" },
+                { "id": "chinese-g1s1-u7-t2", "title": "把一句话说完整" },
+                { "id": "chinese-g1s1-u7-t3", "title": "常见形近字辨析" }
+              ]
+            },
+            {
+              "id": "chinese-g1s1-u8",
+              "title": "第八单元 趣味阅读与观察",
+              "summary": "借助图画猜字读文，尝试观察事物特征并复述简单情节。",
+              "topics": [
+                { "id": "chinese-g1s1-u8-t1", "title": "看图猜字与读文" },
+                { "id": "chinese-g1s1-u8-t2", "title": "提取短文关键信息" },
+                { "id": "chinese-g1s1-u8-t3", "title": "看图说话与写话起步" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "一年级下册",
+          "units": [
+            {
+              "id": "chinese-g1s2-u1",
+              "title": "第一单元 识字与春天",
+              "summary": "通过四季、姓氏、字谜等趣味识字形式巩固汉语拼音字母表。",
+              "topics": [
+                { "id": "chinese-g1s2-u1-t1", "title": "汉语拼音字母表认读" },
+                { "id": "chinese-g1s2-u1-t2", "title": "熟字加减与猜字谜识字" },
+                { "id": "chinese-g1s2-u1-t3", "title": "描写春天的词语积累" }
+              ]
+            },
+            {
+              "id": "chinese-g1s2-u2",
+              "title": "第二单元 心愿与关爱",
+              "summary": "感受童真童趣与美好心愿，学习提取文章中的明显信息。",
+              "topics": [
+                { "id": "chinese-g1s2-u2-t1", "title": "找出文中的关键信息" },
+                { "id": "chinese-g1s2-u2-t2", "title": "短语搭配（的/地）初步感知" },
+                { "id": "chinese-g1s2-u2-t3", "title": "朗读抒情短文" }
+              ]
+            },
+            {
+              "id": "chinese-g1s2-u3",
+              "title": "第三单元 伙伴与分享",
+              "summary": "阅读关于友谊与合作的故事，学会联系上下文理解词语。",
+              "topics": [
+                { "id": "chinese-g1s2-u3-t1", "title": "音序查字法入门" },
+                { "id": "chinese-g1s2-u3-t2", "title": "联系上下文理解词义" },
+                { "id": "chinese-g1s2-u3-t3", "title": "复述伙伴故事" }
+              ]
+            },
+            {
+              "id": "chinese-g1s2-u4",
+              "title": "第四单元 家人与亲情",
+              "summary": "感受家庭温暖与亲情，学习长句子的正确停顿与朗读。",
+              "topics": [
+                { "id": "chinese-g1s2-u4-t1", "title": "长句子停顿与节奏" },
+                { "id": "chinese-g1s2-u4-t2", "title": "亲情主题词语与古诗朗读" },
+                { "id": "chinese-g1s2-u4-t3", "title": "仿写简单句式" }
+              ]
+            },
+            {
+              "id": "chinese-g1s2-u5",
+              "title": "第五单元 动物与生活识字",
+              "summary": "利用形声字构字规律大量识字，体会儿歌中的动物特征。",
+              "topics": [
+                { "id": "chinese-g1s2-u5-t1", "title": "形声字形旁表义规律" },
+                { "id": "chinese-g1s2-u5-t2", "title": "动词与生活动作辨析" },
+                { "id": "chinese-g1s2-u5-t3", "title": "口语交际：打电话礼仪" }
+              ]
+            },
+            {
+              "id": "chinese-g1s2-u6",
+              "title": "第六单元 夏天风光",
+              "summary": "阅读描绘夏天的童诗与故事，积累拟声词与比喻句。",
+              "topics": [
+                { "id": "chinese-g1s2-u6-t1", "title": "感受夏天的动词与比喻" },
+                { "id": "chinese-g1s2-u6-t2", "title": "把句子写具体（谁+在哪里+做什么）" },
+                { "id": "chinese-g1s2-u6-t3", "title": "标点符号：句号、问号、感叹号" }
+              ]
+            },
+            {
+              "id": "chinese-g1s2-u7",
+              "title": "第七单元 好习惯与自我管理",
+              "summary": "读懂寓言与校园小故事，根据故事信息进行简单推断。",
+              "topics": [
+                { "id": "chinese-g1s2-u7-t1", "title": "依据情节做简单推断" },
+                { "id": "chinese-g1s2-u7-t2", "title": "通知格式与关键要素" },
+                { "id": "chinese-g1s2-u7-t3", "title": "看图写几句连贯的话" }
+              ]
+            },
+            {
+              "id": "chinese-g1s2-u8",
+              "title": "第八单元 科普与童话",
+              "summary": "借助图画阅读科普童话，了解自然小常识并读好对话。",
+              "topics": [
+                { "id": "chinese-g1s2-u8-t1", "title": "借助插图读懂长故事" },
+                { "id": "chinese-g1s2-u8-t2", "title": "读好疑问句与感叹句" },
+                { "id": "chinese-g1s2-u8-t3", "title": "科普童话信息梳理" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "二年级上册",
+          "units": [
+            {
+              "id": "chinese-g2s1-u1",
+              "title": "第一单元 大自然的秘密",
+              "summary": "在自然观察类童话与诗歌中体会动词精准运用，学习借助图片讲故事。",
+              "topics": [
+                { "id": "chinese-g2s1-u1-t1", "title": "精准动词的辨析与运用" },
+                { "id": "chinese-g2s1-u1-t2", "title": "借助图片和词语讲故事" },
+                { "id": "chinese-g2s1-u1-t3", "title": "自然科普短文信息提取" }
+              ]
+            },
+            {
+              "id": "chinese-g2s1-u2",
+              "title": "第二单元 识字与生活",
+              "summary": "通过场景歌、树之歌、拍手歌等归类识字，学会使用部首查字法。",
+              "topics": [
+                { "id": "chinese-g2s1-u2-t1", "title": "部首查字法步骤与应用" },
+                { "id": "chinese-g2s1-u2-t2", "title": "量词与事物特征搭配" },
+                { "id": "chinese-g2s1-u2-t3", "title": "四字词语与农事节气" }
+              ]
+            },
+            {
+              "id": "chinese-g2s1-u3",
+              "title": "第三单元 儿童生活",
+              "summary": "阅读儿童生活小故事，学习借助关键词句了解故事内容与人物心情。",
+              "topics": [
+                { "id": "chinese-g2s1-u3-t1", "title": "抓住关键词句理解人物心情" },
+                { "id": "chinese-g2s1-u3-t2", "title": "写话：介绍自己喜欢的玩具" },
+                { "id": "chinese-g2s1-u3-t3", "title": "多音字在语境中的辨音" }
+              ]
+            },
+            {
+              "id": "chinese-g2s1-u4",
+              "title": "第四单元 家乡与山水",
+              "summary": "欣赏描绘祖国山水的诗文，学会联系生活经验理解词语和展开想象。",
+              "topics": [
+                { "id": "chinese-g2s1-u4-t1", "title": "古诗画面想象入门" },
+                { "id": "chinese-g2s1-u4-t2", "title": "比喻句的辨认与仿写" },
+                { "id": "chinese-g2s1-u4-t3", "title": "留言条格式与写作练习" }
+              ]
+            },
+            {
+              "id": "chinese-g2s1-u5",
+              "title": "第五单元 寓言与思维",
+              "summary": "读懂经典寓言故事，初步体会故事背后蕴含的道理。",
+              "topics": [
+                { "id": "chinese-g2s1-u5-t1", "title": "从寓言情节理解道理" },
+                { "id": "chinese-g2s1-u5-t2", "title": "把句子写生动（加修饰语）" },
+                { "id": "chinese-g2s1-u5-t3", "title": "语气词与反问句初识" }
+              ]
+            },
+            {
+              "id": "chinese-g2s1-u6",
+              "title": "第六单元 榜样与品格",
+              "summary": "阅读伟人与榜样故事，学习抓住人物行为体会优秀品质。",
+              "topics": [
+                { "id": "chinese-g2s1-u6-t1", "title": "通过关键词句体会人物品质" },
+                { "id": "chinese-g2s1-u6-t2", "title": "标点符号综合运用" },
+                { "id": "chinese-g2s1-u6-t3", "title": "按顺序讲一个小故事" }
+              ]
+            },
+            {
+              "id": "chinese-g2s1-u7",
+              "title": "第七单元 想象世界",
+              "summary": "展开大胆想象阅读童话与诗歌，学习默读与看图写有趣的故事。",
+              "topics": [
+                { "id": "chinese-g2s1-u7-t1", "title": "默读不出声、不指读" },
+                { "id": "chinese-g2s1-u7-t2", "title": "拟人修辞的初步感知" },
+                { "id": "chinese-g2s1-u7-t3", "title": "看图展开想象写话" }
+              ]
+            },
+            {
+              "id": "chinese-g2s1-u8",
+              "title": "第八单元 相处与智慧",
+              "summary": "在有趣的小故事中学习辩证看问题，巩固查字典与综合阅读能力。",
+              "topics": [
+                { "id": "chinese-g2s1-u8-t1", "title": "多角度思考故事人物" },
+                { "id": "chinese-g2s1-u8-t2", "title": "形声字与近义词辨析" },
+                { "id": "chinese-g2s1-u8-t3", "title": "综合阅读信息整理" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "二年级下册",
+          "units": [
+            {
+              "id": "chinese-g2s2-u1",
+              "title": "第一单元 春天的脚步",
+              "summary": "在春天的诗文中体会语言韵律，练习注意语气和重音朗读。",
+              "topics": [
+                { "id": "chinese-g2s2-u1-t1", "title": "朗读的语气与重音" },
+                { "id": "chinese-g2s2-u1-t2", "title": "春天主题词语与古诗积累" },
+                { "id": "chinese-g2s2-u1-t3", "title": "按观察顺序说说春天的发现" }
+              ]
+            },
+            {
+              "id": "chinese-g2s2-u2",
+              "title": "第二单元 关爱与奉献",
+              "summary": "阅读关爱他人主题课文，学习通过句子想象画面并理解一词多义。",
+              "topics": [
+                { "id": "chinese-g2s2-u2-t1", "title": "边读边想象画面" },
+                { "id": "chinese-g2s2-u2-t2", "title": "同一词语在不同语境中的意思" },
+                { "id": "chinese-g2s2-u2-t3", "title": "写话：介绍我的好朋友" }
+              ]
+            },
+            {
+              "id": "chinese-g2s2-u3",
+              "title": "第三单元 传统文化识字",
+              "summary": "了解传统节日、汉字演变与饮食文化，掌握偏旁表义规律。",
+              "topics": [
+                { "id": "chinese-g2s2-u3-t1", "title": "偏旁表义归类识字" },
+                { "id": "chinese-g2s2-u3-t2", "title": "传统节日顺序与习俗" },
+                { "id": "chinese-g2s2-u3-t3", "title": "十二生肖与时间顺序" }
+              ]
+            },
+            {
+              "id": "chinese-g2s2-u4",
+              "title": "第四单元 童心与想象",
+              "summary": "运用学到的词语写小故事，学会按时间先后表达想象情节。",
+              "topics": [
+                { "id": "chinese-g2s2-u4-t1", "title": "运用形容心情的词语" },
+                { "id": "chinese-g2s2-u4-t2", "title": "按时间顺序写图画故事" },
+                { "id": "chinese-g2s2-u4-t3", "title": "联想与创意表达" }
+              ]
+            },
+            {
+              "id": "chinese-g2s2-u5",
+              "title": "第五单元 办法与思考",
+              "summary": "在寓言与生活故事中理解看问题、想办法的方法，体会人物神态动作。",
+              "topics": [
+                { "id": "chinese-g2s2-u5-t1", "title": "根据提示语读好对话" },
+                { "id": "chinese-g2s2-u5-t2", "title": "近义词构成的词语积累" },
+                { "id": "chinese-g2s2-u5-t3", "title": "联系生活谈启示" }
+              ]
+            },
+            {
+              "id": "chinese-g2s2-u6",
+              "title": "第六单元 大自然的奥秘",
+              "summary": "提取科学小品文中的主要信息，学会提出问题并寻找答案。",
+              "topics": [
+                { "id": "chinese-g2s2-u6-t1", "title": "提取自然科普信息" },
+                { "id": "chinese-g2s2-u6-t2", "title": "写话：写出心中的为什么" },
+                { "id": "chinese-g2s2-u6-t3", "title": "多音字与易错字辨析" }
+              ]
+            },
+            {
+              "id": "chinese-g2s2-u7",
+              "title": "第七单元 改变与成长",
+              "summary": "借助示意图讲童话故事，体会角色变化的过程。",
+              "topics": [
+                { "id": "chinese-g2s2-u7-t1", "title": "借助示意图梳理故事情节" },
+                { "id": "chinese-g2s2-u7-t2", "title": "比喻句与心情描写" },
+                { "id": "chinese-g2s2-u7-t3", "title": "写话：说说想养的小动物" }
+              ]
+            },
+            {
+              "id": "chinese-g2s2-u8",
+              "title": "第八单元 世界之初",
+              "summary": "阅读创世神话与童趣短文，学会根据内容进行合理想象。",
+              "topics": [
+                { "id": "chinese-g2s2-u8-t1", "title": "根据文本内容展开想象" },
+                { "id": "chinese-g2s2-u8-t2", "title": "时间顺序词的运用" },
+                { "id": "chinese-g2s2-u8-t3", "title": "推荐一部动画片或绘本" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "三年级上册",
+          "units": [
+            {
+              "id": "chinese-g3s1-u1",
+              "title": "第一单元 词句积累与校园生活",
+              "summary": "关注有新鲜感的词语和句子，感受丰富多彩的校园生活，学习写人物特点。",
+              "topics": [
+                { "id": "chinese-g3s1-u1-t1", "title": "关注有新鲜感的词句" },
+                { "id": "chinese-g3s1-u1-t2", "title": "抓住特点描写人物" },
+                { "id": "chinese-g3s1-u1-t3", "title": "校园主题习作起步" }
+              ]
+            },
+            {
+              "id": "chinese-g3s1-u2",
+              "title": "第二单元 观察日记与金秋美景",
+              "summary": "运用多种方法理解难懂的词语，学会细心观察并写好观察日记。",
+              "topics": [
+                { "id": "chinese-g3s1-u2-t1", "title": "多种方法理解难懂词语" },
+                { "id": "chinese-g3s1-u2-t2", "title": "秋日景物多感官观察" },
+                { "id": "chinese-g3s1-u2-t3", "title": "观察日记格式与写法" }
+              ]
+            },
+            {
+              "id": "chinese-g3s1-u3",
+              "title": "第三单元 童话要素与奇思妙想",
+              "summary": "感受童话丰富的想象力，识别童话三要素，尝试创编简单童话。",
+              "topics": [
+                { "id": "chinese-g3s1-u3-t1", "title": "童话的特点与三要素" },
+                { "id": "chinese-g3s1-u3-t2", "title": "人物心情与对话描写" },
+                { "id": "chinese-g3s1-u3-t3", "title": "创编童话故事起步" }
+              ]
+            },
+            {
+              "id": "chinese-g3s1-u4",
+              "title": "第四单元 预测阅读策略",
+              "summary": "一边读一边预测，顺着故事情节去猜想，学习根据线索验证预测。",
+              "topics": [
+                { "id": "chinese-g3s1-u4-t1", "title": "根据题目与插图做预测" },
+                { "id": "chinese-g3s1-u4-t2", "title": "依据生活经验与情节线索续编" },
+                { "id": "chinese-g3s1-u4-t3", "title": "对话引号与提示语标点规范" }
+              ]
+            },
+            {
+              "id": "chinese-g3s1-u5",
+              "title": "第五单元 古诗意象与四季山水",
+              "summary": "品味古典诗歌中的意象与画面感，体会诗人对自然山水的热爱。",
+              "topics": [
+                { "id": "chinese-g3s1-u5-t1", "title": "古诗中的常见意象解读" },
+                { "id": "chinese-g3s1-u5-t2", "title": "借助注释与画面理解诗意" },
+                { "id": "chinese-g3s1-u5-t3", "title": "诗句积累与情感体悟" }
+              ]
+            },
+            {
+              "id": "chinese-g3s1-u6",
+              "title": "第六单元 习作起步与围绕中心写",
+              "summary": "学习借助关键语句理解一段话的意思，尝试围绕一个意思写清楚一段话。",
+              "topics": [
+                { "id": "chinese-g3s1-u6-t1", "title": "找段落中心句与关键句" },
+                { "id": "chinese-g3s1-u6-t2", "title": "围绕一个意思把片段写具体" },
+                { "id": "chinese-g3s1-u6-t3", "title": "修改符号初步运用" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "三年级下册",
+          "units": [
+            {
+              "id": "chinese-g3s2-u1",
+              "title": "第一单元 可爱的生灵",
+              "summary": "边读边想象画面，体会优美生动的语句，学习把植物或小动物写清楚。",
+              "topics": [
+                { "id": "chinese-g3s2-u1-t1", "title": "品味优美生动的语句" },
+                { "id": "chinese-g3s2-u1-t2", "title": "观察植物外形与状态" },
+                { "id": "chinese-g3s2-u1-t3", "title": "动静结合描写景物" }
+              ]
+            },
+            {
+              "id": "chinese-g3s2-u2",
+              "title": "第二单元 寓言故事与道理",
+              "summary": "读寓言故事，明白其中的道理，并学习把图画内容写清楚。",
+              "topics": [
+                { "id": "chinese-g3s2-u2-t1", "title": "联系生活理解寓言寓意" },
+                { "id": "chinese-g3s2-u2-t2", "title": "神态与动作提示语写法" },
+                { "id": "chinese-g3s2-u2-t3", "title": "看图画写作文" }
+              ]
+            },
+            {
+              "id": "chinese-g3s2-u3",
+              "title": "第三单元 中华优秀传统文化",
+              "summary": "了解传统节日、造纸术与古建筑智慧，学习围绕一个意思写一段话。",
+              "topics": [
+                { "id": "chinese-g3s2-u3-t1", "title": "分析总分结构段落" },
+                { "id": "chinese-g3s2-u3-t2", "title": "按步骤介绍传统工艺" },
+                { "id": "chinese-g3s2-u3-t3", "title": "写传统节日见闻" }
+              ]
+            },
+            {
+              "id": "chinese-g3s2-u4",
+              "title": "第四单元 观察与发现",
+              "summary": "借助关键语句概括一段话的大意，学习按实验过程记录观察与思考。",
+              "topics": [
+                { "id": "chinese-g3s2-u4-t1", "title": "借助关键句概括段意" },
+                { "id": "chinese-g3s2-u4-t2", "title": "连接词梳理实验步骤" },
+                { "id": "chinese-g3s2-u4-t3", "title": "习作：记录一次小实验" }
+              ]
+            },
+            {
+              "id": "chinese-g3s2-u5",
+              "title": "第五单元 奇妙的想象",
+              "summary": "走进大胆奇特的想象世界，学习发挥想象编写新奇有趣的故事。",
+              "topics": [
+                { "id": "chinese-g3s2-u5-t1", "title": "逆向思维与想象构思" },
+                { "id": "chinese-g3s2-u5-t2", "title": "写出想象中的奇特经历" },
+                { "id": "chinese-g3s2-u5-t3", "title": "想象故事的开头与结尾" }
+              ]
+            },
+            {
+              "id": "chinese-g3s2-u6",
+              "title": "第六单元 多彩童年",
+              "summary": "综合运用多种方法理解难懂的句子，围绕人物特点写身边的人。",
+              "topics": [
+                { "id": "chinese-g3s2-u6-t1", "title": "多种方法理解难懂句子" },
+                { "id": "chinese-g3s2-u6-t2", "title": "通过事例展现人物特点" },
+                { "id": "chinese-g3s2-u6-t3", "title": "童年记忆中的细节描写" }
+              ]
+            },
+            {
+              "id": "chinese-g3s2-u7",
+              "title": "第七单元 天地奥秘",
+              "summary": "了解文章从哪几个方面把事物写清楚，初步学习整合信息介绍事物。",
+              "topics": [
+                { "id": "chinese-g3s2-u7-t1", "title": "梳理文章介绍事物的角度" },
+                { "id": "chinese-g3s2-u7-t2", "title": "寻物启事格式与要素" },
+                { "id": "chinese-g3s2-u7-t3", "title": "仿写拟人与比喻句" }
+              ]
+            },
+            {
+              "id": "chinese-g3s2-u8",
+              "title": "第八单元 有趣的故事",
+              "summary": "了解故事的主要内容，学习借助表格或示意图复述故事。",
+              "topics": [
+                { "id": "chinese-g3s2-u8-t1", "title": "按顺序复述长故事" },
+                { "id": "chinese-g3s2-u8-t2", "title": "概括人物主要经历" },
+                { "id": "chinese-g3s2-u8-t3", "title": "直述句与转述句初步转换" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "四年级上册",
+          "units": [
+            {
+              "id": "chinese-g4s1-u1",
+              "title": "第一单元 自然之美",
+              "summary": "边读边想象画面，感受自然奇观与声光色彩变化，推荐一处好地方。",
+              "topics": [
+                { "id": "chinese-g4s1-u1-t1", "title": "多感官想象文章画面" },
+                { "id": "chinese-g4s1-u1-t2", "title": "按游览或时间顺序写景" },
+                { "id": "chinese-g4s1-u1-t3", "title": "习作：推荐一个好地方" }
+              ]
+            },
+            {
+              "id": "chinese-g4s1-u2",
+              "title": "第二单元 提问策略阅读",
+              "summary": "阅读时尝试从内容、写法、启示等不同角度提出问题并思考。",
+              "topics": [
+                { "id": "chinese-g4s1-u2-t1", "title": "多角度提出阅读问题" },
+                { "id": "chinese-g4s1-u2-t2", "title": "筛选对理解课文有帮助的问题" },
+                { "id": "chinese-g4s1-u2-t3", "title": "排比与设问句式体会" }
+              ]
+            },
+            {
+              "id": "chinese-g4s1-u3",
+              "title": "第三单元 处处留心皆学问",
+              "summary": "体会文章准确生动的表达，学习连续细致的观察并写观察日记。",
+              "topics": [
+                { "id": "chinese-g4s1-u3-t1", "title": "准确严谨的用词赏析" },
+                { "id": "chinese-g4s1-u3-t2", "title": "连续观察与变化记录" },
+                { "id": "chinese-g4s1-u3-t3", "title": "图文结合撰写观察日记" }
+              ]
+            },
+            {
+              "id": "chinese-g4s1-u4",
+              "title": "第四单元 神话传说",
+              "summary": "了解故事的起因、经过、结果，感受神话中神奇的想象与人物形象。",
+              "topics": [
+                { "id": "chinese-g4s1-u4-t1", "title": "把握记叙文六要素与起因经过结果" },
+                { "id": "chinese-g4s1-u4-t2", "title": "体会神话故事的神奇之处" },
+                { "id": "chinese-g4s1-u4-t3", "title": "想象与神话人物共度一天" }
+              ]
+            },
+            {
+              "id": "chinese-g4s1-u5",
+              "title": "第五单元 习作单元：把一件事写清楚",
+              "summary": "了解作者如何把事情写清楚，按一定顺序写自己亲身经历的一件事。",
+              "topics": [
+                { "id": "chinese-g4s1-u5-t1", "title": "按发展顺序写清事情经过" },
+                { "id": "chinese-g4s1-u5-t2", "title": "细节描写（看到/听到/想到）" },
+                { "id": "chinese-g4s1-u5-t3", "title": "叙事习作选材与提纲" }
+              ]
+            },
+            {
+              "id": "chinese-g4s1-u6",
+              "title": "第六单元 童年成长与批注",
+              "summary": "学习用批注的方法阅读，通过人物动作、语言、神态体会心情。",
+              "topics": [
+                { "id": "chinese-g4s1-u6-t1", "title": "批注阅读的方法与角度" },
+                { "id": "chinese-g4s1-u6-t2", "title": "动作语言神态体现人物心情" },
+                { "id": "chinese-g4s1-u6-t3", "title": "记一次有趣的游戏" }
+              ]
+            },
+            {
+              "id": "chinese-g4s1-u7",
+              "title": "第七单元 家国情怀",
+              "summary": "关注主要人物和事件，学习把握文章的主要内容，练习写书信。",
+              "topics": [
+                { "id": "chinese-g4s1-u7-t1", "title": "串联主要人物和事件概括全文" },
+                { "id": "chinese-g4s1-u7-t2", "title": "书信格式与礼貌用语" },
+                { "id": "chinese-g4s1-u7-t3", "title": "边塞诗与爱国主题积累" }
+              ]
+            },
+            {
+              "id": "chinese-g4s1-u8",
+              "title": "第八单元 历史传说与简要复述",
+              "summary": "了解历史故事中的智慧，学习抓住主要情节进行简要复述。",
+              "topics": [
+                { "id": "chinese-g4s1-u8-t1", "title": "简要复述的删繁就简方法" },
+                { "id": "chinese-g4s1-u8-t2", "title": "长话短说与写具体对比" },
+                { "id": "chinese-g4s1-u8-t3", "title": "写出令自己心儿怦怦跳的事" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "四年级下册",
+          "units": [
+            {
+              "id": "chinese-g4s2-u1",
+              "title": "第一单元 乡村生活",
+              "summary": "抓住关键语句，初步体会课文表达的思想感情，写自己喜爱的乐园。",
+              "topics": [
+                { "id": "chinese-g4s2-u1-t1", "title": "借助关键句体会情感" },
+                { "id": "chinese-g4s2-u1-t2", "title": "田园诗词画面赏析" },
+                { "id": "chinese-g4s2-u1-t3", "title": "写清楚乐园里的活动与感受" }
+              ]
+            },
+            {
+              "id": "chinese-g4s2-u2",
+              "title": "第二单元 科普与探索",
+              "summary": "阅读时能提出不懂的问题，并试着通过上下文、资料等方法解决。",
+              "topics": [
+                { "id": "chinese-g4s2-u2-t1", "title": "解决阅读疑难的常见策略" },
+                { "id": "chinese-g4s2-u2-t2", "title": "说明方法初识（作比较/打比方）" },
+                { "id": "chinese-g4s2-u2-t3", "title": "写一种奇思妙想的发明" }
+              ]
+            },
+            {
+              "id": "chinese-g4s2-u3",
+              "title": "第三单元 现代诗歌",
+              "summary": "初步了解现代诗的特点，体会诗歌表达的情感与韵律美。",
+              "topics": [
+                { "id": "chinese-g4s2-u3-t1", "title": "现代诗的节奏与意境" },
+                { "id": "chinese-g4s2-u3-t2", "title": "诗歌仿写与意象组合" },
+                { "id": "chinese-g4s2-u3-t3", "title": "合作编小诗集与摘抄" }
+              ]
+            },
+            {
+              "id": "chinese-g4s2-u4",
+              "title": "第四单元 动物朋友",
+              "summary": "体会作家如何表达对动物的喜爱之情，学习明贬实褒等写作手法。",
+              "topics": [
+                { "id": "chinese-g4s2-u4-t1", "title": "明贬实褒与拟人表达" },
+                { "id": "chinese-g4s2-u4-t2", "title": "动物特点与生活习性描写" },
+                { "id": "chinese-g4s2-u4-t3", "title": "介绍我的动物朋友" }
+              ]
+            },
+            {
+              "id": "chinese-g4s2-u5",
+              "title": "第五单元 习作单元：游记",
+              "summary": "了解课文按游览顺序写景物的方法，学会使用过渡句写出景物变化。",
+              "topics": [
+                { "id": "chinese-g4s2-u5-t1", "title": "绘制游览路线图理清顺序" },
+                { "id": "chinese-g4s2-u5-t2", "title": "移步换景与过渡句运用" },
+                { "id": "chinese-g4s2-u5-t3", "title": "按游览顺序写一处景物" }
+              ]
+            },
+            {
+              "id": "chinese-g4s2-u6",
+              "title": "第六单元 成长故事",
+              "summary": "学习把握长文章的主要内容，给各部分拟定简洁的小标题。",
+              "topics": [
+                { "id": "chinese-g4s2-u6-t1", "title": "给长文章列小标题" },
+                { "id": "chinese-g4s2-u6-t2", "title": "比喻修辞的不同感情色彩" },
+                { "id": "chinese-g4s2-u6-t3", "title": "记录自己学会的一样本领" }
+              ]
+            },
+            {
+              "id": "chinese-g4s2-u7",
+              "title": "第七单元 人物品质",
+              "summary": "从人物的语言、动作等描写中感受人物品质，学会写出自己的特点。",
+              "topics": [
+                { "id": "chinese-g4s2-u7-t1", "title": "多维度分析人物品质" },
+                { "id": "chinese-g4s2-u7-t2", "title": "连续动作描写练习" },
+                { "id": "chinese-g4s2-u7-t3", "title": "自画像作文写作" }
+              ]
+            },
+            {
+              "id": "chinese-g4s2-u8",
+              "title": "第八单元 奇妙的童话",
+              "summary": "感受童话的奇妙，体会人物真善美的形象，尝试按新思路改编故事。",
+              "topics": [
+                { "id": "chinese-g4s2-u8-t1", "title": "对比手法突出人物形象" },
+                { "id": "chinese-g4s2-u8-t2", "title": "经典童话新编构思" },
+                { "id": "chinese-g4s2-u8-t3", "title": "文言小故事初步认读" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "五年级上册",
+          "units": [
+            {
+              "id": "chinese-g5s1-u1",
+              "title": "第一单元 万物有灵",
+              "summary": "初步了解课文借助具体事物抒发感情的方法，写出自己对某事物的喜爱。",
+              "topics": [
+                { "id": "chinese-g5s1-u1-t1", "title": "借物抒情与象征手法" },
+                { "id": "chinese-g5s1-u1-t2", "title": "对比突出事物特征" },
+                { "id": "chinese-g5s1-u1-t3", "title": "习作：我的心爱之物" }
+              ]
+            },
+            {
+              "id": "chinese-g5s1-u2",
+              "title": "第二单元 提高阅读速度",
+              "summary": "学习连词成句地读、带着问题读等提速方法，结合具体事例写人物特点。",
+              "topics": [
+                { "id": "chinese-g5s1-u2-t1", "title": "提高默读速度的核心方法" },
+                { "id": "chinese-g5s1-u2-t2", "title": "抓住关键词句快速把握大意" },
+                { "id": "chinese-g5s1-u2-t3", "title": "用典型事例写出漫画式人物" }
+              ]
+            },
+            {
+              "id": "chinese-g5s1-u3",
+              "title": "第三单元 民间故事",
+              "summary": "了解课文内容并练习创造性复述，学习缩写故事的方法。",
+              "topics": [
+                { "id": "chinese-g5s1-u3-t1", "title": "民间故事的创造性复述" },
+                { "id": "chinese-g5s1-u3-t2", "title": "故事缩写：摘录与删减" },
+                { "id": "chinese-g5s1-u3-t3", "title": "口语与书面表达转换" }
+              ]
+            },
+            {
+              "id": "chinese-g5s1-u4",
+              "title": "第四单元 家国责任",
+              "summary": "结合查找的资料体会课文表达的思想感情，学习列提纲写想象作文。",
+              "topics": [
+                { "id": "chinese-g5s1-u4-t1", "title": "结合时代背景资料理解文章" },
+                { "id": "chinese-g5s1-u4-t2", "title": "分段表述与列习作提纲" },
+                { "id": "chinese-g5s1-u4-t3", "title": "爱国古诗与散文情感体悟" }
+              ]
+            },
+            {
+              "id": "chinese-g5s1-u5",
+              "title": "第五单元 习作单元：说明性文章",
+              "summary": "阅读简单的说明性文章，了解基本的说明方法并尝试介绍一种事物。",
+              "topics": [
+                { "id": "chinese-g5s1-u5-t1", "title": "列数字、举例子、作比较、打比方" },
+                { "id": "chinese-g5s1-u5-t2", "title": "说明文语言准确与生动的统一" },
+                { "id": "chinese-g5s1-u5-t3", "title": "搜集资料写说明性短文" }
+              ]
+            },
+            {
+              "id": "chinese-g5s1-u6",
+              "title": "第六单元 舐犊情深",
+              "summary": "注意体会作者描写的场景、细节中蕴含的感情，学习写好亲情故事。",
+              "topics": [
+                { "id": "chinese-g5s1-u6-t1", "title": "从场景与细节体会深层情感" },
+                { "id": "chinese-g5s1-u6-t2", "title": "理解文章结尾的艺术作用" },
+                { "id": "chinese-g5s1-u6-t3", "title": "用细节表达真实感受" }
+              ]
+            },
+            {
+              "id": "chinese-g5s1-u7",
+              "title": "第七单元 四时景物",
+              "summary": "初步体会课文中的静态描写和动态描写，学习把景物的变化写出来。",
+              "topics": [
+                { "id": "chinese-g5s1-u7-t1", "title": "静态描写与动态描写赏析" },
+                { "id": "chinese-g5s1-u7-t2", "title": "景物变化与时间推移描写" },
+                { "id": "chinese-g5s1-u7-t3", "title": "习作：描摹即景变化" }
+              ]
+            },
+            {
+              "id": "chinese-g5s1-u8",
+              "title": "第八单元 读书明智",
+              "summary": "根据要求梳理信息并把握内容要点，联系自身体验推荐一本书。",
+              "topics": [
+                { "id": "chinese-g5s1-u8-t1", "title": "梳理并概括读书方法要点" },
+                { "id": "chinese-g5s1-u8-t2", "title": "分条阐述推荐理由" },
+                { "id": "chinese-g5s1-u8-t3", "title": "古文读书名言理解" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "五年级下册",
+          "units": [
+            {
+              "id": "chinese-g5s2-u1",
+              "title": "第一单元 童年往事",
+              "summary": "体会课文表达的思想感情，把一件事中的重点部分写具体。",
+              "topics": [
+                { "id": "chinese-g5s2-u1-t1", "title": "对比与借景抒情体会情感" },
+                { "id": "chinese-g5s2-u1-t2", "title": "把事情重点部分写具体" },
+                { "id": "chinese-g5s2-u1-t3", "title": "童年主题古诗三首赏析" }
+              ]
+            },
+            {
+              "id": "chinese-g5s2-u2",
+              "title": "第二单元 古典名著阅读",
+              "summary": "初步学习阅读古典名著的方法，借助上下文猜测词意并学写读后感。",
+              "topics": [
+                { "id": "chinese-g5s2-u2-t1", "title": "阅读古典名著的猜读方法" },
+                { "id": "chinese-g5s2-u2-t2", "title": "结合情节评价经典人物形象" },
+                { "id": "chinese-g5s2-u2-t3", "title": "读后感的结构与写法" }
+              ]
+            },
+            {
+              "id": "chinese-g5s2-u3",
+              "title": "第三单元 综合性学习：汉字",
+              "summary": "感受汉字的趣味与历史演变，学习搜集资料并撰写简单的研究报告。",
+              "topics": [
+                { "id": "chinese-g5s2-u3-t1", "title": "汉字演变（甲骨文到楷书）" },
+                { "id": "chinese-g5s2-u3-t2", "title": "谐音歇后语与字谜文化" },
+                { "id": "chinese-g5s2-u3-t3", "title": "简单研究报告框架与撰写" }
+              ]
+            },
+            {
+              "id": "chinese-g5s2-u4",
+              "title": "第四单元 责任与担当",
+              "summary": "通过课文中动作、语言、神态描写体会人物的内心活动。",
+              "topics": [
+                { "id": "chinese-g5s2-u4-t1", "title": "从外在描写揣摩人物内心" },
+                { "id": "chinese-g5s2-u4-t2", "title": "尝试表现人物反常情绪变化" },
+                { "id": "chinese-g5s2-u4-t3", "title": "侧面烘托写法体会" }
+              ]
+            },
+            {
+              "id": "chinese-g5s2-u5",
+              "title": "第五单元 习作单元：把一个人写活",
+              "summary": "学习描写人物的基本方法，初步运用多种描写方法具体表现人物特点。",
+              "topics": [
+                { "id": "chinese-g5s2-u5-t1", "title": "外貌、神态、动作、心理综合描写" },
+                { "id": "chinese-g5s2-u5-t2", "title": "选择典型事例表现人物特征" },
+                { "id": "chinese-g5s2-u5-t3", "title": "习作：形形色色的人" }
+              ]
+            },
+            {
+              "id": "chinese-g5s2-u6",
+              "title": "第六单元 思维的火花",
+              "summary": "了解人物的思维过程，加深对课文内容的理解，学写神奇的探险故事。",
+              "topics": [
+                { "id": "chinese-g5s2-u6-t1", "title": "梳理故事人物的推理与思维过程" },
+                { "id": "chinese-g5s2-u6-t2", "title": "文言文言简意赅与古今异义初识" },
+                { "id": "chinese-g5s2-u6-t3", "title": "情节波折的探险故事写作" }
+              ]
+            },
+            {
+              "id": "chinese-g5s2-u7",
+              "title": "第七单元 世界各地风情",
+              "summary": "体会静态描写和动态描写的表达效果，搜集资料介绍一处文化遗产。",
+              "topics": [
+                { "id": "chinese-g5s2-u7-t1", "title": "异域风情中的动静结合赏析" },
+                { "id": "chinese-g5s2-u7-t2", "title": "整合资料清晰介绍世界遗产" },
+                { "id": "chinese-g5s2-u7-t3", "title": "景物描写中的情绪渲染" }
+              ]
+            },
+            {
+              "id": "chinese-g5s2-u8",
+              "title": "第八单元 幽默与智慧",
+              "summary": "感受课文风趣的语言，结合生活观察学看漫画并写出自己的思考。",
+              "topics": [
+                { "id": "chinese-g5s2-u8-t1", "title": "品味风趣幽默的对话语言" },
+                { "id": "chinese-g5s2-u8-t2", "title": "文言小品与敏捷应答" },
+                { "id": "chinese-g5s2-u8-t3", "title": "看漫画写启示与思考" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "subject": "english",
+  "grade": 3,
+  "semester": 2,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g3s2-1",
+      "unitId": "english-g3s2-u1",
+      "title": "The Morning Train",
+      "level": "L3-B",
+      "lang": "en-US",
+      "summary": "Leo and his dad take a morning train to visit Grandma and notice many things they can see and hear on the way.",
+      "paragraphs": [
+        {
+          "text": "On Saturday morning, Leo and his dad walk to the station. They are going to Grandma's house by train.",
+          "translation": "星期六早上，利奥和爸爸走到车站。他们要坐火车去奶奶家。"
+        },
+        {
+          "text": "\"Listen! What can you hear?\" Dad asks. Leo hears a loud \"Choo-choo!\" The blue train is coming.",
+          "translation": "“听！你能听到什么？”爸爸问。利奥听到一声响亮的“呜——呜！”蓝色的火车开过来了。"
+        },
+        {
+          "text": "Leo sits by the window. He asks, \"What can you see outside, Dad?\"",
+          "translation": "利奥坐在窗边。他问：“爸爸，你在外面能看到什么？”"
+        },
+        {
+          "text": "\"I can see green trees, a wide river, and a small ship on the water,\" Dad smiles.",
+          "translation": "“我能看到绿色的树、宽宽的河，还有水面上的一艘小轮船，”爸爸笑着说。"
+        },
+        {
+          "text": "Look up! An aeroplane flies across the blue sky. \"What a wonderful trip!\" Leo says happily.",
+          "translation": "往上看！一架飞机飞过蓝天。“多棒的旅行啊！”利奥开心地说。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "station",
+          "meaning": "车站"
+        },
+        {
+          "word": "loud",
+          "meaning": "响亮的"
+        },
+        {
+          "word": "outside",
+          "meaning": "在外面"
+        },
+        {
+          "word": "wonderful",
+          "meaning": "精彩的、极好的"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g3s2-1-q1",
+          "type": "single_choice",
+          "prompt": "How do Leo and his dad go to Grandma's house?",
+          "speakText": "How do Leo and his dad go to Grandma's house?",
+          "options": [
+            "By bus",
+            "By train",
+            "By ship",
+            "By aeroplane"
+          ],
+          "answer": "By train",
+          "explanation": "第一段说 They are going to Grandma's house by train.（坐火车去）。"
+        },
+        {
+          "id": "en-story-g3s2-1-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出爸爸在河面上看到了什么。",
+          "speakText": "Dad can see a small ship on the water.",
+          "options": [
+            "一架飞机",
+            "一辆公交车",
+            "一艘小轮船",
+            "一只小鸟"
+          ],
+          "answer": "一艘小轮船",
+          "explanation": "第四段说 Dad sees a small ship on the water.（水面上的一艘小轮船）。"
+        },
+        {
+          "id": "en-story-g3s2-1-q3",
+          "type": "true_false",
+          "prompt": "The train in the story is red.",
+          "speakText": "The train in the story is red.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "错",
+          "explanation": "第二段写道 The blue train is coming.（火车是蓝色的，不是红色的）。"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g3s2-2",
+      "unitId": "english-g3s2-u2",
+      "title": "Grandma's Fruit Picnic",
+      "level": "L3-B",
+      "lang": "en-US",
+      "summary": "Amy and her brother have a sunny picnic in the park and taste sweet, sour, and salty snacks.",
+      "paragraphs": [
+        {
+          "text": "It is a sunny Sunday. Amy and her brother Tom go to the park for a picnic with Grandma.",
+          "translation": "这是一个阳光明媚的星期天。艾米和弟弟汤姆和奶奶一起去公园野餐。"
+        },
+        {
+          "text": "Grandma opens a big basket. There are red apples, yellow lemons, and small potato chips.",
+          "translation": "奶奶打开一个大篮子。里面有红苹果、黄柠檬和小薯片。"
+        },
+        {
+          "text": "Amy takes a bite of an apple. \"How does it taste?\" Grandma asks. \"It is sweet and juicy!\" says Amy.",
+          "translation": "艾米咬了一口苹果。“尝起来怎么样？”奶奶问。“又甜又多汁！”艾米说。"
+        },
+        {
+          "text": "Tom tries a tiny piece of lemon. His face turns funny! \"Oh no! It is very sour!\"",
+          "translation": "汤姆尝了一小片柠檬。他的脸变得好好笑！“哦不！它太酸了！”"
+        },
+        {
+          "text": "Then they share the salty chips and laugh together under the big green tree.",
+          "translation": "然后他们一起分享咸咸的薯片，在大绿树下开心地笑了起来。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "picnic",
+          "meaning": "野餐"
+        },
+        {
+          "word": "basket",
+          "meaning": "篮子"
+        },
+        {
+          "word": "juicy",
+          "meaning": "多汁的"
+        },
+        {
+          "word": "share",
+          "meaning": "分享"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g3s2-2-q1",
+          "type": "single_choice",
+          "prompt": "How does the red apple taste?",
+          "speakText": "How does the red apple taste?",
+          "options": [
+            "Sour",
+            "Bitter",
+            "Sweet and juicy",
+            "Salty"
+          ],
+          "answer": "Sweet and juicy",
+          "explanation": "第三段艾米说：It is sweet and juicy!（又甜又多汁）。"
+        },
+        {
+          "id": "en-story-g3s2-2-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出柠檬是什么味道。",
+          "speakText": "The lemon is very sour.",
+          "options": [
+            "甜的",
+            "酸的",
+            "咸的",
+            "苦的"
+          ],
+          "answer": "酸的",
+          "explanation": "第四段汤姆说：It is very sour!（它非常酸）。"
+        },
+        {
+          "id": "en-story-g3s2-2-q3",
+          "type": "true_false",
+          "prompt": "Amy, Tom, and Grandma share salty potato chips under a big tree.",
+          "speakText": "They share salty potato chips under a big tree.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "对",
+          "explanation": "最后一段说 Then they share the salty chips and laugh together under the big green tree."
+        }
+      ]
+    }
+  ]
+}

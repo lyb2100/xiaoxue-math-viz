@@ -1,0 +1,304 @@
+{
+  "subject": "math",
+  "grade": 5,
+  "semester": 1,
+  "edition": "沪教版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "math-g5s1-u2-l1",
+      "unitId": "math-g5s1-u2",
+      "title": "小数乘除法与积商近似数",
+      "durationMin": 12,
+      "summary": "掌握小数点移动与小数乘除法法则，会用四舍五入法求积与商的近似数。",
+      "vizLinks": [
+        {
+          "label": "小数乘法可视化",
+          "href": "../小学/小数乘法.html"
+        },
+        {
+          "label": "小数除法可视化",
+          "href": "../小学/小数除法.html"
+        },
+        {
+          "label": "估算思维拔高",
+          "href": "../拔高区/gu-suan.html"
+        }
+      ],
+      "knowledgePoints": [
+        {
+          "title": "小数乘法的积小数位数",
+          "content": "先按整数乘，再看两个因数共有几位小数，就从积的右边起数出几位点小数点。",
+          "tip": "积的末尾有0先点小数点，再去0。"
+        },
+        {
+          "title": "除数是小数的除法",
+          "content": "根据商不变性质，把除数和被除数的小数点向右移动相同位数，化为整数再除。",
+          "tip": "被除数位数不够时，末尾要用0补足。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g5s1-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "计算 2.4 × 0.5 的结果是（ ）。",
+          "speakText": "计算 2点4 乘 0点5 的结果是多少？",
+          "options": ["0.12", "1.2", "12", "1.02"],
+          "answer": "1.2",
+          "explanation": "24 × 5 = 120，两个因数共有 2 位小数，点上小数点得 1.20，去掉末尾 0 是 1.2。"
+        },
+        {
+          "id": "math-g5s1-u2-l1-q2",
+          "type": "true_false",
+          "prompt": "计算 3.6 ÷ 0.04 时，可以转化为 360 ÷ 4 来计算，结果是 90。",
+          "speakText": "判断对错：计算 3点6 除以 0点04 时，可以转化为 360 除以 4 来计算，结果是 90。",
+          "options": ["正确", "错误"],
+          "answer": "正确",
+          "explanation": "除数 0.04 和被除数 3.6 同时乘 100，小数点向右移两位，商不变：360 ÷ 4 = 90。"
+        },
+        {
+          "id": "math-g5s1-u2-l1-q3",
+          "type": "fill_blank",
+          "prompt": "1.25 × 8.8 = 1.25 × 8 + 1.25 × 0.8 = ______。",
+          "speakText": "1点25 乘 8点8 等于 1点25 乘 8 加 1点25 乘 0点8，结果是多少？",
+          "answer": "11",
+          "explanation": "利用乘法分配律：1.25 × 8 = 10，1.25 × 0.8 = 1，10 + 1 = 11。"
+        },
+        {
+          "id": "math-g5s1-u2-l1-q4",
+          "type": "order_sequence",
+          "prompt": "把计算 7.2 ÷ 0.12 的正确步骤按先后顺序排好：",
+          "speakText": "把计算 7点2 除以 0点12 的正确步骤按先后顺序排好。",
+          "items": [
+            "算出 720 ÷ 12 = 60",
+            "把除数 0.12 扩大 100 倍变成 12",
+            "把被除数 7.2 同步扩大 100 倍变成 720"
+          ],
+          "correctOrder": [
+            "把除数 0.12 扩大 100 倍变成 12",
+            "把被除数 7.2 同步扩大 100 倍变成 720",
+            "算出 720 ÷ 12 = 60"
+          ],
+          "answer": "ordered",
+          "explanation": "先看除数有几位小数，把它变成整数，再把被除数向右移相同位数（补0），最后再除。"
+        }
+      ],
+      "visualKey": "math-place-value",
+      "preview": {
+        "question": "一个非零数乘 0.8，积比原来的数大还是小？",
+        "visualKey": "math-place-value",
+        "emoji": "🔢",
+        "options": ["变大", "变小", "不变"],
+        "hint": "0.8 小于 1 哦，相当于只取它的一部分。",
+        "answerReveal": "乘一个小于 1 的正数，积会比原来的数小。"
+      },
+      "flashcards": [
+        {
+          "front": "小数点移位口诀",
+          "back": "右移扩大左移缩，除数变整同步挪。",
+          "emoji": "➡️"
+        },
+        {
+          "front": "积的大小规律",
+          "back": "非零数乘大于1的数变大，乘小于1的数变小。",
+          "emoji": "📈"
+        }
+      ],
+      "parentPrompt": "超市买菜时，让孩子心算 1.5 千克苹果乘每千克单价，并估一估大约要付多少钱！"
+    },
+    {
+      "id": "math-g5s1-u4-l1",
+      "unitId": "math-g5s1-u4",
+      "title": "用字母表示数与解简易方程",
+      "durationMin": 12,
+      "summary": "学会用含有字母的式子表示数量关系，理解等式性质并能熟练解简易方程。",
+      "vizLinks": [
+        {
+          "label": "简易方程可视化",
+          "href": "../小学/简易方程.html"
+        },
+        {
+          "label": "方程应用题拔高",
+          "href": "../拔高区/fang-cheng-ying-yong.html"
+        },
+        {
+          "label": "等量代换思维",
+          "href": "../拔高区/deng-liang-dai-huan.html"
+        }
+      ],
+      "knowledgePoints": [
+        {
+          "title": "字母表示数的简写规则",
+          "content": "数与字母相乘可省乘号，数在前，如 a×4=4a；a×a=a²。",
+          "tip": "注意 2a 表示 2 个 a 相加，不是 a²。"
+        },
+        {
+          "title": "等式的两条基本性质",
+          "content": "等式两边同时加减同一个数，或同时乘除同一个非零数，等式依然保持成立。",
+          "tip": "解完方程后，把答案代回原式检验。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g5s1-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "如果 x = 5，那么 3x + 4 的值是（ ）。",
+          "speakText": "如果 x 等于 5，那么 3x 加 4 的值是多少？",
+          "options": ["12", "19", "27", "39"],
+          "answer": "19",
+          "explanation": "把 x = 5 代入式子：3 × 5 + 4 = 15 + 4 = 19。"
+        },
+        {
+          "id": "math-g5s1-u4-l1-q2",
+          "type": "fill_blank",
+          "prompt": "解方程：2x - 6 = 14，则 x = ______。",
+          "speakText": "解方程：2x 减 6 等于 14，x 等于多少？",
+          "answer": "10",
+          "explanation": "两边同时加 6 得 2x = 20，再同时除以 2 得 x = 10。"
+        },
+        {
+          "id": "math-g5s1-u4-l1-q3",
+          "type": "single_choice",
+          "prompt": "下面式子中，属于方程的是（ ）。",
+          "speakText": "下面式子中，属于方程的是哪一个？",
+          "options": ["4x + 5", "18 - 6 = 12", "3x + 2 = 17", "5x > 20"],
+          "answer": "3x + 2 = 17",
+          "explanation": "方程必须同时满足两个条件：含有未知数、是等式。只有 3x + 2 = 17 符合。"
+        },
+        {
+          "id": "math-g5s1-u4-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把每个简易方程和它的正确解连成一对：",
+          "speakText": "把每个简易方程和它的正确解连成一对。",
+          "pairs": [
+            { "left": "x + 8 = 15", "right": "x = 7", "emoji": "⚖️" },
+            { "left": "4x = 36", "right": "x = 9", "emoji": "✖️" },
+            { "left": "x ÷ 5 = 4", "right": "x = 20", "emoji": "➗" },
+            { "left": "2x + 1 = 11", "right": "x = 5", "emoji": "🎯" }
+          ],
+          "answer": "matched",
+          "explanation": "分别检验：7+8=15，4×9=36，20÷5=4，2×5+1=11，全部成立。"
+        }
+      ],
+      "visualKey": "math-balance",
+      "preview": {
+        "question": "方程就像一架平衡的天平，左边放 2 个神秘球和 3 克砝码，右边放 11 克砝码，一个球重多少？",
+        "visualKey": "math-balance",
+        "emoji": "⚖️",
+        "options": ["3 克", "4 克", "7 克"],
+        "hint": "两边同时拿走 3 克砝码，天平依然平衡。",
+        "answerReveal": "两边减 3 得 2 个球 = 8 克，所以 1 个球重 4 克。"
+      },
+      "flashcards": [
+        {
+          "front": "方程的两大特征",
+          "back": "一要含有未知数，二必须是等式。",
+          "emoji": "🔍"
+        },
+        {
+          "front": "a² 与 2a 的区别",
+          "back": "a² 是 a × a，2a 是 a + a。",
+          "emoji": "✨"
+        }
+      ],
+      "parentPrompt": "和孩子玩“猜数游戏”：你想一个数乘 3 再加 5 报出结果，让孩子列方程倒推出来！"
+    },
+    {
+      "id": "math-g5s1-u5-l1",
+      "unitId": "math-g5s1-u5",
+      "title": "平行四边形、三角形与梯形面积",
+      "durationMin": 11,
+      "summary": "用割补与拼组转化思想理解多边形面积公式，能准确计算底、高和组合图形面积。",
+      "vizLinks": [
+        {
+          "label": "多边形面积可视化",
+          "href": "../小学/多边形的面积.html"
+        },
+        {
+          "label": "三角形面积拔高",
+          "href": "../拔高区/san-jiao-xing-mian-ji.html"
+        },
+        {
+          "label": "组合图形面积",
+          "href": "../拔高区/zu-he-tu-xing-mian-ji.html"
+        }
+      ],
+      "knowledgePoints": [
+        {
+          "title": "转化思想推公式",
+          "content": "平行四边形面积=底×高；三角形由两个拼成，面积=底×高÷2。",
+          "tip": "计算三角形和梯形面积，别忘记除以 2。"
+        },
+        {
+          "title": "梯形面积公式",
+          "content": "梯形面积 = (上底 + 下底) × 高 ÷ 2。计算时底和高必须是相互垂直的一组。",
+          "tip": "已知面积求高时，记得先乘 2 再除底。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g5s1-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "一个三角形的底是 8 厘米，高是 5 厘米，它的面积是（ ）平方厘米。",
+          "speakText": "一个三角形的底是 8 厘米，高是 5 厘米，它的面积是多少平方厘米？",
+          "options": ["40", "20", "13", "26"],
+          "answer": "20",
+          "explanation": "三角形面积 = 底 × 高 ÷ 2 = 8 × 5 ÷ 2 = 20（平方厘米）。"
+        },
+        {
+          "id": "math-g5s1-u5-l1-q2",
+          "type": "true_false",
+          "prompt": "两个面积相等的三角形，一定能拼成一个平行四边形。",
+          "speakText": "判断对错：两个面积相等的三角形，一定能拼成一个平行四边形。",
+          "options": ["正确", "错误"],
+          "answer": "错误",
+          "explanation": "必须是“形状和大小完全相同”的两个三角形，才能一定拼成一个平行四边形。"
+        },
+        {
+          "id": "math-g5s1-u5-l1-q3",
+          "type": "fill_blank",
+          "prompt": "一个梯形上底 4 米，下底 6 米，高 5 米，它的面积是 ______ 平方米。",
+          "speakText": "一个梯形上底 4 米，下底 6 米，高 5 米，它的面积是多少平方米？",
+          "answer": "25",
+          "explanation": "梯形面积 = (4 + 6) × 5 ÷ 2 = 10 × 5 ÷ 2 = 25（平方米）。"
+        },
+        {
+          "id": "math-g5s1-u5-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把图形和它对应的面积公式配成一对：",
+          "speakText": "把图形和它对应的面积公式配成一对。",
+          "pairs": [
+            { "left": "平行四边形", "right": "底 × 高", "emoji": "▱" },
+            { "left": "三角形", "right": "底 × 高 ÷ 2", "emoji": "🔺" },
+            { "left": "梯形", "right": "(上底 + 下底) × 高 ÷ 2", "emoji": "⏢" },
+            { "left": "长方形", "right": "长 × 宽", "emoji": "▭" }
+          ],
+          "answer": "matched",
+          "explanation": "平行四边形直接底×高；三角形和梯形都是拼成平行四边形的一半，所以都要÷2。"
+        }
+      ],
+      "visualKey": "math-area-grid",
+      "preview": {
+        "question": "把平行四边形框架拉成一个长方形，周长不变，面积会怎么变化？",
+        "visualKey": "math-area-grid",
+        "emoji": "📐",
+        "options": ["变大", "变小", "不变"],
+        "hint": "底没有变，但竖直的高变长了！",
+        "answerReveal": "高变长了，所以面积会变大。"
+      },
+      "flashcards": [
+        {
+          "front": "三角形面积公式",
+          "back": "S = a × h ÷ 2（千万别忘除以 2！）",
+          "emoji": "🔺"
+        },
+        {
+          "front": "等底等高的秘密",
+          "back": "等底等高的三角形面积，是平行四边形的一半。",
+          "emoji": "✂️"
+        }
+      ],
+      "parentPrompt": "用一张长方形废纸剪出一个平行四边形，再沿着对角线剪开，让孩子直观验证三角形面积公式。"
+    }
+  ]
+}

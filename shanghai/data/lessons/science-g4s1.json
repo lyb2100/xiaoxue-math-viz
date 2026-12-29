@@ -1,0 +1,338 @@
+{
+  "subject": "science",
+  "grade": 4,
+  "semester": 1,
+  "edition": "上海小学科学（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "science-g4s1-u1-l1",
+      "unitId": "science-g4s1-u1",
+      "title": "声音的传播与噪声控制",
+      "durationMin": 9,
+      "summary": "知道声音是由物体振动产生的，能在固体、液体、气体中传播，了解保护听觉和控制噪声的方法。",
+      "visualKey": "sci-air-wind",
+      "preview": {
+        "question": "宇航员在没有空气的太空里，不戴无线电能直接听到彼此说话吗？",
+        "visualKey": "sci-air-wind",
+        "emoji": "🔊",
+        "options": [
+          "不能，声音传播需要介质（固体、液体或气体）",
+          "能，而且比地球上更响",
+          "只要大声喊就能传很远"
+        ],
+        "hint": "真空里什么物质也没有，声音传不出去。",
+        "answerReveal": "不能！声音不能在真空中传播，必须依靠空气、水或固体等介质。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "声音的产生与传播",
+          "content": "声音由物体振动产生，能通过固体、液体、气体向四面八方传播，真空中不能传播。",
+          "tip": "固体传声通常比空气更快、更清楚。"
+        },
+        {
+          "title": "控制噪声的三条路",
+          "content": "可以从声源处减弱、在传播过程中阻挡（隔音墙），以及在人耳处戴耳罩防护。",
+          "tip": "长时间戴高音量耳机容易损伤鼓膜。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g4s1-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "把耳朵贴在课桌面上，轻敲桌面另一端听得更清楚，这说明（ ）。",
+          "speakText": "把耳朵贴在课桌面上轻敲另一端听得更清楚，这说明什么？",
+          "options": [
+            "固体能传播声音，且效果很好",
+            "声音只能在空气中传播",
+            "声音不需要介质就能传播",
+            "耳朵贴桌子会自己发出声音"
+          ],
+          "answer": "固体能传播声音，且效果很好",
+          "explanation": "木桌属于固体，固体传声本领通常强于空气，所以听得更清晰。"
+        },
+        {
+          "id": "science-g4s1-u1-l1-q2",
+          "type": "classify_bins",
+          "prompt": "把下面减弱噪声的做法放进正确的途径桶里：",
+          "speakText": "把下面减弱噪声的做法放进正确的途径桶里。",
+          "bins": [
+            {
+              "id": "source",
+              "label": "声源处减弱",
+              "emoji": "🔕"
+            },
+            {
+              "id": "path",
+              "label": "传播中阻挡",
+              "emoji": "🧱"
+            },
+            {
+              "id": "ear",
+              "label": "人耳处防护",
+              "emoji": "🎧"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "医院走廊禁止鸣笛",
+              "emoji": "🏥",
+              "binId": "source"
+            },
+            {
+              "text": "高架桥旁安装隔音屏障",
+              "emoji": "🛣️",
+              "binId": "path"
+            },
+            {
+              "text": "工厂工人佩戴隔音耳罩",
+              "emoji": "👷",
+              "binId": "ear"
+            },
+            {
+              "text": "图书馆调低手机音量",
+              "emoji": "📱",
+              "binId": "source"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "禁止鸣笛和调低音量是控制声源；隔音屏障阻挡传播；戴耳罩是在人耳处防护。"
+        },
+        {
+          "id": "science-g4s1-u1-l1-q3",
+          "type": "true_false",
+          "prompt": "声音可以在真空中传播得最快。",
+          "speakText": "判断对错：声音可以在真空中传播得最快。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "声音传播必须依靠介质（固、液、气），真空中没有介质，不能传声。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "声音传播三介质",
+          "back": "固体、液体、气体都能传声，真空不能传声。",
+          "emoji": "📡"
+        },
+        {
+          "front": "护耳小常识",
+          "back": "远离巨响，少用大音量耳机，别用尖锐物掏耳朵。",
+          "emoji": "👂"
+        }
+      ],
+      "parentPrompt": "和孩子做个“土电话”（两个纸杯+棉线），体验固体拉紧后传声有多清楚！"
+    },
+    {
+      "id": "science-g4s1-u3-l1",
+      "unitId": "science-g4s1-u3",
+      "title": "摩擦力与弹簧测力计",
+      "durationMin": 9,
+      "summary": "认识摩擦力的方向与影响因素，学会用弹簧测力计正确测力并知道生活中增大/减小摩擦的方法。",
+      "visualKey": "sci-materials",
+      "preview": {
+        "question": "雨雪天汽车轮胎上装防滑链，是为了增大还是减小摩擦力？",
+        "visualKey": "sci-materials",
+        "emoji": "🚗",
+        "options": [
+          "增大摩擦力，防止打滑",
+          "减小摩擦力，开得更快",
+          "和摩擦力没有关系"
+        ],
+        "hint": "接触面越粗糙，摩擦力越大哦！",
+        "answerReveal": "防滑链让轮胎表面更粗糙，从而增大摩擦力，保护行车安全。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "摩擦力大小看两个因素",
+          "content": "接触面越粗糙、物体越重，摩擦力就越大；反之越小。",
+          "tip": "加润滑油或改用滚轮都能大大减小摩擦。"
+        },
+        {
+          "title": "弹簧测力计读数单位",
+          "content": "力的单位是牛顿（N）；使用前先调零，读数时视线与指针刻度平齐。",
+          "tip": "千万不能超过测力计的最大量程。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g4s1-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "力的计量单位是“牛顿”，用字母表示是（ ）。",
+          "speakText": "力的计量单位是牛顿，用字母表示是什么？",
+          "options": [
+            "N",
+            "kg",
+            "cm",
+            "℃"
+          ],
+          "answer": "N",
+          "explanation": "牛顿（Newton）简写为大写字母 N。"
+        },
+        {
+          "id": "science-g4s1-u3-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把下面的生活现象和它是“增大摩擦”还是“减小摩擦”连起来：",
+          "speakText": "把下面的生活现象和增大摩擦或减小摩擦连起来。",
+          "pairs": [
+            {
+              "left": "鞋底印有深花纹",
+              "right": "增大摩擦",
+              "emoji": "👟"
+            },
+            {
+              "left": "给自行车链条加润滑油",
+              "right": "减小摩擦",
+              "emoji": "🚲"
+            },
+            {
+              "left": "冰壶运动员用力擦冰面",
+              "right": "减小摩擦",
+              "emoji": "🥌"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "深花纹使表面粗糙从而增大摩擦；润滑油和擦冰面让接触面更光滑，减小摩擦。"
+        },
+        {
+          "id": "science-g4s1-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "用弹簧测力计测量时，如果指针一开始没有指在 0 刻度，可以直接使用。",
+          "speakText": "判断对错：用弹簧测力计测量时，如果指针没有指在 0 刻度，可以直接使用。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "使用弹簧测力计前必须先检查并调零，否则读数会不准确。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "摩擦大小双因素",
+          "back": "物体越重、接触面越粗糙，摩擦力就越大。",
+          "emoji": "🧱"
+        },
+        {
+          "front": "测力计使用三步",
+          "back": "先调零 → 看清量程与每小格 → 视线平视读数。",
+          "emoji": "📏"
+        }
+      ],
+      "parentPrompt": "让孩子找找家里哪 2 样东西是在“增大摩擦”，哪 2 样是在“减小摩擦”吧。"
+    },
+    {
+      "id": "science-g4s1-u4-l1",
+      "unitId": "science-g4s1-u4",
+      "title": "点亮小灯泡与导体绝缘体",
+      "durationMin": 10,
+      "summary": "理解闭合回路才能点亮小灯泡，学会区分常见导体与绝缘体并牢记安全用电常识。",
+      "visualKey": "sci-generic",
+      "preview": {
+        "question": "把一根铁丝直接连在电池的正极和负极上，这样做对吗？",
+        "visualKey": "sci-generic",
+        "emoji": "🔋",
+        "options": [
+          "不对！会发生短路，电池很快发烫",
+          "对，这样最省电",
+          "会立刻亮起彩色光"
+        ],
+        "hint": "电流必须经过小灯泡等用电器才能安全回到负极。",
+        "answerReveal": "绝对不对！这叫“短路”，会让电池迅速发烫甚至损坏。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "闭合回路才能亮",
+          "content": "电源、导线、开关、小灯泡连成一个首尾相接的完整圈（回路），灯泡才会亮。",
+          "tip": "千万不能把导线直接连在电池正负极（短路）。"
+        },
+        {
+          "title": "导体与绝缘体",
+          "content": "金属、人体、自来水容易导电，是导体；塑料、橡胶、干木头不容易导电，是绝缘体。",
+          "tip": "湿手摸插座超危险，因为水会让电流通过。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g4s1-u4-l1-q1",
+          "type": "classify_bins",
+          "prompt": "把下面 4 种常见物品放进“导体”或“绝缘体”篮子里：",
+          "speakText": "把下面四种常见物品放进导体或绝缘体篮子里。",
+          "bins": [
+            {
+              "id": "conductor",
+              "label": "导体（易导电）",
+              "emoji": "⚡"
+            },
+            {
+              "id": "insulator",
+              "label": "绝缘体（不易导电）",
+              "emoji": "🛡️"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "铜钥匙",
+              "emoji": "🔑",
+              "binId": "conductor"
+            },
+            {
+              "text": "塑料尺子",
+              "emoji": "📏",
+              "binId": "insulator"
+            },
+            {
+              "text": "回形针",
+              "emoji": "📎",
+              "binId": "conductor"
+            },
+            {
+              "text": "橡皮擦",
+              "emoji": "🧽",
+              "binId": "insulator"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "铜钥匙和回形针都是金属，属于导体；塑料尺子和橡皮擦不易导电，属于绝缘体。"
+        },
+        {
+          "id": "science-g4s1-u4-l1-q2",
+          "type": "single_choice",
+          "prompt": "下面做法中，符合安全用电要求的是（ ）。",
+          "speakText": "下面做法中，符合安全用电要求的是哪一个？",
+          "options": [
+            "用湿手去拔吹风机的插头",
+            "发现电线绝缘皮破损及时告诉大人",
+            "把金属镊子伸进插座孔里",
+            "在高压电线下面放风筝"
+          ],
+          "answer": "发现电线绝缘皮破损及时告诉大人",
+          "explanation": "破损电线容易漏电，必须告诉大人处理，绝不能自己触碰或用湿手操作。"
+        },
+        {
+          "id": "science-g4s1-u4-l1-q3",
+          "type": "fill_blank",
+          "prompt": "用导线把电池正负极直接连在一起而不经过用电器，这种危险现象叫______。",
+          "speakText": "用导线把电池正负极直接连在一起而不经过用电器，这种现象叫什么？",
+          "answer": "短路",
+          "explanation": "短路时电流极大，电池会迅速发热甚至损坏。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "简单电路四兄弟",
+          "back": "电源（电池）、导线、开关、用电器（小灯泡）。",
+          "emoji": "💡"
+        },
+        {
+          "front": "导体 vs 绝缘体",
+          "back": "金属易导电（导体）；塑料、橡胶、干木头不易导电（绝缘体）。",
+          "emoji": "⚡"
+        }
+      ],
+      "parentPrompt": "带孩子观察家里电线插座：说说哪部分是导体（金属插脚），哪部分是绝缘体（塑料外壳）。"
+    }
+  ]
+}

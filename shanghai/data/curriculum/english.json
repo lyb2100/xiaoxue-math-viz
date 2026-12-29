@@ -1,0 +1,692 @@
+{
+  "subject": "english",
+  "name": "英语",
+  "edition": "沪教版 / 牛津上海版（五四学制）",
+  "grades": [
+    {
+      "grade": 1,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "一年级上册",
+          "units": [
+            {
+              "id": "english-g1s1-u1",
+              "title": "Unit 1 Greetings",
+              "summary": "学习日常问候语、告别语及自我介绍的基本表达。",
+              "topics": [
+                { "id": "english-g1s1-u1-t1", "title": "问候语 Hello / Hi / Good morning" },
+                { "id": "english-g1s1-u1-t2", "title": "自我介绍 I'm ..." },
+                { "id": "english-g1s1-u1-t3", "title": "告别表达 Goodbye / Bye" }
+              ]
+            },
+            {
+              "id": "english-g1s1-u2",
+              "title": "Unit 2 My Classmates",
+              "summary": "学习常见文具名称及借用文具的礼貌请求句型。",
+              "topics": [
+                { "id": "english-g1s1-u2-t1", "title": "文具词汇 book, ruler, pencil, rubber" },
+                { "id": "english-g1s1-u2-t2", "title": "礼貌请求 Give me ..., please." },
+                { "id": "english-g1s1-u2-t3", "title": "致谢与回应 Thank you." }
+              ]
+            },
+            {
+              "id": "english-g1s1-u3",
+              "title": "Unit 3 My Face",
+              "summary": "认识面部五官单词，并听懂简单的身体指令。",
+              "topics": [
+                { "id": "english-g1s1-u3-t1", "title": "五官词汇 eye, ear, nose, mouth, face" },
+                { "id": "english-g1s1-u3-t2", "title": "指令表达 Touch your ..." },
+                { "id": "english-g1s1-u3-t3", "title": "介绍五官 This is my ..." }
+              ]
+            },
+            {
+              "id": "english-g1s1-u4",
+              "title": "Unit 4 My Abilities",
+              "summary": "学习日常动作单词，表达自己会做的事情。",
+              "topics": [
+                { "id": "english-g1s1-u4-t1", "title": "动作词汇 dance, read, sing, draw" },
+                { "id": "english-g1s1-u4-t2", "title": "能力句型 I can ..." },
+                { "id": "english-g1s1-u4-t3", "title": "提问与回答 What can you do?" }
+              ]
+            },
+            {
+              "id": "english-g1s1-u5",
+              "title": "Unit 5 My Family",
+              "summary": "认识核心家庭成员称谓，学会介绍自己的家人。",
+              "topics": [
+                { "id": "english-g1s1-u5-t1", "title": "家庭词汇 grandfather, grandmother, father, mother" },
+                { "id": "english-g1s1-u5-t2", "title": "提问人物 Who is he / she?" },
+                { "id": "english-g1s1-u5-t3", "title": "介绍家人 He's / She's my ..." }
+              ]
+            },
+            {
+              "id": "english-g1s1-u6",
+              "title": "Unit 6 Numbers & Fruit",
+              "summary": "学习数字 1–6 与常见水果单词，进行简单的数量计数问答。",
+              "topics": [
+                { "id": "english-g1s1-u6-t1", "title": "数字 1–6 认读与计数" },
+                { "id": "english-g1s1-u6-t2", "title": "水果词汇 apple, pear, peach, orange" },
+                { "id": "english-g1s1-u6-t3", "title": "数量问答 How many ...?" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "一年级下册",
+          "units": [
+            {
+              "id": "english-g1s2-u1",
+              "title": "Unit 1 Look and See",
+              "summary": "认识常见小动物及自然界事物，学习表达看到的事物和颜色。",
+              "topics": [
+                { "id": "english-g1s2-u1-t1", "title": "动物词汇 frog, rabbit, bee, bird" },
+                { "id": "english-g1s2-u1-t2", "title": "表达所见 What do you see? I see ..." },
+                { "id": "english-g1s2-u1-t3", "title": "描述颜色 What colour is it?" }
+              ]
+            },
+            {
+              "id": "english-g1s2-u2",
+              "title": "Unit 2 Listen and Hear",
+              "summary": "学习农场动物名称及拟声词，描述听到的声音。",
+              "topics": [
+                { "id": "english-g1s2-u2-t1", "title": "农场动物 sheep, hen, dog, cat" },
+                { "id": "english-g1s2-u2-t2", "title": "句型 What do you hear? I hear ..." },
+                { "id": "english-g1s2-u2-t3", "title": "动物叫声拟声互动" }
+              ]
+            },
+            {
+              "id": "english-g1s2-u3",
+              "title": "Unit 3 Taste and Smell",
+              "summary": "学习食物单词，表达闻起来与尝起来的感受。",
+              "topics": [
+                { "id": "english-g1s2-u3-t1", "title": "食物词汇 rice, soup, egg, noodles" },
+                { "id": "english-g1s2-u3-t2", "title": "感官指令 Smell / Taste the ..." },
+                { "id": "english-g1s2-u3-t3", "title": "表达喜好 It's nice. / Yummy." }
+              ]
+            },
+            {
+              "id": "english-g1s2-u4",
+              "title": "Unit 4 Toys I Like",
+              "summary": "认识常见玩具单词，学会用 I like ... 表达喜好。",
+              "topics": [
+                { "id": "english-g1s2-u4-t1", "title": "玩具词汇 ball, doll, bicycle, kite" },
+                { "id": "english-g1s2-u4-t2", "title": "表达喜好 I like ..." },
+                { "id": "english-g1s2-u4-t3", "title": "描述玩具特征 It's super / nice." }
+              ]
+            },
+            {
+              "id": "english-g1s2-u5",
+              "title": "Unit 5 Food & Drinks",
+              "summary": "学习饮品及点心单词，礼貌询问别人想要什么。",
+              "topics": [
+                { "id": "english-g1s2-u5-t1", "title": "饮品词汇 cola, juice, milk, water" },
+                { "id": "english-g1s2-u5-t2", "title": "点餐句型 What do you like? I like ..." },
+                { "id": "english-g1s2-u5-t3", "title": "日常对话 Drink some ..." }
+              ]
+            },
+            {
+              "id": "english-g1s2-u6",
+              "title": "Unit 6 The Weather & Clothes",
+              "summary": "学习基础天气形容词与衣物名称，谈论天气与穿搭。",
+              "topics": [
+                { "id": "english-g1s2-u6-t1", "title": "天气词汇 sunny, cloudy, rainy, windy" },
+                { "id": "english-g1s2-u6-t2", "title": "衣物词汇 T-shirt, dress, shorts, blouse" },
+                { "id": "english-g1s2-u6-t3", "title": "问答天气 How is the weather?" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "二年级上册",
+          "units": [
+            {
+              "id": "english-g2s1-u1",
+              "title": "Unit 1 Good Morning & Letters",
+              "summary": "巩固不同时段问候语，系统认读字母 A–F 及其常见发音。",
+              "topics": [
+                { "id": "english-g2s1-u1-t1", "title": "时段问候与礼貌回应" },
+                { "id": "english-g2s1-u1-t2", "title": "字母 Aa–Ff 大小写规范" },
+                { "id": "english-g2s1-u1-t3", "title": "询问近况 How are you?" }
+              ]
+            },
+            {
+              "id": "english-g2s1-u2",
+              "title": "Unit 2 I'm Danny",
+              "summary": "用形容词简单描述自己或他人的高矮胖瘦与大小特征。",
+              "topics": [
+                { "id": "english-g2s1-u2-t1", "title": "外貌形容词 big, small, tall, short" },
+                { "id": "english-g2s1-u2-t2", "title": "肯定与否定回答 Are you ...? Yes/No." },
+                { "id": "english-g2s1-u2-t3", "title": "字母 Gg–Ll 认读与拼读" }
+              ]
+            },
+            {
+              "id": "english-g2s1-u3",
+              "title": "Unit 3 My Friends",
+              "summary": "向他人介绍自己的朋友，描述性别和基本外貌特征。",
+              "topics": [
+                { "id": "english-g2s1-u3-t1", "title": "人物特征词汇 boy, girl, thin, fat" },
+                { "id": "english-g2s1-u3-t2", "title": "介绍他人 He's / She's my friend." },
+                { "id": "english-g2s1-u3-t3", "title": "字母 Mm–Rr 认读与书写" }
+              ]
+            },
+            {
+              "id": "english-g2s1-u4",
+              "title": "Unit 4 My Room",
+              "summary": "认识房间内的常见家具物品，用介词描述物品位置。",
+              "topics": [
+                { "id": "english-g2s1-u4-t1", "title": "家具词汇 desk, chair, bed, box" },
+                { "id": "english-g2s1-u4-t2", "title": "方位介词 in, on, under" },
+                { "id": "english-g2s1-u4-t3", "title": "字母 Ss–Zz 认读与顺序" }
+              ]
+            },
+            {
+              "id": "english-g2s1-u5",
+              "title": "Unit 5 In the Street",
+              "summary": "认识城市街道上的常见景物与自然事物，学习祈使句表达规则。",
+              "topics": [
+                { "id": "english-g2s1-u5-t1", "title": "街道词汇 flower, tree, road, car" },
+                { "id": "english-g2s1-u5-t2", "title": "劝阻与规则 Don't pick the flowers." },
+                { "id": "english-g2s1-u5-t3", "title": "致歉与回应 I'm sorry." }
+              ]
+            },
+            {
+              "id": "english-g2s1-u6",
+              "title": "Unit 6 In the Forest & Numbers",
+              "summary": "学习森林动物和数字 1–10，运用句型描述存在与数量。",
+              "topics": [
+                { "id": "english-g2s1-u6-t1", "title": "动物词汇 fox, hippo, tiger, monkey" },
+                { "id": "english-g2s1-u6-t2", "title": "句型 Look at the ... It's ..." },
+                { "id": "english-g2s1-u6-t3", "title": "复数名词与数字 1–10 运用" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "二年级下册",
+          "units": [
+            {
+              "id": "english-g2s2-u1",
+              "title": "Unit 1 Colours & Rainbow",
+              "summary": "掌握更多颜色单词，能询问和描述单个与多个物体的颜色。",
+              "topics": [
+                { "id": "english-g2s2-u1-t1", "title": "颜色词汇 white, black, purple, brown" },
+                { "id": "english-g2s2-u1-t2", "title": "单复数提问 What colour are they?" },
+                { "id": "english-g2s2-u1-t3", "title": "自然拼读：b, p, d, t 辅音" }
+              ]
+            },
+            {
+              "id": "english-g2s2-u2",
+              "title": "Unit 2 Touch and Feel",
+              "summary": "用触觉形容词描述物体的软硬、粗细和光滑程度。",
+              "topics": [
+                { "id": "english-g2s2-u2-t1", "title": "触觉词 soft, hard, rough, smooth" },
+                { "id": "english-g2s2-u2-t2", "title": "问答句型 How does it feel? It's ..." },
+                { "id": "english-g2s2-u2-t3", "title": "日常物品描述练习" }
+              ]
+            },
+            {
+              "id": "english-g2s2-u3",
+              "title": "Unit 3 Things I Like Doing",
+              "summary": "学习常见户外与文体活动词组，表达自己的兴趣爱好。",
+              "topics": [
+                { "id": "english-g2s2-u3-t1", "title": "活动词组 skating, hopping, swimming, riding" },
+                { "id": "english-g2s2-u3-t2", "title": "句型 Do you like ...? Yes, I do." },
+                { "id": "english-g2s2-u3-t3", "title": "介绍自己的爱好 I like -ing." }
+              ]
+            },
+            {
+              "id": "english-g2s2-u4",
+              "title": "Unit 4 Traffic Lights & Rules",
+              "summary": "认识交通信号灯颜色与基础交通规则，听懂并表达指令。",
+              "topics": [
+                { "id": "english-g2s2-u4-t1", "title": "交通词汇 light, stop, go, wait" },
+                { "id": "english-g2s2-u4-t2", "title": "规则表达 Look at the light. Let's ..." },
+                { "id": "english-g2s2-u4-t3", "title": "日常安全提醒用语" }
+              ]
+            },
+            {
+              "id": "english-g2s2-u5",
+              "title": "Unit 5 Four Seasons",
+              "summary": "认识四季名称、温度特征及不同季节适合的活动。",
+              "topics": [
+                { "id": "english-g2s2-u5-t1", "title": "季节词汇 spring, summer, autumn, winter" },
+                { "id": "english-g2s2-u5-t2", "title": "温度表达 warm, hot, cool, cold" },
+                { "id": "english-g2s2-u5-t3", "title": "描述季节活动 In spring, I can ..." }
+              ]
+            },
+            {
+              "id": "english-g2s2-u6",
+              "title": "Unit 6 My Day & Routines",
+              "summary": "学会表达日常作息活动与简单时间，养成规律生活习惯。",
+              "topics": [
+                { "id": "english-g2s2-u6-t1", "title": "作息词汇 get up, wash my face, brush my teeth" },
+                { "id": "english-g2s2-u6-t2", "title": "时间点表达 at seven o'clock" },
+                { "id": "english-g2s2-u6-t3", "title": "介绍一天的生活安排" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "三年级上册",
+          "units": [
+            {
+              "id": "english-g3s1-u1",
+              "title": "Unit 1 How Are You & Hello",
+              "summary": "在真实校园情景中熟练进行问候、自我介绍、拼读名字与礼貌交流。",
+              "topics": [
+                { "id": "english-g3s1-u1-t1", "title": "校园日常问候与情绪表达" },
+                { "id": "english-g3s1-u1-t2", "title": "be 动词 am / is / are 初识" },
+                { "id": "english-g3s1-u1-t3", "title": "自然拼读：短元音 a 音族" }
+              ]
+            },
+            {
+              "id": "english-g3s1-u2",
+              "title": "Unit 2 My Family & Friends",
+              "summary": "学会用较完整的句子介绍家人与好朋友的身份、年龄与外貌。",
+              "topics": [
+                { "id": "english-g3s1-u2-t1", "title": "家庭与朋友词汇拓展" },
+                { "id": "english-g3s1-u2-t2", "title": "年龄与人物问答 How old ...? / Who's ...?" },
+                { "id": "english-g3s1-u2-t3", "title": "自然拼读：短元音 e 音族" }
+              ]
+            },
+            {
+              "id": "english-g3s1-u3",
+              "title": "Unit 3 My School & Places",
+              "summary": "认识学校常见功能室与地点名称，学习询问和指路表达。",
+              "topics": [
+                { "id": "english-g3s1-u3-t1", "title": "校园场所 classroom, library, playground, hall" },
+                { "id": "english-g3s1-u3-t2", "title": "地点问答 What's this? / Is this the ...?" },
+                { "id": "english-g3s1-u3-t3", "title": "自然拼读：短元音 i 音族" }
+              ]
+            },
+            {
+              "id": "english-g3s1-u4",
+              "title": "Unit 4 Shopping & Fruit",
+              "summary": "学习常见水果与商品的复数表达，在购物情景中进行数量与价格问答。",
+              "topics": [
+                { "id": "english-g3s1-u4-t1", "title": "水果与商品词汇及复数变化" },
+                { "id": "english-g3s1-u4-t2", "title": "购物句型 How many ...? / Here you are." },
+                { "id": "english-g3s1-u4-t3", "title": "自然拼读：短元音 o 音族" }
+              ]
+            },
+            {
+              "id": "english-g3s1-u5",
+              "title": "Unit 5 Insects & Animals",
+              "summary": "认识常见昆虫与动物，描述它们的外形、颜色和栖息特点。",
+              "topics": [
+                { "id": "english-g3s1-u5-t1", "title": "昆虫词汇 ladybird, bee, butterfly, ant" },
+                { "id": "english-g3s1-u5-t2", "title": "描述特征 It has ... / They are ..." },
+                { "id": "english-g3s1-u5-t3", "title": "自然拼读：短元音 u 音族" }
+              ]
+            },
+            {
+              "id": "english-g3s1-u6",
+              "title": "Unit 6 In the Park & Plants",
+              "summary": "在公园情景中学习植物、花草树木词汇，综合复习颜色、数量与祈使句。",
+              "topics": [
+                { "id": "english-g3s1-u6-t1", "title": "植物部件 leaf, root, branch, trunk" },
+                { "id": "english-g3s1-u6-t2", "title": "公园活动与规则表达" },
+                { "id": "english-g3s1-u6-t3", "title": "自然拼读：短元音综合复习" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "三年级下册",
+          "units": [
+            {
+              "id": "english-g3s2-u1",
+              "title": "Unit 1 Seeing and Hearing",
+              "summary": "综合运用感官动词和常见交通工具、乐器词汇描述周围世界。",
+              "topics": [
+                { "id": "english-g3s2-u1-t1", "title": "交通工具 bus, train, ship, aeroplane" },
+                { "id": "english-g3s2-u1-t2", "title": "句型 What can you see / hear?" },
+                { "id": "english-g3s2-u1-t3", "title": "辅音组合 ch, sh 拼读" }
+              ]
+            },
+            {
+              "id": "english-g3s2-u2",
+              "title": "Unit 2 Tasting and Feeling",
+              "summary": "学习酸甜苦咸等味道形容词，用更丰富的句式评价食物与物体。",
+              "topics": [
+                { "id": "english-g3s2-u2-t1", "title": "味道词 sweet, sour, bitter, salty" },
+                { "id": "english-g3s2-u2-t2", "title": "问答 How does it taste? It's ..." },
+                { "id": "english-g3s2-u2-t3", "title": "一般疑问句 Is it ...? Yes, it is." }
+              ]
+            },
+            {
+              "id": "english-g3s2-u3",
+              "title": "Unit 3 My Favourite Things",
+              "summary": "认识更多动物和玩具名称，准确表达喜欢与不喜欢的原因。",
+              "topics": [
+                { "id": "english-g3s2-u3-t1", "title": "动物词汇 panda, lion, giraffe, zebra" },
+                { "id": "english-g3s2-u3-t2", "title": "喜好句型 Do you like ...? I like / don't like ..." },
+                { "id": "english-g3s2-u3-t3", "title": "描述动物本领与特征" }
+              ]
+            },
+            {
+              "id": "english-g3s2-u4",
+              "title": "Unit 4 Clothes & Dressing Up",
+              "summary": "学习四季衣物复数与单数表达，学会询问所属与搭配。",
+              "topics": [
+                { "id": "english-g3s2-u4-t1", "title": "衣物词汇 jacket, scarf, gloves, trousers" },
+                { "id": "english-g3s2-u4-t2", "title": "句型 What do you have? I have ..." },
+                { "id": "english-g3s2-u4-t3", "title": "辅音组合 cl, pl, gl 拼读" }
+              ]
+            },
+            {
+              "id": "english-g3s2-u5",
+              "title": "Unit 5 Shapes in Our Life",
+              "summary": "认识常见几何图形英语表达，在生活物品中寻找并描述形状。",
+              "topics": [
+                { "id": "english-g3s2-u5-t1", "title": "图形词汇 circle, square, triangle, rectangle" },
+                { "id": "english-g3s2-u5-t2", "title": "形状问答 What shape is it? It's a ..." },
+                { "id": "english-g3s2-u5-t3", "title": "组合图形描述与创意表达" }
+              ]
+            },
+            {
+              "id": "english-g3s2-u6",
+              "title": "Unit 6 Festivals & Seasons",
+              "summary": "谈论不同季节的活动与重要节日，表达简单的节日祝福。",
+              "topics": [
+                { "id": "english-g3s2-u6-t1", "title": "季节活动词组 have a picnic, ski, plant trees" },
+                { "id": "english-g3s2-u6-t2", "title": "儿童节与新年常用祝福语" },
+                { "id": "english-g3s2-u6-t3", "title": "综合复习一般现在时日常表达" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "四年级上册",
+          "units": [
+            {
+              "id": "english-g4s1-u1",
+              "title": "Unit 1 Meeting New People",
+              "summary": "介绍新同学、年龄、学号与居住信息，熟练运用第三人称单数代词。",
+              "topics": [
+                { "id": "english-g4s1-u1-t1", "title": "人称代词与物主代词搭配" },
+                { "id": "english-g4s1-u1-t2", "title": "数字 11–20 与个人信息问答" },
+                { "id": "english-g4s1-u1-t3", "title": "情态动词 can 能力拓展" }
+              ]
+            },
+            {
+              "id": "english-g4s1-u2",
+              "title": "Unit 2 Feelings & Jobs",
+              "summary": "学习常见情绪形容词与职业词汇，学会询问感受与职业。",
+              "topics": [
+                { "id": "english-g4s1-u2-t1", "title": "情绪词汇 happy, tired, hungry, thirsty" },
+                { "id": "english-g4s1-u2-t2", "title": "职业词汇 doctor, firefighter, police officer, cook" },
+                { "id": "english-g4s1-u2-t3", "title": "职业问答 What does ... do?" }
+              ]
+            },
+            {
+              "id": "english-g4s1-u3",
+              "title": "Unit 3 Relatives & Family Tree",
+              "summary": "认识大家庭成员称谓，学会介绍家庭关系与职业。",
+              "topics": [
+                { "id": "english-g4s1-u3-t1", "title": "亲属词汇 uncle, aunt, cousin" },
+                { "id": "english-g4s1-u3-t2", "title": "句型 Do you have any ...?" },
+                { "id": "english-g4s1-u3-t3", "title": "阅读理解：我的家庭树" }
+              ]
+            },
+            {
+              "id": "english-g4s1-u4",
+              "title": "Unit 4 Around My Home",
+              "summary": "描述社区周边设施（超市、邮局、餐厅），掌握 There be 句型。",
+              "topics": [
+                { "id": "english-g4s1-u4-t1", "title": "社区地点 supermarket, post office, bakery, bank" },
+                { "id": "english-g4s1-u4-t2", "title": "There is / There are 句型运用" },
+                { "id": "english-g4s1-u4-t3", "title": "方位介词 near, beside, behind, between" }
+              ]
+            },
+            {
+              "id": "english-g4s1-u5",
+              "title": "Unit 5 On the Farm",
+              "summary": "了解农场动物与常见规则，复习复数名词与祈使句。",
+              "topics": [
+                { "id": "english-g4s1-u5-t1", "title": "农场动植物与食物词汇" },
+                { "id": "english-g4s1-u5-t2", "title": "禁止与提醒 Don't litter / walk on the grass." },
+                { "id": "english-g4s1-u5-t3", "title": "自然拼读：长元音 a_e, i_e" }
+              ]
+            },
+            {
+              "id": "english-g4s1-u6",
+              "title": "Unit 6 Weather & Months",
+              "summary": "学习 12 个月份及不同地区的气候差异，制作简单天气预报。",
+              "topics": [
+                { "id": "english-g4s1-u6-t1", "title": "月份名称认读与缩写" },
+                { "id": "english-g4s1-u6-t2", "title": "询问某地天气 How's the weather in ...?" },
+                { "id": "english-g4s1-u6-t3", "title": "天气与衣物搭配写作" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "四年级下册",
+          "units": [
+            {
+              "id": "english-g4s2-u1",
+              "title": "Unit 1 Shadows & Sensing",
+              "summary": "观察影子变化与感官体验，学习一般现在时第三人称单数。",
+              "topics": [
+                { "id": "english-g4s2-u1-t1", "title": "影子变化词汇 rise, go down, long, short" },
+                { "id": "english-g4s2-u1-t2", "title": "第三人称单数动词变化规则" },
+                { "id": "english-g4s2-u1-t3", "title": "方位词 in the morning / at noon / in the evening" }
+              ]
+            },
+            {
+              "id": "english-g4s2-u2",
+              "title": "Unit 2 Cute Animals & Food",
+              "summary": "谈论宠物喜好与饮食习性，熟练使用 Whose 询问物品归属。",
+              "topics": [
+                { "id": "english-g4s2-u2-t1", "title": "动物饮食与动作表达" },
+                { "id": "english-g4s2-u2-t2", "title": "名词所有格与 Whose 问答" },
+                { "id": "english-g4s2-u2-t3", "title": "现在进行时初识（be + doing）" }
+              ]
+            },
+            {
+              "id": "english-g4s2-u3",
+              "title": "Unit 3 Home Life & Activities",
+              "summary": "描述家人在家里正在进行的日常活动，区分一般现在时与现在进行时。",
+              "topics": [
+                { "id": "english-g4s2-u3-t1", "title": "房间与家务词汇 living room, bedroom, kitchen" },
+                { "id": "english-g4s2-u3-t2", "title": "现在进行时问答 What are you doing?" },
+                { "id": "english-g4s2-u3-t3", "title": "看图写家庭活动片段" }
+              ]
+            },
+            {
+              "id": "english-g4s2-u4",
+              "title": "Unit 4 Music & Sports",
+              "summary": "学习常见乐器与体育运动词汇，谈论社团选择与兴趣。",
+              "topics": [
+                { "id": "english-g4s2-u4-t1", "title": "乐器与运动词汇 violin, piano, football, volleyball" },
+                { "id": "english-g4s2-u4-t2", "title": "play + 球类 与 play the + 乐器" },
+                { "id": "english-g4s2-u4-t3", "title": "社团邀请与建议 Let's join ..." }
+              ]
+            },
+            {
+              "id": "english-g4s2-u5",
+              "title": "Unit 5 Days of the Week",
+              "summary": "熟练掌握星期一至星期日的读写，描述一周的学习与休闲计划。",
+              "topics": [
+                { "id": "english-g4s2-u5-t1", "title": "星期名称 Monday–Sunday 与介词 on" },
+                { "id": "english-g4s2-u5-t2", "title": "时间表问答 What do you do on ...?" },
+                { "id": "english-g4s2-u5-t3", "title": "频率副词 always, usually, often" }
+              ]
+            },
+            {
+              "id": "english-g4s2-u6",
+              "title": "Unit 6 Festivals Around the World",
+              "summary": "了解中外重要节日习俗与时间，进行比较与短文表达。",
+              "topics": [
+                { "id": "english-g4s2-u6-t1", "title": "中西方节日词汇与月份搭配" },
+                { "id": "english-g4s2-u6-t2", "title": "描述节日活动与美食" },
+                { "id": "english-g4s2-u6-t3", "title": "综合阅读与明信片写作" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "五年级上册",
+          "units": [
+            {
+              "id": "english-g5s1-u1",
+              "title": "Unit 1 My Birthday & Future Job",
+              "summary": "学习序数词和日期表达，谈论生日计划与未来理想职业。",
+              "topics": [
+                { "id": "english-g5s1-u1-t1", "title": "序数词 first–thirty-first 与日期" },
+                { "id": "english-g5s1-u1-t2", "title": "理想职业句型 I want to be a ..." },
+                { "id": "english-g5s1-u1-t3", "title": "邀请函阅读与回应" }
+              ]
+            },
+            {
+              "id": "english-g5s1-u2",
+              "title": "Unit 2 Ways to School",
+              "summary": "学习多种交通出行方式，准确使用介词短语和频度副词。",
+              "topics": [
+                { "id": "english-g5s1-u2-t1", "title": "出行方式 by underground, by bus, on foot" },
+                { "id": "english-g5s1-u2-t2", "title": "提问交通方式 How do you come to school?" },
+                { "id": "english-g5s1-u2-t3", "title": "城市绿色出行短文阅读" }
+              ]
+            },
+            {
+              "id": "english-g5s1-u3",
+              "title": "Unit 3 Friends & Hobbies",
+              "summary": "用 both / all 等词描述自己与朋友的共同点及日常相处。",
+              "topics": [
+                { "id": "english-g5s1-u3-t1", "title": "both 与 all 的用法区别" },
+                { "id": "english-g5s1-u3-t2", "title": "频率表达 sometimes, never, once a week" },
+                { "id": "english-g5s1-u3-t3", "title": "写作：我最好的朋友" }
+              ]
+            },
+            {
+              "id": "english-g5s1-u4",
+              "title": "Unit 4 Finding the Way",
+              "summary": "看懂简单街区地图，学会用英文礼貌问路和清晰指路。",
+              "topics": [
+                { "id": "english-g5s1-u4-t1", "title": "指路词汇 turn left/right, walk along, crossing" },
+                { "id": "english-g5s1-u4-t2", "title": "问路句型 Excuse me, how do I get to ...?" },
+                { "id": "english-g5s1-u4-t3", "title": "上海地标与街区导览" }
+              ]
+            },
+            {
+              "id": "english-g5s1-u5",
+              "title": "Unit 5 Seeing the Doctor & Health",
+              "summary": "学习常见身体不适的表达与健康建议，用 should 提出合理劝告。",
+              "topics": [
+                { "id": "english-g5s1-u5-t1", "title": "症状词汇 toothache, headache, fever, cold" },
+                { "id": "english-g5s1-u5-t2", "title": "建议句型 You should / shouldn't ..." },
+                { "id": "english-g5s1-u5-t3", "title": "看诊情景对话练习" }
+              ]
+            },
+            {
+              "id": "english-g5s1-u6",
+              "title": "Unit 6 Wind, Water & Fire",
+              "summary": "了解自然资源与消防安全，综合使用情态动词与因果句型。",
+              "topics": [
+                { "id": "english-g5s1-u6-t1", "title": "自然现象副词 gently, strongly, quickly" },
+                { "id": "english-g5s1-u6-t2", "title": "安全准则 must / mustn't 辨析" },
+                { "id": "english-g5s1-u6-t3", "title": "环保与节约用水倡议阅读" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "五年级下册",
+          "units": [
+            {
+              "id": "english-g5s2-u1",
+              "title": "Unit 1 Tidy Up & Changes",
+              "summary": "复习物主代词与所有格，谈论物品整理和生活中的变化。",
+              "topics": [
+                { "id": "english-g5s2-u1-t1", "title": "名词性物主代词 mine, yours, theirs" },
+                { "id": "english-g5s2-u1-t2", "title": "整理归纳句型 Put ... in / on ..." },
+                { "id": "english-g5s2-u1-t3", "title": "说明物品变化与对比" }
+              ]
+            },
+            {
+              "id": "english-g5s2-u2",
+              "title": "Unit 2 Healthy Food & Diet",
+              "summary": "讨论健康饮食结构与营养均衡，使用过去时简单描述昨日饮食。",
+              "topics": [
+                { "id": "english-g5s2-u2-t1", "title": "健康饮食金字塔词汇" },
+                { "id": "english-g5s2-u2-t2", "title": "一般过去时初识（was/were/did）" },
+                { "id": "english-g5s2-u2-t3", "title": "问答 What did you have for breakfast?" }
+              ]
+            },
+            {
+              "id": "english-g5s2-u3",
+              "title": "Unit 3 Museums & Past Life",
+              "summary": "了解不同类型博物馆展品，用一般过去时讲述参观经历。",
+              "topics": [
+                { "id": "english-g5s2-u3-t1", "title": "博物馆词汇 science, art, history, insect museum" },
+                { "id": "english-g5s2-u3-t2", "title": "常见动词过去式变化规律" },
+                { "id": "english-g5s2-u3-t3", "title": "日记写作：一次难忘的参观" }
+              ]
+            },
+            {
+              "id": "english-g5s2-u4",
+              "title": "Unit 4 Plans & Future",
+              "summary": "使用 be going to 和 will 表达周末计划、假期安排与未来设想。",
+              "topics": [
+                { "id": "english-g5s2-u4-t1", "title": "一般将来时 be going to / will" },
+                { "id": "english-g5s2-u4-t2", "title": "谈论假日旅游计划" },
+                { "id": "english-g5s2-u4-t3", "title": "比较现在与未来学校生活" }
+              ]
+            },
+            {
+              "id": "english-g5s2-u5",
+              "title": "Unit 5 Signs & Public Rules",
+              "summary": "识别公共场所标志含义，用完整句子解释规则与注意事项。",
+              "topics": [
+                { "id": "english-g5s2-u5-t1", "title": "常见公共标志英文表达" },
+                { "id": "english-g5s2-u5-t2", "title": "句型 What does this sign mean? It means ..." },
+                { "id": "english-g5s2-u5-t3", "title": "文明出行小短文阅读" }
+              ]
+            },
+            {
+              "id": "english-g5s2-u6",
+              "title": "Unit 6 Stories & Review",
+              "summary": "阅读经典寓言故事，综合复习小学阶段四大核心时态。",
+              "topics": [
+                { "id": "english-g5s2-u6-t1", "title": "故事阅读要素与人物评价" },
+                { "id": "english-g5s2-u6-t2", "title": "四大时态对比复习" },
+                { "id": "english-g5s2-u6-t3", "title": "小学毕业综合口语与写作" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

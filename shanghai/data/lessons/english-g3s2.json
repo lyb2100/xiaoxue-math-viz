@@ -1,0 +1,579 @@
+{
+  "subject": "english",
+  "grade": 3,
+  "semester": 2,
+  "edition": "沪教版/牛津上海版五四学制",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "english-g3s2-u1-l1",
+      "unitId": "english-g3s2-u1",
+      "title": "What Can You See and Hear?",
+      "durationMin": 9,
+      "summary": "学习交通工具单词 bus, train, ship, aeroplane，熟练运用 What can you see / hear? 进行问答。",
+      "visualKey": "en-generic",
+      "preview": {
+        "question": "想问朋友“你能听到什么？”，英语该怎么说？",
+        "visualKey": "en-generic",
+        "emoji": "🚆",
+        "options": [
+          "What can you see?",
+          "What can you hear?",
+          "How are you?"
+        ],
+        "hint": "hear 是“听见”，see 是“看见”。",
+        "answerReveal": "What can you hear? 你能听到什么？"
+      },
+      "knowledgePoints": [
+        {
+          "title": "核心交通工具词汇",
+          "content": "bus（公交车）、train（火车）、ship（轮船）、aeroplane（飞机）。",
+          "tip": "注意 aeroplane 前面用不定冠词 an。"
+        },
+        {
+          "title": "感官问答句型",
+          "content": "What can you see? I can see a bus. / What can you hear? I can hear a train.",
+          "tip": "see 配眼睛看，hear 配耳朵听。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "By the River",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look! What can you see in the sky?",
+              "translation": "看！你在天空中能看到什么？"
+            },
+            {
+              "text": "I can see an aeroplane. It is white and big.",
+              "translation": "我能看到一架飞机。它又白又大。"
+            },
+            {
+              "text": "Listen! What can you hear?",
+              "translation": "听！你能听到什么？"
+            },
+            {
+              "text": "I can hear a ship on the river. Beep, beep!",
+              "translation": "我能听到河上一艘轮船的声音。鸣，鸣！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g3s2-u1-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出对应的交通工具中文意思。",
+          "speakText": "I can hear a train.",
+          "options": [
+            "轮船",
+            "公交车",
+            "火车",
+            "飞机"
+          ],
+          "answer": "火车",
+          "explanation": "train 的意思是“火车”，I can hear a train. 表示“我能听到一辆火车（的声音）”。"
+        },
+        {
+          "id": "english-g3s2-u1-l1-q2",
+          "type": "single_choice",
+          "prompt": "I can see ______ aeroplane in the sky.",
+          "speakText": "I can see an aeroplane in the sky.",
+          "options": [
+            "a",
+            "an",
+            "two",
+            "is"
+          ],
+          "answer": "an",
+          "explanation": "aeroplane 以元音音素开头，单数前面要用 an。"
+        },
+        {
+          "id": "english-g3s2-u1-l1-q3",
+          "type": "fill_blank",
+          "prompt": "补全句子：What can you ______? I can see a ship.",
+          "speakText": "What can you see? I can see a ship.",
+          "answer": "see",
+          "explanation": "回答是 I can see a ship.（我能看到一艘轮船），所以问题用 see。"
+        },
+        {
+          "id": "english-g3s2-u1-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把英语单词和对应的交通工具中文配成一对：",
+          "speakText": "把英语单词和对应的交通工具中文配成一对。",
+          "pairs": [
+            {
+              "left": "bus",
+              "right": "公交车",
+              "emoji": "🚌"
+            },
+            {
+              "left": "train",
+              "right": "火车",
+              "emoji": "🚆"
+            },
+            {
+              "left": "ship",
+              "right": "轮船",
+              "emoji": "🚢"
+            },
+            {
+              "left": "aeroplane",
+              "right": "飞机",
+              "emoji": "✈️"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "bus 公交车，train 火车，ship 轮船，aeroplane 飞机。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What can you see?",
+          "back": "你能看到什么？回答：I can see ...",
+          "emoji": "👀"
+        },
+        {
+          "front": "What can you hear?",
+          "back": "你能听到什么？回答：I can hear ...",
+          "emoji": "👂"
+        }
+      ],
+      "parentPrompt": "放学路上和孩子一起玩 I spy：用英语说出看到的公交车、地铁或飞机吧！"
+    },
+    {
+      "id": "english-g3s2-u2-l1",
+      "unitId": "english-g3s2-u2",
+      "title": "How Does It Taste?",
+      "durationMin": 9,
+      "summary": "掌握味道形容词 sweet, sour, bitter, salty，学会用 How does it taste? 询问和评价食物。",
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "柠檬吃起来是什么味道？",
+        "visualKey": "en-food-weather",
+        "emoji": "🍋",
+        "options": [
+          "sweet",
+          "sour",
+          "salty"
+        ],
+        "hint": "吃一口柠檬，你会眯起眼睛觉得酸酸的！",
+        "answerReveal": "sour 的意思是“酸的”！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四种基本味道词",
+          "content": "sweet（甜的）、sour（酸的）、bitter（苦的）、salty（咸的）。",
+          "tip": "可以用手势或夸张的表情帮孩子记住每个味道。"
+        },
+        {
+          "title": "味道问答句型",
+          "content": "How does it taste? It is sweet. / Is it sour? Yes, it is. / No, it isn't.",
+          "tip": "主语是单数食物 it 时，助动词用 does。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Taste Game",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Taste this lemon, Ben. How does it taste?",
+              "translation": "尝尝这个柠檬，本。它是什么味道的？"
+            },
+            {
+              "text": "Oh! It is very sour.",
+              "translation": "哦！它非常酸。"
+            },
+            {
+              "text": "Now taste this ice cream. Is it sweet?",
+              "translation": "现在尝尝这个冰淇淋。它是甜的吗？"
+            },
+            {
+              "text": "Yes, it is. It is sweet and cold. I like it!",
+              "translation": "是的，它是。它又甜又凉。我喜欢它！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g3s2-u2-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出食物的味道。",
+          "speakText": "It is sweet and nice.",
+          "options": [
+            "酸的",
+            "甜的",
+            "苦的",
+            "咸的"
+          ],
+          "answer": "甜的",
+          "explanation": "sweet 的意思是“甜的”。"
+        },
+        {
+          "id": "english-g3s2-u2-l1-q2",
+          "type": "single_choice",
+          "prompt": "— Is the lemon sweet?  — No, ______.",
+          "speakText": "Is the lemon sweet? No, it isn't.",
+          "options": [
+            "it is",
+            "it isn't",
+            "they are",
+            "I don't"
+          ],
+          "answer": "it isn't",
+          "explanation": "Is it...? 的否定回答是 No, it isn't."
+        },
+        {
+          "id": "english-g3s2-u2-l1-q3",
+          "type": "fill_blank",
+          "prompt": "补全句子：______ does it taste? It's salty.",
+          "speakText": "How does it taste? It's salty.",
+          "answer": "How",
+          "explanation": "询问味道用特殊疑问词 How：How does it taste?"
+        },
+        {
+          "id": "english-g3s2-u2-l1-q4",
+          "type": "classify_bins",
+          "prompt": "把下面的食物放进“sweet（甜的）”和“sour（酸的）”篮子里：",
+          "speakText": "把下面的食物按甜的和酸的分一分类。",
+          "bins": [
+            {
+              "id": "sweet",
+              "label": "sweet（甜的）",
+              "emoji": "🍬"
+            },
+            {
+              "id": "sour",
+              "label": "sour（酸的）",
+              "emoji": "🍋"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "candy（糖果）",
+              "emoji": "🍭",
+              "binId": "sweet"
+            },
+            {
+              "text": "lemon（柠檬）",
+              "emoji": "🍋",
+              "binId": "sour"
+            },
+            {
+              "text": "ice cream（冰淇淋）",
+              "emoji": "🍦",
+              "binId": "sweet"
+            },
+            {
+              "text": "vinegar（醋）",
+              "emoji": "🫙",
+              "binId": "sour"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "糖果和冰淇淋是甜的（sweet）；柠檬和醋是酸的（sour）。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "How does it taste?",
+          "back": "它尝起来怎么样？回答：It's sweet / sour / salty / bitter.",
+          "emoji": "👅"
+        },
+        {
+          "front": "sweet / sour / salty / bitter",
+          "back": "甜的 / 酸的 / 咸的 / 苦的",
+          "emoji": "🍽️"
+        }
+      ],
+      "parentPrompt": "吃晚餐时让孩子闭眼尝一口水果或汤，用英语说出 It's sweet! 或 It's salty!"
+    },
+    {
+      "id": "english-g3s2-u3-l1",
+      "unitId": "english-g3s2-u3",
+      "title": "At the Happy Zoo",
+      "durationMin": 10,
+      "summary": "认识动物词汇 panda, lion, giraffe, zebra，学会用 Do you like ...? 表达喜好。",
+      "visualKey": "en-animals",
+      "preview": {
+        "question": "哪种动物有长长的脖子？",
+        "visualKey": "en-animals",
+        "emoji": "🦒",
+        "options": [
+          "panda",
+          "giraffe",
+          "zebra"
+        ],
+        "hint": "它能吃到高高树枝上的叶子哦！",
+        "answerReveal": "giraffe（长颈鹿）有长长的脖子！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "常见动物单词",
+          "content": "panda（熊猫）、lion（狮子）、giraffe（长颈鹿）、zebra（斑马）。",
+          "tip": "谈论喜欢“一类动物”时，通常用复数：I like pandas."
+        },
+        {
+          "title": "喜好问答句型",
+          "content": "Do you like lions? Yes, I do. / No, I don't. They are big and strong.",
+          "tip": "don't = do not，表示“不”。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Favourite Animal",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Do you like pandas, Lily?",
+              "translation": "莉莉，你喜欢熊猫吗？"
+            },
+            {
+              "text": "Yes, I do. They are black and white. They are cute.",
+              "translation": "是的，我喜欢。它们是黑白相间的，很可爱。"
+            },
+            {
+              "text": "Do you like lions?",
+              "translation": "你喜欢狮子吗？"
+            },
+            {
+              "text": "No, I don't. I like giraffes. They are tall.",
+              "translation": "不，我不喜欢。我喜欢长颈鹿。它们很高。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g3s2-u3-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出说话人喜欢的动物。",
+          "speakText": "I like zebras. They are black and white.",
+          "options": [
+            "狮子",
+            "长颈鹿",
+            "斑马",
+            "熊猫"
+          ],
+          "answer": "斑马",
+          "explanation": "zebra 是斑马，zebras 是它的复数形式。"
+        },
+        {
+          "id": "english-g3s2-u3-l1-q2",
+          "type": "single_choice",
+          "prompt": "— Do you like pandas?  — Yes, ______.",
+          "speakText": "Do you like pandas? Yes, I do.",
+          "options": [
+            "I am",
+            "I do",
+            "I can",
+            "it is"
+          ],
+          "answer": "I do",
+          "explanation": "Do you like...? 的肯定回答是 Yes, I do."
+        },
+        {
+          "id": "english-g3s2-u3-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把下面打乱的单词排成一句通顺的英语：",
+          "speakText": "把下面打乱的单词排成一句通顺的英语。",
+          "items": [
+            "pandas.",
+            "I",
+            "like"
+          ],
+          "correctOrder": [
+            "I",
+            "like",
+            "pandas."
+          ],
+          "answer": "ordered",
+          "explanation": "正确句子是 I like pandas.（我喜欢熊猫。）"
+        },
+        {
+          "id": "english-g3s2-u3-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把动物英文单词和中文意思配成一对：",
+          "speakText": "把动物英文单词和中文意思配成一对。",
+          "pairs": [
+            {
+              "left": "panda",
+              "right": "熊猫",
+              "emoji": "🐼"
+            },
+            {
+              "left": "lion",
+              "right": "狮子",
+              "emoji": "🦁"
+            },
+            {
+              "left": "giraffe",
+              "right": "长颈鹿",
+              "emoji": "🦒"
+            },
+            {
+              "left": "zebra",
+              "right": "斑马",
+              "emoji": "🦓"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "panda 熊猫，lion 狮子，giraffe 长颈鹿，zebra 斑马。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Do you like ...?",
+          "back": "Yes, I do. / No, I don't.",
+          "emoji": "❤️"
+        },
+        {
+          "front": "为什么是 pandas？",
+          "back": "表达喜欢某一类事物时，名词通常用复数形式。",
+          "emoji": "🐼"
+        }
+      ],
+      "parentPrompt": "和孩子轮流用 Do you like ...? 互相采访，看看全家最受欢迎的动物是什么。"
+    },
+    {
+      "id": "english-g3s2-u5-l1",
+      "unitId": "english-g3s2-u5",
+      "title": "Shapes All Around Us",
+      "durationMin": 9,
+      "summary": "认识几何图形词汇 circle, square, triangle, rectangle，学会用 What shape is it? 描述身边物品。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "我们教室里的时钟通常是什么形状？",
+        "visualKey": "en-family-school",
+        "emoji": "⭕",
+        "options": [
+          "circle",
+          "triangle",
+          "rectangle"
+        ],
+        "hint": "它圆圆的，没有尖角哦！",
+        "answerReveal": "circle（圆形）！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四种基础图形词汇",
+          "content": "circle（圆形）、square（正方形）、triangle（三角形）、rectangle（长方形）。",
+          "tip": "triangle 开头 tri- 表示“三”，有三条边。"
+        },
+        {
+          "title": "形状问答句型",
+          "content": "What shape is it? It's a circle. / It's a rectangle.",
+          "tip": "回答时别忘了冠词 a。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Find the Shapes",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look at my pencil box. What shape is it?",
+              "translation": "看我的铅笔盒。它是什么形状的？"
+            },
+            {
+              "text": "It is a rectangle. It is blue.",
+              "translation": "它是一个长方形。它是蓝色的。"
+            },
+            {
+              "text": "Look at the clock on the wall. What shape is it?",
+              "translation": "看墙上的钟。它是什么形状的？"
+            },
+            {
+              "text": "It is a circle. And my ruler has a triangle!",
+              "translation": "它是一个圆形。我的尺子上还有一个三角形！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g3s2-u5-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出正确的图形。",
+          "speakText": "It is a triangle.",
+          "options": [
+            "圆形",
+            "正方形",
+            "三角形",
+            "长方形"
+          ],
+          "answer": "三角形",
+          "explanation": "triangle 的意思是“三角形”。"
+        },
+        {
+          "id": "english-g3s2-u5-l1-q2",
+          "type": "single_choice",
+          "prompt": "What shape is a standard book?",
+          "speakText": "What shape is a standard book?",
+          "options": [
+            "circle",
+            "triangle",
+            "rectangle",
+            "star"
+          ],
+          "answer": "rectangle",
+          "explanation": "普通的书本通常是长方形（rectangle）。"
+        },
+        {
+          "id": "english-g3s2-u5-l1-q3",
+          "type": "fill_blank",
+          "prompt": "补全句子：What ______ is it? It's a square.",
+          "speakText": "What shape is it? It's a square.",
+          "answer": "shape",
+          "explanation": "询问形状的固定句型是 What shape is it?"
+        },
+        {
+          "id": "english-g3s2-u5-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把图形英文和对应的中文配成一对：",
+          "speakText": "把图形英文和对应的中文配成一对。",
+          "pairs": [
+            {
+              "left": "circle",
+              "right": "圆形",
+              "emoji": "⭕"
+            },
+            {
+              "left": "square",
+              "right": "正方形",
+              "emoji": "⬜"
+            },
+            {
+              "left": "triangle",
+              "right": "三角形",
+              "emoji": "🔺"
+            },
+            {
+              "left": "rectangle",
+              "right": "长方形",
+              "emoji": "▭"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "circle 圆形，square 正方形，triangle 三角形，rectangle 长方形。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What shape is it?",
+          "back": "它是什么形状？回答：It's a ...",
+          "emoji": "🔷"
+        },
+        {
+          "front": "square vs rectangle",
+          "back": "square 四边相等（正方形）；rectangle 对边相等（长方形）。",
+          "emoji": "📐"
+        }
+      ],
+      "parentPrompt": "在家里来一场“图形寻宝”：每人找出 3 个物品并用 It's a circle/square/rectangle! 介绍它。"
+    }
+  ]
+}

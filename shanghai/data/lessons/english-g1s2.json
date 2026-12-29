@@ -1,0 +1,378 @@
+{
+  "subject": "english",
+  "grade": 1,
+  "semester": 2,
+  "edition": "沪教版/牛津上海版五四学制",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "english-g1s2-u1-l1",
+      "unitId": "english-g1s2-u1",
+      "title": "Unit 1 Look and See 看看小动物",
+      "durationMin": 7,
+      "summary": "学习 frog、rabbit、bee、bird，会问 What do you see? 并回答颜色。",
+      "visualKey": "en-animals",
+      "preview": {
+        "question": "“It's a green frog.”这只小动物是什么颜色的？",
+        "visualKey": "en-animals",
+        "emoji": "🐸",
+        "options": [
+          "绿色",
+          "白色",
+          "黄色"
+        ],
+        "hint": "green 就是小青蛙穿的外衣颜色哦。",
+        "answerReveal": "green 是绿色！这是一只绿色的青蛙。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四个可爱小动物",
+          "content": "frog 青蛙，rabbit 兔子，bee 蜜蜂，bird 小鸟。",
+          "tip": "边学单词边模仿小动物的动作。"
+        },
+        {
+          "title": "说说你看到了什么",
+          "content": "问：What do you see? 答：I see a ...（我看见一只……）。",
+          "tip": "还可以加上颜色，如 a green frog。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "In the Park",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "What do you see?",
+              "translation": "你看见什么了？"
+            },
+            {
+              "text": "I see a rabbit. It's white.",
+              "translation": "我看见一只兔子。它是白色的。"
+            },
+            {
+              "text": "I see a bird. It's yellow.",
+              "translation": "我看见一只小鸟。它是黄色的。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s2-u1-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听一听，你看见的是哪种小动物？",
+          "speakText": "I see a rabbit.",
+          "options": [
+            "兔子",
+            "青蛙",
+            "蜜蜂",
+            "小鸟"
+          ],
+          "answer": "兔子",
+          "explanation": "rabbit 是长耳朵的小兔子。"
+        },
+        {
+          "id": "english-g1s2-u1-l1-q2",
+          "type": "single_choice",
+          "prompt": "问别人“你看见什么了？”，用哪句话？",
+          "speakText": "What do you see?",
+          "options": [
+            "What do you see?",
+            "What do you hear?",
+            "How are you?",
+            "What's your name?"
+          ],
+          "answer": "What do you see?",
+          "explanation": "see 是“看见”，What do you see? 用来问看见了什么。"
+        },
+        {
+          "id": "english-g1s2-u1-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把小动物英文单词和中文连成一对：",
+          "speakText": "Match the animal words with their Chinese meanings.",
+          "pairs": [
+            {
+              "left": "frog",
+              "right": "青蛙",
+              "emoji": "🐸"
+            },
+            {
+              "left": "rabbit",
+              "right": "兔子",
+              "emoji": "🐰"
+            },
+            {
+              "left": "bee",
+              "right": "蜜蜂",
+              "emoji": "🐝"
+            },
+            {
+              "left": "bird",
+              "right": "小鸟",
+              "emoji": "🐦"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "frog 青蛙、rabbit 兔子、bee 蜜蜂、bird 小鸟。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What do you see?",
+          "back": "你看见什么？答：I see a ...",
+          "emoji": "👀"
+        },
+        {
+          "front": "frog / rabbit",
+          "back": "frog 青蛙，rabbit 兔子。",
+          "emoji": "🐰"
+        }
+      ],
+      "parentPrompt": "周末去公园时，用英语问问孩子：“What do you see?”看看能说出几种小动物！"
+    },
+    {
+      "id": "english-g1s2-u4-l1",
+      "unitId": "english-g1s2-u4",
+      "title": "Unit 4 Toys I Like 我喜欢的玩具",
+      "durationMin": 7,
+      "summary": "认识 ball、doll、bicycle、kite，会用 I like ... 表达喜好。",
+      "visualKey": "en-generic",
+      "preview": {
+        "question": "想说“我喜欢风筝”，应该用哪个玩具单词？",
+        "visualKey": "en-generic",
+        "emoji": "🪁",
+        "options": [
+          "kite",
+          "ball",
+          "doll"
+        ],
+        "hint": "它可以在春天的风里飞得高高的！",
+        "answerReveal": "kite 是风筝！I like kites. 我喜欢风筝。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "好玩玩具单词",
+          "content": "ball 球，doll 洋娃娃，bicycle 自行车，kite 风筝。",
+          "tip": "拿自己最爱的玩具大声读出来。"
+        },
+        {
+          "title": "表达喜欢用 I like",
+          "content": "说 I like the ball. 或 I like kites. It's super!",
+          "tip": "super 表示“超级棒”。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Toys",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "I like this bicycle. It's super!",
+              "translation": "我喜欢这辆自行车。它超级棒！"
+            },
+            {
+              "text": "I like this doll. It's nice.",
+              "translation": "我喜欢这个洋娃娃。它很漂亮。"
+            },
+            {
+              "text": "Let's play with the ball!",
+              "translation": "我们一起玩球吧！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s2-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "哪个单词表示“自行车”？",
+          "speakText": "Which word means bicycle?",
+          "options": [
+            "bicycle",
+            "ball",
+            "kite",
+            "doll"
+          ],
+          "answer": "bicycle",
+          "explanation": "bicycle 是自行车，ball 是球，kite 是风筝，doll 是洋娃娃。"
+        },
+        {
+          "id": "english-g1s2-u4-l1-q2",
+          "type": "true_false",
+          "prompt": "“I like the ball.”的意思是“我喜欢这个球。”",
+          "speakText": "I like the ball.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "like 是“喜欢”，ball 是“球”。"
+        },
+        {
+          "id": "english-g1s2-u4-l1-q3",
+          "type": "listen_choice",
+          "prompt": "听句子，小朋友喜欢什么玩具？",
+          "speakText": "I like the doll. It is nice.",
+          "options": [
+            "洋娃娃",
+            "球",
+            "风筝",
+            "自行车"
+          ],
+          "answer": "洋娃娃",
+          "explanation": "doll 是洋娃娃。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "I like ...",
+          "back": "我喜欢……（表达喜好）",
+          "emoji": "❤️"
+        },
+        {
+          "front": "kite / bicycle",
+          "back": "kite 风筝，bicycle 自行车。",
+          "emoji": "🚲"
+        }
+      ],
+      "parentPrompt": "让孩子挑一件最喜欢的玩具，用“I like ... It's super!”做个小小推荐！"
+    },
+    {
+      "id": "english-g1s2-u6-l1",
+      "unitId": "english-g1s2-u6",
+      "title": "Unit 6 Weather & Clothes 天气与衣物",
+      "durationMin": 8,
+      "summary": "学习 sunny、rainy、windy 等天气词和 T-shirt、dress 等衣物词。",
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "太阳公公出来啦，今天是什么天气？",
+        "visualKey": "en-food-weather",
+        "emoji": "☀️",
+        "options": [
+          "sunny",
+          "rainy",
+          "windy"
+        ],
+        "hint": "sun 是太阳，变成天气形容词是？",
+        "answerReveal": "sunny！晴朗的天气！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四种常见天气",
+          "content": "sunny 晴朗的，cloudy 多云的，rainy 下雨的，windy 刮风的。",
+          "tip": "每天早上看看窗外说一遍天气。"
+        },
+        {
+          "title": "看天气穿衣服",
+          "content": "sunny 可以穿 T-shirt（T恤）或 dress（连衣裙）。",
+          "tip": "rainy 出门别忘带小雨伞。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "How Is the Weather?",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "How is the weather today?",
+              "translation": "今天天气怎么样？"
+            },
+            {
+              "text": "It's sunny and warm.",
+              "translation": "今天晴朗又温暖。"
+            },
+            {
+              "text": "I can wear my T-shirt and shorts!",
+              "translation": "我可以穿我的 T 恤和短裤啦！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s2-u6-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听一听，今天的天气怎么样？",
+          "speakText": "It is rainy today.",
+          "options": [
+            "下雨的",
+            "晴朗的",
+            "多云的",
+            "刮风的"
+          ],
+          "answer": "下雨的",
+          "explanation": "rainy 是下雨的，出门要带雨伞哦。"
+        },
+        {
+          "id": "english-g1s2-u6-l1-q2",
+          "type": "single_choice",
+          "prompt": "“连衣裙”用英语怎么说？",
+          "speakText": "Which word means dress?",
+          "options": [
+            "dress",
+            "shorts",
+            "T-shirt",
+            "rainy"
+          ],
+          "answer": "dress",
+          "explanation": "dress 是连衣裙，shorts 是短裤，T-shirt 是 T 恤。"
+        },
+        {
+          "id": "english-g1s2-u6-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的英文单词放进“天气”和“衣物”两个筐里：",
+          "speakText": "Sort the words into weather and clothes.",
+          "bins": [
+            {
+              "id": "weather",
+              "label": "天气 Weather",
+              "emoji": "🌤️"
+            },
+            {
+              "id": "clothes",
+              "label": "衣物 Clothes",
+              "emoji": "👕"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "sunny",
+              "emoji": "☀️",
+              "binId": "weather"
+            },
+            {
+              "text": "T-shirt",
+              "emoji": "👕",
+              "binId": "clothes"
+            },
+            {
+              "text": "windy",
+              "emoji": "💨",
+              "binId": "weather"
+            },
+            {
+              "text": "dress",
+              "emoji": "👗",
+              "binId": "clothes"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "sunny、windy 是天气；T-shirt、dress 是衣物。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "sunny / rainy",
+          "back": "sunny 晴朗的，rainy 下雨的。",
+          "emoji": "🌦️"
+        },
+        {
+          "front": "T-shirt / dress",
+          "back": "T-shirt T恤，dress 连衣裙。",
+          "emoji": "👗"
+        }
+      ],
+      "parentPrompt": "明天出门前一起看看窗外，让孩子用英语预报天气：It's sunny / cloudy / rainy!"
+    }
+  ]
+}

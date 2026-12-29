@@ -1,0 +1,369 @@
+{
+  "subject": "english",
+  "grade": 2,
+  "semester": 1,
+  "edition": "沪教版 / 牛津上海版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "english-g2s1-u2-l1",
+      "unitId": "english-g2s1-u2",
+      "title": "Tall, Short, Big and Small",
+      "durationMin": 8,
+      "summary": "学会用 big, small, tall, short 描述自己和朋友的外貌特征，掌握 Are you ...? 的肯定与否定回答。",
+      "visualKey": "en-big-tall-adj",
+      "preview": {
+        "question": "长颈鹿个子很高，用哪个英文单词形容它最合适？",
+        "visualKey": "en-big-tall-adj",
+        "emoji": "🦒",
+        "options": [
+          "tall",
+          "short",
+          "small"
+        ],
+        "hint": "tall 是“高的”，short 是“矮的”哦！",
+        "answerReveal": "tall！我们可以说 The giraffe is tall."
+      },
+      "knowledgePoints": [
+        {
+          "title": "Core Words 核心形容词",
+          "content": "big大 · small小 · tall高 · short矮/短。",
+          "tip": "记两组反义词：大对小、高对矮。"
+        },
+        {
+          "title": "Key Patterns 重点句型",
+          "content": "Are you tall? — Yes, I am. / No.",
+          "tip": "问你是不是，答“我是”或“我不是”。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "I'm Danny",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Hello! I'm Danny. I'm a boy.",
+              "translation": "你好！我是丹尼。我是一个男孩。"
+            },
+            {
+              "text": "Look at me! I'm tall and big.",
+              "translation": "看我！我又高又大。"
+            },
+            {
+              "text": "Are you tall, Alice?",
+              "translation": "爱丽丝，你高吗？"
+            },
+            {
+              "text": "No, I'm short. I'm small too.",
+              "translation": "不，我矮。我也很小巧。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s1-u2-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听单词，选出正确的中文意思。",
+          "speakText": "short",
+          "options": [
+            "高的",
+            "矮的",
+            "大的",
+            "胖的"
+          ],
+          "answer": "矮的",
+          "explanation": "short 表示“矮的”或“短的”，反义词是 tall（高的）或 long（长的）。"
+        },
+        {
+          "id": "english-g2s1-u2-l1-q2",
+          "type": "single_choice",
+          "prompt": "当别人问 “Are you big?”，如果你想回答“是的，我是”，应该说（ ）。",
+          "speakText": "Are you big?",
+          "options": [
+            "Yes, I am.",
+            "No, I am.",
+            "Yes, it is.",
+            "I'm Alice."
+          ],
+          "answer": "Yes, I am.",
+          "explanation": "用 Are you ...? 提问，肯定回答是 Yes, I am.，否定回答是 No, I'm not."
+        },
+        {
+          "id": "english-g2s1-u2-l1-q3",
+          "type": "fill_blank",
+          "prompt": "补全句子：The mouse is very ______.（这只小老鼠非常小。）",
+          "speakText": "The mouse is very small.",
+          "answer": "small",
+          "explanation": "“小的”英文是 small。"
+        },
+        {
+          "id": "english-g2s1-u2-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把英文形容词和对应的中文意思连成一对：",
+          "speakText": "Match the adjectives with their Chinese meanings.",
+          "pairs": [
+            { "left": "big", "right": "大的", "emoji": "🐘" },
+            { "left": "small", "right": "小的", "emoji": "🐭" },
+            { "left": "tall", "right": "高的", "emoji": "🦒" }
+          ],
+          "answer": "matched",
+          "explanation": "big 大的，small 小的，tall 高的。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "big ↔ small",
+          "back": "big 大的，small 小的。",
+          "emoji": "🐘"
+        },
+        {
+          "front": "tall ↔ short",
+          "back": "tall 高的，short 矮的。",
+          "emoji": "🦒"
+        }
+      ],
+      "parentPrompt": "和孩子用英语玩 “Yes or No”，比一比谁 tall、谁 short、谁手 big！"
+    },
+    {
+      "id": "english-g2s1-u4-l1",
+      "unitId": "english-g2s1-u4",
+      "title": "Where Is My Book?",
+      "durationMin": 9,
+      "summary": "认识房间家具词汇 desk, chair, bed, box，熟练使用方位介词 in, on, under 描述物品位置。",
+      "visualKey": "en-room-prepositions",
+      "preview": {
+        "question": "小猫躲在桌子下面，应该用哪个词？",
+        "visualKey": "en-room-prepositions",
+        "emoji": "🐱",
+        "options": [
+          "under the desk",
+          "on the desk",
+          "in the desk"
+        ],
+        "hint": "under 表示“在……下面”！",
+        "answerReveal": "under the desk！on 在上面，in 在里面，under 在下面。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "家具与物品词汇",
+          "content": "desk 书桌 · chair 椅子 · bed 床 · box 盒子。",
+          "tip": "把英文单词贴在家里家具上更易记住。"
+        },
+        {
+          "title": "三个方位介词",
+          "content": "in 在……里面 · on 在……上面 · under 在……下面。",
+          "tip": "边用手势比划边读：in、on、under。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Room",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "This is my room. It is nice and clean.",
+              "translation": "这是我的房间。它又漂亮又干净。"
+            },
+            {
+              "text": "Put your book on the desk.",
+              "translation": "把你的书放在书桌上。"
+            },
+            {
+              "text": "Put your ball under the chair.",
+              "translation": "把你的球放在椅子下面。"
+            },
+            {
+              "text": "Put your toy in the box, please.",
+              "translation": "请把你的玩具放进盒子里。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s1-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "“把笔放进铅笔盒里”应该说 Put the pen ______ the pencil box.（ ）",
+          "speakText": "Put the pen in the pencil box.",
+          "options": [
+            "in",
+            "on",
+            "under",
+            "to"
+          ],
+          "answer": "in",
+          "explanation": "在容器“里面”要用介词 in。"
+        },
+        {
+          "id": "english-g2s1-u4-l1-q2",
+          "type": "listen_choice",
+          "prompt": "听单词，选出表示“椅子”的单词。",
+          "speakText": "chair",
+          "options": [
+            "desk",
+            "chair",
+            "bed",
+            "box"
+          ],
+          "answer": "chair",
+          "explanation": "chair 是椅子，desk 是书桌，bed 是床，box 是盒子。"
+        },
+        {
+          "id": "english-g2s1-u4-l1-q3",
+          "type": "fill_blank",
+          "prompt": "The cat is ______ the bed.（这只猫在床下面。）",
+          "speakText": "The cat is under the bed.",
+          "answer": "under",
+          "explanation": "“在……下面”用介词 under。"
+        },
+        {
+          "id": "english-g2s1-u4-l1-q4",
+          "type": "classify_bins",
+          "prompt": "把下面的英文词分成“家具物品”和“方位介词”：",
+          "speakText": "Sort the words into furniture and prepositions.",
+          "bins": [
+            { "id": "furniture", "label": "家具物品", "emoji": "🪑" },
+            { "id": "prep", "label": "方位介词", "emoji": "📍" }
+          ],
+          "cardAssignments": [
+            { "text": "desk", "emoji": "🪵", "binId": "furniture" },
+            { "text": "chair", "emoji": "🪑", "binId": "furniture" },
+            { "text": "in", "emoji": "📥", "binId": "prep" },
+            { "text": "under", "emoji": "⬇️", "binId": "prep" }
+          ],
+          "answer": "classified",
+          "explanation": "desk 和 chair 是家具；in 和 under 是表示位置的介词。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "in / on / under",
+          "back": "in 在里面，on 在上面，under 在下面。",
+          "emoji": "📦"
+        },
+        {
+          "front": "Put ... on the desk.",
+          "back": "把……放在书桌上。",
+          "emoji": "📚"
+        }
+      ],
+      "parentPrompt": "整理书桌时，用英语下指令 “Put the book on the desk!”，让孩子边听边做！"
+    },
+    {
+      "id": "english-g2s1-u5-l1",
+      "unitId": "english-g2s1-u5",
+      "title": "In the Street: Good Rules",
+      "durationMin": 8,
+      "summary": "学习街道常见词汇 flower, tree, road, car，掌握礼貌劝阻句型 Don't ... 与道歉回应 I'm sorry.",
+      "visualKey": "en-street-rules",
+      "preview": {
+        "question": "看到小朋友想摘公园里的花，应该怎么礼貌提醒？",
+        "visualKey": "en-street-rules",
+        "emoji": "🌸",
+        "options": [
+          "Don't pick the flowers.",
+          "Pick the flowers!",
+          "Goodbye!"
+        ],
+        "hint": "Don't 表示“不要做某事”哦！",
+        "answerReveal": "Don't pick the flowers. 意思是“不要摘花。”"
+      },
+      "knowledgePoints": [
+        {
+          "title": "街道常用词",
+          "content": "flower 花 · tree 树 · road 马路 · car 小汽车。",
+          "tip": "多朵花用复数 flowers。"
+        },
+        {
+          "title": "规则与礼貌道歉",
+          "content": "Don't pick flowers. — I'm sorry.",
+          "tip": "做了不对的事要立刻说 I'm sorry."
+        }
+      ],
+      "passages": [
+        {
+          "title": "In the Street",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look at the flowers. They are nice.",
+              "translation": "看这些花。它们真漂亮。"
+            },
+            {
+              "text": "Don't pick the flowers, Danny.",
+              "translation": "丹尼，不要摘花。"
+            },
+            {
+              "text": "I'm sorry, Miss Fang.",
+              "translation": "对不起，方老师。"
+            },
+            {
+              "text": "That's OK. Let's look at the green trees.",
+              "translation": "没关系。我们一起看绿树吧。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s1-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "“不要在树上爬”可以表达为（ ）。",
+          "speakText": "Don't climb the tree.",
+          "options": [
+            "Don't climb the tree.",
+            "Look at the tree.",
+            "Climb the tree.",
+            "Thank you."
+          ],
+          "answer": "Don't climb the tree.",
+          "explanation": "否定祈使句在句首加 Don't，表示“不要……”。"
+        },
+        {
+          "id": "english-g2s1-u5-l1-q2",
+          "type": "true_false",
+          "prompt": "别人对你说 “I'm sorry.” 时，你可以礼貌地回答 “That's OK.”。",
+          "speakText": "I'm sorry. That's OK.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "I'm sorry.（对不起）的常用回应是 That's OK.（没关系）。"
+        },
+        {
+          "id": "english-g2s1-u5-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把下面的礼貌对话按正确顺序排好：",
+          "speakText": "Put the polite dialogue in the right order.",
+          "items": [
+            "That's OK.",
+            "Don't pick the flowers.",
+            "I'm sorry."
+          ],
+          "correctOrder": [
+            "Don't pick the flowers.",
+            "I'm sorry.",
+            "That's OK."
+          ],
+          "answer": "ordered",
+          "explanation": "先提醒规则 Don't pick the flowers. → 道歉 I'm sorry. → 回应没关系 That's OK."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Don't ...",
+          "back": "表示“不要……”：Don't pick the flowers.",
+          "emoji": "🚫"
+        },
+        {
+          "front": "I'm sorry.",
+          "back": "对不起。回应：That's OK.（没关系）",
+          "emoji": "🙏"
+        }
+      ],
+      "parentPrompt": "出门散步看到花草树木时，和孩子用英语说说 flower, tree, road, car！"
+    }
+  ]
+}

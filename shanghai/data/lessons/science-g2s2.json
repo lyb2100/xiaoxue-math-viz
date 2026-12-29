@@ -1,0 +1,273 @@
+{
+  "subject": "science",
+  "grade": 2,
+  "semester": 2,
+  "edition": "沪教版（上海小学科学 · 五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "science-g2s2-u2-l1",
+      "unitId": "science-g2s2-u2",
+      "title": "影子是怎么产生的",
+      "durationMin": 8,
+      "summary": "知道影子产生需要光源、遮挡物和屏三个条件，体验手电筒远近改变影子大小的规律。",
+      "visualKey": "sci-light-shadow",
+      "preview": {
+        "question": "在完全漆黑、一点光也没有的房间里，能看到手影吗？",
+        "visualKey": "sci-light-shadow",
+        "emoji": "🔦",
+        "options": [
+          "不能，需要光源",
+          "能，只要挥挥手",
+          "只有闭上眼才能"
+        ],
+        "hint": "影子是被挡住光后留下的暗暗的地方哦！",
+        "answerReveal": "不能！产生影子必须有光源、遮挡物和屏。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "影子的三个条件",
+          "content": "影子产生需要：光源（如太阳、手电）、遮挡物（如手）和屏（如墙）。",
+          "tip": "缺了任何一个，影子就变不出来。"
+        },
+        {
+          "title": "影子会变大变小",
+          "content": "手电筒离遮挡物越近，影子越大；离得越远，影子越小。",
+          "tip": "晚上关灯拿小手电就能做实验。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g2s2-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "下面哪一个物体自己会发光，属于光源？（ ）",
+          "speakText": "下面哪一个物体自己会发光，属于光源？",
+          "options": [
+            "点亮的手电筒",
+            "墙上的画",
+            "木头桌子",
+            "月亮"
+          ],
+          "answer": "点亮的手电筒",
+          "explanation": "点亮的手电筒自己能发光，是光源；月亮只是反射太阳光，不是光源。"
+        },
+        {
+          "id": "science-g2s2-u2-l1-q2",
+          "type": "true_false",
+          "prompt": "做手影游戏时，手离手电筒越近，墙上的影子就越大。",
+          "speakText": "判断对错：手离手电筒越近，墙上的影子越大。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "遮挡物越靠近光源，挡住的光线范围越大，投在屏上的影子也越大。"
+        },
+        {
+          "id": "science-g2s2-u2-l1-q3",
+          "type": "order_sequence",
+          "prompt": "按光线走过的先后顺序，把产生影子的三个要素排好队：",
+          "speakText": "按光线走过的顺序，把光源、遮挡物和屏排好队。",
+          "items": [
+            "屏（墙面或地面）",
+            "光源（太阳或手电筒）",
+            "遮挡物（小手或玩具）"
+          ],
+          "correctOrder": [
+            "光源（太阳或手电筒）",
+            "遮挡物（小手或玩具）",
+            "屏（墙面或地面）"
+          ],
+          "answer": "ordered",
+          "explanation": "光从光源出发，被遮挡物挡住，最后在屏上留下影子。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "影子的三个好朋友",
+          "back": "光源、遮挡物、屏，缺一不可。",
+          "emoji": "🔦"
+        },
+        {
+          "front": "影子变大秘密",
+          "back": "东西离灯越近，影子就变得越大。",
+          "emoji": "🖐️"
+        }
+      ],
+      "parentPrompt": "今晚睡前关灯，用手电筒和孩子在墙上玩 3 分钟“手影动物猜猜看”吧！"
+    },
+    {
+      "id": "science-g2s2-u3-l1",
+      "unitId": "science-g2s2-u3",
+      "title": "哪些东西能溶解在水里",
+      "durationMin": 8,
+      "summary": "观察食盐、白糖、沙子和食用油在水中的不同变化，知道搅拌和温水能加快溶解。",
+      "visualKey": "sci-dissolve-water",
+      "preview": {
+        "question": "把一勺食盐放进水里轻轻搅拌，食盐去哪儿了？",
+        "visualKey": "sci-dissolve-water",
+        "emoji": "🧂",
+        "options": [
+          "均匀溶解在水里了",
+          "飞到空气里去了",
+          "永远变成石头沉底"
+        ],
+        "hint": "尝一小口咸咸的，说明食盐还在水里哦！",
+        "answerReveal": "均匀溶解在水里了！看不见颗粒，但水变成了咸的。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "什么是溶解",
+          "content": "像食盐、白糖这样在水里看不见颗粒、均匀分散的现象叫溶解。",
+          "tip": "沙子和石子沉在杯底，不能溶解。"
+        },
+        {
+          "title": "怎么让糖化得更快",
+          "content": "用温水、不停搅拌，或者把块糖弄碎，都能让它溶解得更快。",
+          "tip": "对比实验时一次只改一个条件。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g2s2-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "下面哪种做法能让冰糖在水里溶解得最快？（ ）",
+          "speakText": "下面哪种做法能让冰糖在水里溶解得最快？",
+          "options": [
+            "放进温水里并搅拌",
+            "放进冷水里不动",
+            "放进冰箱里冷藏",
+            "放在空气里吹风"
+          ],
+          "answer": "放进温水里并搅拌",
+          "explanation": "提高水温和搅拌都能明显加快物质的溶解速度。"
+        },
+        {
+          "id": "science-g2s2-u3-l1-q2",
+          "type": "true_false",
+          "prompt": "把一勺沙子倒进水杯里，用力搅拌很久，沙子也会溶解。",
+          "speakText": "判断对错：用力搅拌很久，沙子也会溶解在水里。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "沙子不溶于水，停止搅拌后会重新沉到杯底。"
+        },
+        {
+          "id": "science-g2s2-u3-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的物质分进“能溶解”和“不能溶解”的杯子里：",
+          "speakText": "把下面的东西分成能溶解在水中和不能溶解在水中两类。",
+          "bins": [
+            { "id": "yes", "label": "能溶解在水中", "emoji": "🥤" },
+            { "id": "no", "label": "不能溶解在水中", "emoji": "🪨" }
+          ],
+          "cardAssignments": [
+            { "text": "食盐", "emoji": "🧂", "binId": "yes" },
+            { "text": "白糖", "emoji": "🍬", "binId": "yes" },
+            { "text": "沙子", "emoji": "🏖️", "binId": "no" },
+            { "text": "食用油", "emoji": "🫙", "binId": "no" }
+          ],
+          "answer": "classified",
+          "explanation": "食盐和白糖能溶解在水中；沙子会沉底，食用油会浮在水面，都不能溶解。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "溶解小秘密",
+          "back": "颗粒看不见，均匀在水里，没有沉淀。",
+          "emoji": "💧"
+        },
+        {
+          "front": "加速溶解三招",
+          "back": "用温水、多搅拌、把颗粒弄碎。",
+          "emoji": "🥄"
+        }
+      ],
+      "parentPrompt": "倒两杯温水，让孩子一边搅拌一边观察：一勺白糖和几粒米放进去有什么不同？"
+    },
+    {
+      "id": "science-g2s2-u4-l1",
+      "unitId": "science-g2s2-u4",
+      "title": "声音是怎么产生的",
+      "durationMin": 8,
+      "summary": "感知声音是由物体振动产生的，体验声音的强弱（大小）与高低（音调）区别。",
+      "visualKey": "sci-sound-vibration",
+      "preview": {
+        "question": "把一根皮筋绷紧再轻轻拨动，为什么能听到嗡嗡声？",
+        "visualKey": "sci-sound-vibration",
+        "emoji": "🎵",
+        "options": [
+          "皮筋在快速振动",
+          "皮筋在变颜色",
+          "皮筋在溶解"
+        ],
+        "hint": "把手轻轻按住皮筋，它停下来声音也就停啦！",
+        "answerReveal": "皮筋在快速振动！所有声音都是由物体振动产生的。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "振动产生声音",
+          "content": "说话时声带在振动，敲鼓时鼓面在振动。振动停止，发声也就停止。",
+          "tip": "摸摸自己说话时的喉咙，感受振动。"
+        },
+        {
+          "title": "声音的大小与高低",
+          "content": "用力敲鼓，声音变大（强）；轻轻敲，声音变小（弱）。",
+          "tip": "保护耳朵，不要长时间听太大的声音。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g2s2-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "正在发出声音的锣，如果用手立刻按住让它停止振动，会怎么样？（ ）",
+          "speakText": "用手按住正在响的锣让它停止振动，会怎么样？",
+          "options": [
+            "声音停止了",
+            "声音变得更大",
+            "声音变得更尖",
+            "毫无变化"
+          ],
+          "answer": "声音停止了",
+          "explanation": "物体振动产生声音，振动停止，发声也就停止。"
+        },
+        {
+          "id": "science-g2s2-u4-l1-q2",
+          "type": "fill_blank",
+          "prompt": "声音是由物体的 ______ 产生的。",
+          "speakText": "声音是由物体的什么产生的？",
+          "answer": "振动",
+          "explanation": "声音都是由物体来回快速振动产生的。"
+        },
+        {
+          "id": "science-g2s2-u4-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把发声的乐器和它正在振动的部位连起来：",
+          "speakText": "把左边的乐器和右边振动的部位连起来。",
+          "pairs": [
+            { "left": "我们说话唱歌", "right": "喉咙里的声带", "emoji": "🗣️" },
+            { "left": "敲小鼓", "right": "紧绷的鼓面", "emoji": "🥁" },
+            { "left": "弹吉他", "right": "拉紧的琴弦", "emoji": "🎸" }
+          ],
+          "answer": "matched",
+          "explanation": "声带振动发出人声，鼓面振动发出鼓声，琴弦振动发出吉他声。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "声音的来源",
+          "back": "物体振动产生声音；振动停，声音停。",
+          "emoji": "🔊"
+        },
+        {
+          "front": "爱护小耳朵",
+          "back": "远离刺耳噪音，听耳机不要开太大声。",
+          "emoji": "👂"
+        }
+      ],
+      "parentPrompt": "和孩子把手轻轻贴在喉咙上发出“啊——”，感受一下声带的振动吧！"
+    }
+  ]
+}

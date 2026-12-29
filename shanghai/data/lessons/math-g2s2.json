@@ -1,0 +1,309 @@
+{
+  "subject": "math",
+  "grade": 2,
+  "semester": 2,
+  "edition": "沪教版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "math-g2s2-u2-l1",
+      "unitId": "math-g2s2-u2",
+      "title": "千以内数的读写与比较",
+      "durationMin": 9,
+      "summary": "认识计数单位“千”，掌握千以内数的组成、读写方法及大小比较顺序。",
+      "visualKey": "math-place-value-1000",
+      "vizLinks": [
+        {
+          "label": "万以内数的认识",
+          "href": "../小学/万以内数的认识.html"
+        },
+        {
+          "label": "估算思维拔高",
+          "href": "../拔高区/gu-suan.html"
+        }
+      ],
+      "preview": {
+        "question": "3 个百、5 个十和 2 个一合起来是多少？",
+        "visualKey": "math-place-value-1000",
+        "emoji": "💯",
+        "options": [
+          "352",
+          "325",
+          "532"
+        ],
+        "hint": "百位写 3，十位写 5，个位写 2！",
+        "answerReveal": "合起来是 352，读作“三百五十二”。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "数位顺序要记牢",
+          "content": "从右起依次是个位、十位、百位、千位。10 个一百是一千。",
+          "tip": "中间有 0 要读出来，末尾的 0 不读。"
+        },
+        {
+          "title": "比大小从高位看",
+          "content": "先比位数，位数多的大；位数相同，从百位、十位、个位依次比较。",
+          "tip": "先数各有几位数，最不容易出错。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s2-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "“五百零八”写作（ ）。",
+          "speakText": "五百零八写作多少？",
+          "options": [
+            "58",
+            "508",
+            "580",
+            "5008"
+          ],
+          "answer": "508",
+          "explanation": "百位是 5，十位一个也没有用 0 占位，个位是 8，写作 508。"
+        },
+        {
+          "id": "math-g2s2-u2-l1-q2",
+          "type": "fill_blank",
+          "prompt": "10 个一百是 ______。",
+          "speakText": "10 个一百是多少？",
+          "answer": "1000",
+          "explanation": "百位满十向千位进一，10 个一百是 1000。"
+        },
+        {
+          "id": "math-g2s2-u2-l1-q3",
+          "type": "true_false",
+          "prompt": "670 这个数末尾的 0 需要读出来，读作“六百七十零”。",
+          "speakText": "判断对错：670 末尾的 0 需要读出来。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "数的末尾不管有几个 0 都不读，670 读作“六百七十”。"
+        },
+        {
+          "id": "math-g2s2-u2-l1-q4",
+          "type": "order_sequence",
+          "prompt": "把下面 4 个数按从小到大的顺序排列：",
+          "speakText": "把 409、398、99、490 按从小到大的顺序排列。",
+          "items": [
+            "490",
+            "398",
+            "99",
+            "409"
+          ],
+          "correctOrder": [
+            "99",
+            "398",
+            "409",
+            "490"
+          ],
+          "answer": "ordered",
+          "explanation": "两位数 99 最小；三位数从高位比：398 < 409 < 490。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "读数遇到 0",
+          "back": "中间的 0 读一个，末尾的 0 不读。",
+          "emoji": "0️⃣"
+        },
+        {
+          "front": "10 个一百",
+          "back": "10 个一百是 1000（一千）。",
+          "emoji": "千"
+        }
+      ],
+      "parentPrompt": "逛超市时请孩子帮忙读一读 3 位数商品价格，并比一比哪件更贵！"
+    },
+    {
+      "id": "math-g2s2-u3-l1",
+      "unitId": "math-g2s2-u3",
+      "title": "几时几分与时分秒",
+      "durationMin": 9,
+      "summary": "掌握 1 时 = 60 分、1 分 = 60 秒的换算，会认读钟面上的几时几分并计算简单经过时间。",
+      "visualKey": "math-clock-hms",
+      "vizLinks": [
+        {
+          "label": "认识时间",
+          "href": "../小学/认识时间.html"
+        },
+        {
+          "label": "时分秒",
+          "href": "../小学/时分秒.html"
+        }
+      ],
+      "preview": {
+        "question": "分针从数字 12 走到数字 3，一共走了多少分钟？",
+        "visualKey": "math-clock-hms",
+        "emoji": "🕒",
+        "options": [
+          "15 分钟",
+          "3 分钟",
+          "30 分钟"
+        ],
+        "hint": "分针走一大格是 5 分钟，走 3 大格呢？",
+        "answerReveal": "3 × 5 = 15 分钟！分针走 1 大格就是 5 分钟。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "时、分、秒的进率",
+          "content": "1 时 = 60 分，1 分 = 60 秒。分针走一大格是 5 分钟。",
+          "tip": "时针走大格算时，分针走小格算分。"
+        },
+        {
+          "title": "认读几时几分",
+          "content": "先看时针刚走过数字几就是几时，再数分针走了几小格就是几分。",
+          "tip": "快到 9 时但没到，还是 8 时多。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s2-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "1 时 20 分等于多少分钟？（ ）",
+          "speakText": "1 时 20 分等于多少分钟？",
+          "options": [
+            "120 分",
+            "80 分",
+            "30 分",
+            "70 分"
+          ],
+          "answer": "80 分",
+          "explanation": "1 时 = 60 分，60 分 + 20 分 = 80 分。"
+        },
+        {
+          "id": "math-g2s2-u3-l1-q2",
+          "type": "fill_blank",
+          "prompt": "动画片 7:15 开始，7:40 结束，一共播放了 ______ 分钟。",
+          "speakText": "动画片 7 点 15 分开始，7 点 40 分结束，一共播放了几分钟？",
+          "answer": "25",
+          "explanation": "小时都是 7 时，直接用分钟相减：40 - 15 = 25（分钟）。"
+        },
+        {
+          "id": "math-g2s2-u3-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把生活中的事情和大约需要的时间连起来：",
+          "speakText": "把左边的事情和右边合适的时间连成一对。",
+          "pairs": [
+            { "left": "深吸一口气", "right": "大约 2 秒", "emoji": "😮‍💨" },
+            { "left": "做一遍眼保健操", "right": "大约 5 分钟", "emoji": "👀" },
+            { "left": "上一节数学课", "right": "大约 35–40 分钟", "emoji": "📚" }
+          ],
+          "answer": "matched",
+          "explanation": "眨眼或呼吸用秒；眼保健操大约 5 分钟；一节课大约 35–40 分钟。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "时间进率口诀",
+          "back": "1 时 = 60 分，1 分 = 60 秒。",
+          "emoji": "⏱️"
+        },
+        {
+          "front": "分针走一大格",
+          "back": "分针每走 1 个数字就是 5 分钟。",
+          "emoji": "🕑"
+        }
+      ],
+      "parentPrompt": "今天刷牙前和刷牙后一起看钟表，算算刷牙用了几分钟！"
+    },
+    {
+      "id": "math-g2s2-u5-l1",
+      "unitId": "math-g2s2-u5",
+      "title": "克和千克的轻与重",
+      "durationMin": 8,
+      "summary": "建立克（g）和千克（kg）的质量观念，熟练进行 1 千克 = 1000 克的简单换算。",
+      "visualKey": "math-weight-g-kg",
+      "vizLinks": [
+        {
+          "label": "克和千克",
+          "href": "../小学/克和千克.html"
+        },
+        {
+          "label": "等量代换启蒙",
+          "href": "../拔高区/deng-liang-dai-huan.html"
+        }
+      ],
+      "preview": {
+        "question": "1 千克棉花和 1 千克铁，哪一个更重？",
+        "visualKey": "math-weight-g-kg",
+        "emoji": "⚖️",
+        "options": [
+          "一样重",
+          "铁更重",
+          "棉花更重"
+        ],
+        "hint": "它们的质量都已经写在前面啦，都是 1 千克！",
+        "answerReveal": "一样重！都是 1 千克，只是棉花看起来体积更大。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "克与千克怎么选",
+          "content": "较轻的物体用“克”（g），较重的物体用“千克”（kg）。",
+          "tip": "1枚硬币约1克，2袋盐约1千克。"
+        },
+        {
+          "title": "单位换算要牢记",
+          "content": "1 千克 = 1000 克。比如 3 千克 = 3000 克。",
+          "tip": "千克变克加3个0，反之去3个0。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s2-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "一个二年级小朋友的体重大约是 26（ ）。",
+          "speakText": "一个二年级小朋友的体重大约是 26 什么？",
+          "options": [
+            "克",
+            "千克",
+            "厘米",
+            "分钟"
+          ],
+          "answer": "千克",
+          "explanation": "人的体重较重，应该用“千克”作单位。"
+        },
+        {
+          "id": "math-g2s2-u5-l1-q2",
+          "type": "fill_blank",
+          "prompt": "4 千克 = ______ 克。",
+          "speakText": "4 千克等于多少克？",
+          "answer": "4000",
+          "explanation": "1 千克 = 1000 克，所以 4 千克 = 4000 克。"
+        },
+        {
+          "id": "math-g2s2-u5-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的物品放进合适的质量单位框里：",
+          "speakText": "把下面的物品按适合用克还是千克作单位分类。",
+          "bins": [
+            { "id": "gram", "label": "用“克”更合适", "emoji": "🪶" },
+            { "id": "kg", "label": "用“千克”更合适", "emoji": "🏋️" }
+          ],
+          "cardAssignments": [
+            { "text": "一根羽毛", "emoji": "🪶", "binId": "gram" },
+            { "text": "一个大西瓜", "emoji": "🍉", "binId": "kg" },
+            { "text": "一颗草莓", "emoji": "🍓", "binId": "gram" },
+            { "text": "一桶食用油", "emoji": "🫙", "binId": "kg" }
+          ],
+          "answer": "classified",
+          "explanation": "羽毛、草莓很轻用克；大西瓜、一桶油较重用千克。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "克和千克进率",
+          "back": "1 千克 = 1000 克（1 kg = 1000 g）。",
+          "emoji": "⚖️"
+        },
+        {
+          "front": "避坑小提醒",
+          "back": "1 千克铁和 1 千克棉花一样重！",
+          "emoji": "💡"
+        }
+      ],
+      "parentPrompt": "在厨房找 2 袋包装食品，让孩子读一读净含量是多少克（g）或千克（kg）吧！"
+    }
+  ]
+}

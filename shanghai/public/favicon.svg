@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="16" fill="#fff4e0"/>
+  <!-- Ears -->
+  <g>
+    <circle cx="15" cy="18" r="10" fill="#c95b2b"/>
+    <circle cx="15" cy="18" r="6" fill="#fff8ef"/>
+    <circle cx="16" cy="19" r="3.2" fill="#8b3719"/>
+    <circle cx="49" cy="18" r="10" fill="#c95b2b"/>
+    <circle cx="49" cy="18" r="6" fill="#fff8ef"/>
+    <circle cx="48" cy="19" r="3.2" fill="#8b3719"/>
+  </g>
+  <!-- Head -->
+  <ellipse cx="32" cy="36" rx="22" ry="19" fill="#d96b30"/>
+  <!-- Forehead tuft -->
+  <path d="M26 19 C29 14, 35 14, 38 19 C35 18, 29 18, 26 19 Z" fill="#e88240"/>
+  <!-- White eyebrows -->
+  <ellipse cx="22" cy="28" rx="4.2" ry="2.2" transform="rotate(-12 22 28)" fill="#fff8ef"/>
+  <ellipse cx="42" cy="28" rx="4.2" ry="2.2" transform="rotate(12 42 28)" fill="#fff8ef"/>
+  <!-- White cheek patches -->
+  <ellipse cx="19" cy="40" rx="8" ry="6.5" fill="#fff8ef"/>
+  <ellipse cx="45" cy="40" rx="8" ry="6.5" fill="#fff8ef"/>
+  <!-- Muzzle -->
+  <ellipse cx="32" cy="43" rx="9" ry="7" fill="#fff8ef"/>
+  <!-- Eyes -->
+  <circle cx="22.5" cy="35" r="4.2" fill="#3a2318"/>
+  <circle cx="21.2" cy="33.5" r="1.5" fill="#ffffff"/>
+  <circle cx="41.5" cy="35" r="4.2" fill="#3a2318"/>
+  <circle cx="40.2" cy="33.5" r="1.5" fill="#ffffff"/>
+  <!-- Blush -->
+  <ellipse cx="15" cy="41.5" rx="3.4" ry="2" fill="#ff9ca3" opacity="0.72"/>
+  <ellipse cx="49" cy="41.5" rx="3.4" ry="2" fill="#ff9ca3" opacity="0.72"/>
+  <!-- Nose -->
+  <path d="M29 40.2 C29 38.6, 35 38.6, 35 40.2 C35 41.9, 32 43.2, 32 43.2 C32 43.2, 29 41.9, 29 40.2 Z" fill="#46281c"/>
+  <!-- Smile -->
+  <path d="M28 45.2 Q32 48.8 36 45.2" fill="none" stroke="#46281c" stroke-width="2" stroke-linecap="round"/>
+</svg>

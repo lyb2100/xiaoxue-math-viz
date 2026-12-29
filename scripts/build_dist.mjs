@@ -61,6 +61,11 @@ function main() {
     totalFiles += copyRecursive(src, path.join(DIST, dir), dir);
   }
 
+  const shanghaiDist = path.join(ROOT, 'shanghai', 'dist');
+  if (fs.existsSync(shanghaiDist)) {
+    totalFiles += copyRecursive(shanghaiDist, path.join(DIST, 'shanghai'), 'shanghai');
+  }
+
   // Cloudflare Pages / Workers Static Assets headers
   const headers = `/*
   X-Content-Type-Options: nosniff

@@ -1,0 +1,1005 @@
+{
+  "subject": "english",
+  "grade": 3,
+  "semester": 1,
+  "edition": "沪教版/牛津上海版五四学制",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "en-g3s1-l1",
+      "unitId": "english-g3s1-u1",
+      "title": "Hello, New Friends!",
+      "durationMin": 12,
+      "summary": "掌握新学期问候、自我介绍与询问姓名的核心句型，以及字母 Aa–Ee 的自然拼读。",
+      "knowledgePoints": [
+        {
+          "title": "Core Words 核心词汇",
+          "content": "hello/hi 你好 · morning 早晨 · afternoon 下午 · friend 朋友 · name 名字",
+          "tip": "早安 Good morning，午安 afternoon。"
+        },
+        {
+          "title": "Key Patterns 重点句型",
+          "content": "What's your name? — My name is.../ I'm... / Nice to meet you!",
+          "tip": "What's=What is，I'm=I am。"
+        },
+        {
+          "title": "Phonics 自然拼读：Short a /æ/",
+          "content": "短元音 a 常发 /æ/：cat（猫）、bag（书包）、map（地图）、hat。",
+          "tip": "张大嘴扁平读 /æ/ /æ/ cat！"
+        }
+      ],
+      "passages": [
+        {
+          "title": "First Day at School",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Good morning, class! I'm Miss Chen.",
+              "translation": "同学们早上好！我是陈老师。"
+            },
+            {
+              "text": "Good morning, Miss Chen!",
+              "translation": "陈老师早上好！"
+            },
+            {
+              "text": "Hi! What's your name?",
+              "translation": "嗨！你叫什么名字？"
+            },
+            {
+              "text": "My name is Tom. Nice to meet you!",
+              "translation": "我叫汤姆。很高兴认识你！"
+            },
+            {
+              "text": "Nice to meet you, too! Let's be good friends.",
+              "translation": "我也很高兴认识你！我们做好朋友吧。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g3s1-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选择正确的中文意思。",
+          "speakText": "What is your name?",
+          "options": [
+            "你多大了？",
+            "你叫什么名字？",
+            "你住在哪里？",
+            "你喜欢什么颜色？"
+          ],
+          "answer": "你叫什么名字？",
+          "explanation": "What's your name? 用来询问对方的名字，回答可以用 My name is... 或 I'm..."
+        },
+        {
+          "id": "en-g3s1-l1-q2",
+          "type": "single_choice",
+          "prompt": "当新朋友对你说 “Nice to meet you!” 时，你应该怎么礼貌回应？",
+          "speakText": "Nice to meet you!",
+          "options": [
+            "Goodbye!",
+            "Nice to meet you, too!",
+            "Good night!",
+            "Thank you very much."
+          ],
+          "answer": "Nice to meet you, too!",
+          "explanation": "回应 Nice to meet you! 最地道的说法是 Nice to meet you, too!（我也很高兴认识你！）。"
+        },
+        {
+          "id": "en-g3s1-l1-q3",
+          "type": "listen_choice",
+          "prompt": "听单词，选出划线字母 a 发短音 /æ/ 的单词。",
+          "speakText": "bag",
+          "options": [
+            "bag",
+            "name",
+            "cake",
+            "lake"
+          ],
+          "answer": "bag",
+          "explanation": "bag 中的 a 发短音 /æ/；name、cake、lake 中的 a 发字母本音 /eɪ/。"
+        },
+        {
+          "id": "en-g3s1-l1-q4",
+          "type": "fill_blank",
+          "prompt": "补全自我介绍句子：My ____ is Mia.（我的名字是米娅。）",
+          "speakText": "My name is Mia.",
+          "answer": "name",
+          "explanation": "“我的名字是……”固定表达为 My name is...。"
+        },
+        {
+          "id": "en-g3s1-l1-q5",
+          "type": "single_choice",
+          "prompt": "下午两点在校园里遇到老师，应该说哪一句问候语？",
+          "speakText": "Good afternoon!",
+          "options": [
+            "Good morning!",
+            "Good afternoon!",
+            "Good evening!",
+            "Good night!"
+          ],
+          "answer": "Good afternoon!",
+          "explanation": "下午好是 Good afternoon!，早上好才是 Good morning!。"
+        },
+        {
+          "id": "en-g3s1-l1-q6",
+          "type": "match_pairs",
+          "prompt": "把下面的英文问候语和正确的中文意思配成一对：",
+          "speakText": "Match the English greetings with their Chinese meanings.",
+          "pairs": [
+            {
+              "left": "Good morning!",
+              "right": "早上好！",
+              "emoji": "🌅"
+            },
+            {
+              "left": "What's your name?",
+              "right": "你叫什么名字？",
+              "emoji": "📛"
+            },
+            {
+              "left": "Nice to meet you!",
+              "right": "很高兴认识你！",
+              "emoji": "🤝"
+            },
+            {
+              "left": "Goodbye!",
+              "right": "再见！",
+              "emoji": "👋"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "Good morning 早上好，What's your name 你叫什么名字，Nice to meet you 很高兴认识你，Goodbye 再见。"
+        }
+      ],
+      "visualKey": "en-greeting",
+      "preview": {
+        "question": "下午两点在校园遇见老师，应该说哪句问候语？",
+        "visualKey": "en-greeting",
+        "emoji": "👋",
+        "options": [
+          "Good morning!",
+          "Good afternoon!",
+          "Good night!"
+        ],
+        "hint": "afternoon 是“下午”的意思哦！",
+        "answerReveal": "Good afternoon! 早上说 morning，睡前才说 night。"
+      },
+      "flashcards": [
+        {
+          "front": "问名字怎么说",
+          "back": "What's your name? / My name is...",
+          "emoji": "📛"
+        },
+        {
+          "front": "很高兴认识你",
+          "back": "Nice to meet you! → ..., too!",
+          "emoji": "🤝"
+        },
+        {
+          "front": "短音 a /æ/",
+          "back": "cat 猫 · bag 书包 · hat 帽子",
+          "emoji": "🐱"
+        }
+      ],
+      "parentPrompt": "晚上散步遇见邻居，试着用英语打招呼并介绍自己：Hello! I'm ..."
+    },
+    {
+      "id": "en-g3s1-l2",
+      "unitId": "english-g3s1-u2",
+      "title": "Around Our Classroom",
+      "durationMin": 12,
+      "summary": "学习常见教室物品词汇、指示代词 this/that 问答以及短元音 /e/ 的拼读规律。",
+      "knowledgePoints": [
+        {
+          "title": "Core Words 教室物品",
+          "content": "classroom 教室 · desk 书桌 · chair 椅子 · ruler 尺子 · pencil 铅笔",
+          "tip": "给书桌椅子贴英文便签更好记！"
+        },
+        {
+          "title": "Key Patterns 询问物品",
+          "content": "What's this? — It's a ruler. / Open the window, please.",
+          "tip": "近用 this，远用 that，答用 It's..."
+        },
+        {
+          "title": "Phonics 自然拼读：Short e /e/",
+          "content": "短元音 e 常发 /e/：pen（钢笔）、desk（书桌）、red（红）、bed。",
+          "tip": "区分 /æ/（大口）和 /e/（小口）。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Cleaning the Classroom",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look! Our classroom is clean and bright.",
+              "translation": "看！我们的教室又干净又明亮。"
+            },
+            {
+              "text": "What's this on the desk?",
+              "translation": "书桌上的这个是什么？"
+            },
+            {
+              "text": "It's a red pencil. Is it yours?",
+              "translation": "它是一支红铅笔。是你的吗？"
+            },
+            {
+              "text": "Yes, thank you! Please open the window, Ben.",
+              "translation": "是的，谢谢你！本，请打开窗户吧。"
+            },
+            {
+              "text": "OK! The fresh air feels nice.",
+              "translation": "好的！新鲜空气感觉真舒服。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g3s1-l2-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出对应的教室指令动作。",
+          "speakText": "Please open the window.",
+          "options": [
+            "请擦黑板。",
+            "请打开窗户。",
+            "请关上门。",
+            "请打开书本。"
+          ],
+          "answer": "请打开窗户。",
+          "explanation": "open 是“打开”，window 是“窗户”，所以意思是“请打开窗户”。"
+        },
+        {
+          "id": "en-g3s1-l2-q2",
+          "type": "single_choice",
+          "prompt": "— What's this? — ____ a ruler.",
+          "speakText": "What is this? It is a ruler.",
+          "options": [
+            "I'm",
+            "It's",
+            "She's",
+            "He's"
+          ],
+          "answer": "It's",
+          "explanation": "回答物品“它是一个……”要用 It's a/an...。"
+        },
+        {
+          "id": "en-g3s1-l2-q3",
+          "type": "listen_choice",
+          "prompt": "听发音，选出你听到的教室物品单词。",
+          "speakText": "chair",
+          "options": [
+            "desk",
+            "chair",
+            "book",
+            "bag"
+          ],
+          "answer": "chair",
+          "explanation": "你听到的单词是 chair，意思是“椅子”。"
+        },
+        {
+          "id": "en-g3s1-l2-q4",
+          "type": "fill_blank",
+          "prompt": "请写出“钢笔”的英文单词（3 个字母，含短元音 /e/）：____",
+          "speakText": "pen",
+          "answer": "pen",
+          "explanation": "pen 意思是钢笔，字母 e 发短音 /e/。"
+        },
+        {
+          "id": "en-g3s1-l2-q5",
+          "type": "single_choice",
+          "prompt": "下面哪一个单词中的字母 e 发短音 /e/？",
+          "speakText": "desk",
+          "options": [
+            "desk",
+            "he",
+            "we",
+            "me"
+          ],
+          "answer": "desk",
+          "explanation": "desk 中的 e 发短音 /e/；he、we、me 中的 e 发长音 /iː/。"
+        }
+      ],
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "想请同学帮忙“打开窗户”，应该用哪个动词？",
+        "visualKey": "en-family-school",
+        "emoji": "🪟",
+        "options": [
+          "Open",
+          "Close",
+          "Eat"
+        ],
+        "hint": "反义词 close 是“关上”哦！",
+        "answerReveal": "Open the window, please! 意思就是请打开窗户。"
+      },
+      "flashcards": [
+        {
+          "front": "近 this 远 that",
+          "back": "What's this? → It's a ruler.",
+          "emoji": "📏"
+        },
+        {
+          "front": "教室指令",
+          "back": "Open 打开 / Close 关上。",
+          "emoji": "🚪"
+        },
+        {
+          "front": "短音 e /e/",
+          "back": "pen 钢笔 · desk 书桌 · red 红色",
+          "emoji": "🖊️"
+        }
+      ],
+      "parentPrompt": "让孩子指着家里的书桌、椅子、窗户，大声说出它们的英文名字！"
+    },
+    {
+      "id": "en-g3s1-l3",
+      "unitId": "english-g3s1-u3",
+      "title": "Meet My Family",
+      "durationMin": 12,
+      "summary": "学会介绍家庭成员与外貌/情绪特征，掌握短元音 /ɪ/ 的发音。",
+      "knowledgePoints": [
+        {
+          "title": "Core Words 家庭成员与情绪",
+          "content": "family 家庭 · father 爸爸 · mother 妈妈 · sister/brother · happy",
+          "tip": "口语常叫 dad 和 mum/mom。"
+        },
+        {
+          "title": "Key Patterns 介绍家人",
+          "content": "Who is she? — She is my mother. / Is he your brother?",
+          "tip": "问女生用 she，问男生用 he。"
+        },
+        {
+          "title": "Phonics 自然拼读：Short i /ɪ/",
+          "content": "短元音 i 常发 /ɪ/：big（大的）、pig（猪）、six（六）、sit。",
+          "tip": "读 /ɪ/ 要短而轻，嘴唇放松。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "A Photo of My Family",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look at this photo. This is my family.",
+              "translation": "看这张照片。这是我的家人。"
+            },
+            {
+              "text": "Who is the tall man?",
+              "translation": "那个高个子男人是谁？"
+            },
+            {
+              "text": "He is my father. He likes cooking.",
+              "translation": "他是我的爸爸。他喜欢做饭。"
+            },
+            {
+              "text": "And this is my little sister. She is six.",
+              "translation": "这是我的小妹妹。她六岁了。"
+            },
+            {
+              "text": "You have a very happy family!",
+              "translation": "你有一个非常幸福的家庭！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g3s1-l3-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选择正确的中文意思。",
+          "speakText": "She is my mother.",
+          "options": [
+            "他是我的爸爸。",
+            "她是我的妈妈。",
+            "她是我的妹妹。",
+            "他是我的哥哥。"
+          ],
+          "answer": "她是我的妈妈。",
+          "explanation": "she 指“她”，mother 指“妈妈”。"
+        },
+        {
+          "id": "en-g3s1-l3-q2",
+          "type": "single_choice",
+          "prompt": "— Who is that tall man? — ____ is my father.",
+          "speakText": "Who is that tall man? He is my father.",
+          "options": [
+            "He",
+            "She",
+            "It",
+            "We"
+          ],
+          "answer": "He",
+          "explanation": "father（爸爸）是男性，代词要用 He。"
+        },
+        {
+          "id": "en-g3s1-l3-q3",
+          "type": "listen_choice",
+          "prompt": "听单词，选出与它意思相符的中文。",
+          "speakText": "happy",
+          "options": [
+            "难过的",
+            "开心的",
+            "饥饿的",
+            "困倦的"
+          ],
+          "answer": "开心的",
+          "explanation": "happy 的意思是“开心的、幸福的”。"
+        },
+        {
+          "id": "en-g3s1-l3-q4",
+          "type": "fill_blank",
+          "prompt": "补全单词：b__g（大的，含短元音 /ɪ/），请填入完整的单词。",
+          "speakText": "big",
+          "answer": "big",
+          "explanation": "big 意思是“大的”，中间字母是 i，发短音 /ɪ/。"
+        },
+        {
+          "id": "en-g3s1-l3-q5",
+          "type": "single_choice",
+          "prompt": "— Is she your sister? 肯定回答是哪一项？",
+          "speakText": "Is she your sister? Yes, she is.",
+          "options": [
+            "Yes, he is.",
+            "Yes, she is.",
+            "No, he isn't.",
+            "Yes, it is."
+          ],
+          "answer": "Yes, she is.",
+          "explanation": "问句主语是 she，肯定简短回答保持一致：Yes, she is.。"
+        }
+      ],
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "指着照片里的“妈妈”介绍时，要用 He 还是 She？",
+        "visualKey": "en-family-school",
+        "emoji": "👨‍👩‍👧",
+        "options": [
+          "He is my mother.",
+          "She is my mother.",
+          "It is my mother."
+        ],
+        "hint": "男生用 He，女生用 She！",
+        "answerReveal": "She is my mother! 女生要用 She 哦。"
+      },
+      "flashcards": [
+        {
+          "front": "He 和 She 区分",
+          "back": "男生用 he（他），女生用 she（她）。",
+          "emoji": "👤"
+        },
+        {
+          "front": "问他是谁",
+          "back": "Who is he? → He is my father.",
+          "emoji": "❓"
+        },
+        {
+          "front": "短音 i /ɪ/",
+          "back": "big 大的 · pig 猪 · six 六 · sit 坐",
+          "emoji": "6️⃣"
+        }
+      ],
+      "parentPrompt": "拿出一张全家福照片，让孩子当小导游用英语介绍一位家人吧！"
+    },
+    {
+      "id": "en-g3s1-l4",
+      "unitId": "english-g3s1-u4",
+      "title": "Sunny or Rainy?",
+      "durationMin": 12,
+      "summary": "学会用英文询问和描述上海四季的天气，掌握短元音 /ɒ/ 的拼读。",
+      "knowledgePoints": [
+        {
+          "title": "Core Words 天气词汇",
+          "content": "sunny 晴朗 · rainy 下雨 · cloudy 多云 · windy 刮风 · warm/cool/cold",
+          "tip": "很多天气词都是“名词 + y”。"
+        },
+        {
+          "title": "Key Patterns 询问天气",
+          "content": "How's the weather today? — It's sunny and warm.",
+          "tip": "也可说 What's the weather like?"
+        },
+        {
+          "title": "Phonics 自然拼读：Short o /ɒ/",
+          "content": "短元音 o 常发 /ɒ/：hot（热）、dog（狗）、box（盒子）、fox。",
+          "tip": "hot 和 cold 是一对反义词。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Autumn Weather in Shanghai",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Good morning! How's the weather in Shanghai today?",
+              "translation": "早上好！今天上海的天气怎么样？"
+            },
+            {
+              "text": "It's sunny and cool. The sky is very blue.",
+              "translation": "天气晴朗又凉爽。天空非常蓝。"
+            },
+            {
+              "text": "Is it windy in the afternoon?",
+              "translation": "下午会刮风吗？"
+            },
+            {
+              "text": "Yes, a little windy. Please take a light jacket.",
+              "translation": "是的，有一点刮风。请带一件薄外套。"
+            },
+            {
+              "text": "Great! Let's fly a kite in the park!",
+              "translation": "太好了！我们去公园放风筝吧！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g3s1-l4-q1",
+          "type": "listen_choice",
+          "prompt": "听天气播报，选择正确的天气组合。",
+          "speakText": "It is sunny and cool today.",
+          "options": [
+            "下雨又寒冷",
+            "晴朗又凉爽",
+            "多云又炎热",
+            "刮风又温暖"
+          ],
+          "answer": "晴朗又凉爽",
+          "explanation": "sunny 是“晴朗的”，cool 是“凉爽的”。"
+        },
+        {
+          "id": "en-g3s1-l4-q2",
+          "type": "single_choice",
+          "prompt": "想问“今天天气怎么样？”，应该用下面哪一句？",
+          "speakText": "How is the weather today?",
+          "options": [
+            "What's your name?",
+            "How's the weather today?",
+            "How old are you?",
+            "Where is my book?"
+          ],
+          "answer": "How's the weather today?",
+          "explanation": "How's the weather today? 是最常用的询问天气句型。"
+        },
+        {
+          "id": "en-g3s1-l4-q3",
+          "type": "listen_choice",
+          "prompt": "听单词，选出与 rain（雨）对应的形容词“下雨的”。",
+          "speakText": "rainy",
+          "options": [
+            "sunny",
+            "cloudy",
+            "rainy",
+            "windy"
+          ],
+          "answer": "rainy",
+          "explanation": "rain（雨）后面加 y 变成 rainy（下雨的）。"
+        },
+        {
+          "id": "en-g3s1-l4-q4",
+          "type": "fill_blank",
+          "prompt": "写出反义词：cold（冷的） ↔ ____（热的）。",
+          "speakText": "hot",
+          "answer": "hot",
+          "explanation": "cold 的反义词是 hot（热的）。"
+        },
+        {
+          "id": "en-g3s1-l4-q5",
+          "type": "single_choice",
+          "prompt": "下雨天出门，下面哪项建议最合理？",
+          "speakText": "It is rainy. Take an umbrella.",
+          "options": [
+            "Take an umbrella.",
+            "Eat ice cream outside.",
+            "Forget your coat.",
+            "Water the playground."
+          ],
+          "answer": "Take an umbrella.",
+          "explanation": "Take an umbrella. 意思是“带一把雨伞”。"
+        },
+        {
+          "id": "en-g3s1-l4-q6",
+          "type": "order_sequence",
+          "prompt": "把下面的英语单词排成正确的句子“今天天气怎么样？”：",
+          "speakText": "Put the words in order to ask about today's weather.",
+          "items": [
+            "today?",
+            "weather",
+            "How's",
+            "the"
+          ],
+          "correctOrder": [
+            "How's",
+            "the",
+            "weather",
+            "today?"
+          ],
+          "answer": "ordered",
+          "explanation": "询问今天天气的固定句型是 How's the weather today?"
+        }
+      ],
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "rain 是“雨”，后面加上哪个字母变成“下雨的”？",
+        "visualKey": "en-food-weather",
+        "emoji": "🌧️",
+        "options": [
+          "加上 y",
+          "加上 s",
+          "加上 d"
+        ],
+        "hint": "sunny、cloudy、windy 末尾都是哪个字母？",
+        "answerReveal": "加上 y！rain → rainy，cloud → cloudy，真好记。"
+      },
+      "flashcards": [
+        {
+          "front": "问天气句型",
+          "back": "How's the weather today? → It's sunny.",
+          "emoji": "☀️"
+        },
+        {
+          "front": "天气词变身规律",
+          "back": "名词 + y：rain→rainy, wind→windy。",
+          "emoji": "🌦️"
+        },
+        {
+          "front": "短音 o /ɒ/",
+          "back": "hot 热的 · dog 狗 · box 盒子 · fox",
+          "emoji": "🔥"
+        }
+      ],
+      "parentPrompt": "今晚拉开窗帘看看外面，用英语问问对方：How's the weather today?"
+    },
+    {
+      "id": "en-g3s1-l5",
+      "unitId": "english-g3s1-u5",
+      "title": "At the Fruit Stand",
+      "durationMin": 12,
+      "summary": "掌握常见水果、颜色与数字 1–10 的英语表达，学会礼貌购物和名词复数加 s。",
+      "knowledgePoints": [
+        {
+          "title": "Core Words 水果与颜色",
+          "content": "apple 苹果 · banana 香蕉 · orange 橙子 · pear 梨 · peach 桃子",
+          "tip": "用 an apple 和 an orange 哦。"
+        },
+        {
+          "title": "Key Patterns 询问数量与购物",
+          "content": "How many apples? — Five apples, please. — Here you are!",
+          "tip": "超过 1 个时，名词末尾通常加 s。"
+        },
+        {
+          "title": "Phonics 自然拼读：Short u /ʌ/",
+          "content": "短元音 u 常发 /ʌ/：cup（杯子）、sun（太阳）、run（跑）、bus。",
+          "tip": "嘴巴微张，短促有力读 /ʌ/。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Buying Fruit with Mum",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Can I help you?",
+              "translation": "我能帮您什么吗？"
+            },
+            {
+              "text": "Apples, please. I like red apples.",
+              "translation": "请给我苹果。我喜欢红苹果。"
+            },
+            {
+              "text": "How many apples would you like?",
+              "translation": "您想要多少个苹果呢？"
+            },
+            {
+              "text": "Four apples, please. And two yellow bananas.",
+              "translation": "请给我四个苹果，还有两根黄香蕉。"
+            },
+            {
+              "text": "Here you are! Have a nice day!",
+              "translation": "给你！祝你们今天愉快！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g3s1-l5-q1",
+          "type": "listen_choice",
+          "prompt": "听对话，选出顾客想要的水果和数量。",
+          "speakText": "Four apples, please.",
+          "options": [
+            "两个苹果",
+            "四个苹果",
+            "四个橙子",
+            "五根香蕉"
+          ],
+          "answer": "四个苹果",
+          "explanation": "four 是“四”，apples 是“苹果（复数）”。"
+        },
+        {
+          "id": "en-g3s1-l5-q2",
+          "type": "single_choice",
+          "prompt": "下面哪一个短语的冠词（a/an）使用正确？",
+          "speakText": "an orange",
+          "options": [
+            "a orange",
+            "an orange",
+            "an banana",
+            "an pear"
+          ],
+          "answer": "an orange",
+          "explanation": "orange 以元音音素 /ɒ/ 开头，要用 an；banana 和 pear 都以辅音音素开头，用 a。"
+        },
+        {
+          "id": "en-g3s1-l5-q3",
+          "type": "single_choice",
+          "prompt": "当别人递给你东西并说 “Here you are.” 时，你应该怎么回答？",
+          "speakText": "Here you are. Thank you!",
+          "options": [
+            "I'm sorry.",
+            "Thank you!",
+            "Good morning.",
+            "How many?"
+          ],
+          "answer": "Thank you!",
+          "explanation": "Here you are. 表示“给你”，礼貌的回应是 Thank you!（谢谢！）。"
+        },
+        {
+          "id": "en-g3s1-l5-q4",
+          "type": "fill_blank",
+          "prompt": "请填入正确的英语单词完成句子：____ many pears?（多少个梨？）",
+          "speakText": "How many pears?",
+          "answer": "How",
+          "explanation": "询问可数名词的数量用固定疑问词组 How many...?"
+        },
+        {
+          "id": "en-g3s1-l5-q5",
+          "type": "listen_choice",
+          "prompt": "听单词，选出含有短元音 /ʌ/ 的单词。",
+          "speakText": "cup",
+          "options": [
+            "cup",
+            "cat",
+            "cap",
+            "map"
+          ],
+          "answer": "cup",
+          "explanation": "cup 中的字母 u 发短音 /ʌ/；cat、cap、map 中的 a 发 /æ/。"
+        }
+      ],
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "“一个橙子”，前面应该用 a orange 还是 an orange？",
+        "visualKey": "en-food-weather",
+        "emoji": "🍊",
+        "options": [
+          "a orange",
+          "an orange",
+          "the orange"
+        ],
+        "hint": "orange 开头是元音音素 /ɒ/ 哦！",
+        "answerReveal": "an orange！还有 an apple 也是用 an。"
+      },
+      "flashcards": [
+        {
+          "front": "a 还是 an",
+          "back": "an apple / an orange；a banana。",
+          "emoji": "🍎"
+        },
+        {
+          "front": "问数量与礼貌",
+          "back": "How many apples? → Here you are.",
+          "emoji": "🔢"
+        },
+        {
+          "front": "短音 u /ʌ/",
+          "back": "cup 杯子 · sun 太阳 · run 跑 · bus",
+          "emoji": "☀️"
+        }
+      ],
+      "parentPrompt": "饭后吃水果时，试着用英文“点单”：Two apples, please! Thank you!"
+    },
+    {
+      "id": "en-g3s1-l6",
+      "unitId": "english-g3s1-u6",
+      "title": "Fun at the Zoo",
+      "durationMin": 12,
+      "summary": "认识常见动物与动作动词，学会用 can / can't 谈论动物的本领。",
+      "knowledgePoints": [
+        {
+          "title": "Core Words 动物与动作",
+          "content": "panda 熊猫 · elephant 大象 · monkey 猴子 · bird 鸟 · swim/jump/fly",
+          "tip": "一边做动作一边读动物单词。"
+        },
+        {
+          "title": "Key Patterns 谈论能力 can",
+          "content": "What can a bird do? — It can fly. / Can a fish climb? — No, it can't.",
+          "tip": "can 后面永远跟动词原形。"
+        },
+        {
+          "title": "Phonics 复习五个短元音",
+          "content": "五短元音口诀：cat(/æ/), pen(/e/), pig(/ɪ/), dog(/ɒ/), duck(/ʌ/)。",
+          "tip": "每天读一遍口诀，拼读更顺口。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "A Happy Day at the Zoo",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look at the big elephant! It has a long nose.",
+              "translation": "看那头大象！它有一条长鼻子。"
+            },
+            {
+              "text": "And look up! A cute monkey is in the tree.",
+              "translation": "再往上看！一只可爱的猴子在树上。"
+            },
+            {
+              "text": "It can climb and jump very fast.",
+              "translation": "它会爬树，还能跳得很快。"
+            },
+            {
+              "text": "What can the pandas do?",
+              "translation": "大熊猫会做什么呢？"
+            },
+            {
+              "text": "They can eat bamboo and roll on the grass. How funny!",
+              "translation": "它们会吃竹子，还会在草地上打滚。真有趣！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g3s1-l6-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选择正确的动物特征。",
+          "speakText": "It has a long nose.",
+          "options": [
+            "它有一条短尾巴。",
+            "它有一条长鼻子。",
+            "它有一双大耳朵。",
+            "它有四条短腿。"
+          ],
+          "answer": "它有一条长鼻子。",
+          "explanation": "long 是“长的”，nose 是“鼻子”，这里指的是大象。"
+        },
+        {
+          "id": "en-g3s1-l6-q2",
+          "type": "single_choice",
+          "prompt": "A bird ____ fly in the sky.",
+          "speakText": "A bird can fly in the sky.",
+          "options": [
+            "can",
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "can",
+          "explanation": "表示“会、能够做某事”要用情态动词 can，后面接动词原形 fly。"
+        },
+        {
+          "id": "en-g3s1-l6-q3",
+          "type": "listen_choice",
+          "prompt": "听句子，选出合理的回答：Can a fish climb a tree?",
+          "speakText": "Can a fish climb a tree?",
+          "options": [
+            "Yes, it can.",
+            "No, it can't.",
+            "Yes, I am.",
+            "It's red."
+          ],
+          "answer": "No, it can't.",
+          "explanation": "鱼不会爬树，所以用否定回答 No, it can't.。"
+        },
+        {
+          "id": "en-g3s1-l6-q4",
+          "type": "fill_blank",
+          "prompt": "补全单词：p__nda（熊猫），请写出完整的英文单词。",
+          "speakText": "panda",
+          "answer": "panda",
+          "explanation": "panda 意思是“大熊猫”。"
+        },
+        {
+          "id": "en-g3s1-l6-q5",
+          "type": "single_choice",
+          "prompt": "下面哪一个词是五个短元音口诀里发 /ʌ/ 的动物单词？",
+          "speakText": "duck",
+          "options": [
+            "cat",
+            "dog",
+            "pig",
+            "duck"
+          ],
+          "answer": "duck",
+          "explanation": "duck 中的 u 发 /ʌ/；cat 发 /æ/，dog 发 /ɒ/，pig 发 /ɪ/。"
+        },
+        {
+          "id": "en-g3s1-l6-q6",
+          "type": "classify_bins",
+          "prompt": "把下面的动物单词按元音发音放进正确的“小窝”里：",
+          "speakText": "Sort the animal words by their short vowel sound.",
+          "bins": [
+            {
+              "id": "ae",
+              "label": "短音 a /æ/",
+              "emoji": "🔤"
+            },
+            {
+              "id": "o",
+              "label": "短音 o /ɒ/",
+              "emoji": "⭕"
+            },
+            {
+              "id": "u",
+              "label": "短音 u /ʌ/",
+              "emoji": "🦆"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "cat",
+              "emoji": "🐱",
+              "binId": "ae"
+            },
+            {
+              "text": "dog",
+              "emoji": "🐶",
+              "binId": "o"
+            },
+            {
+              "text": "duck",
+              "emoji": "🦆",
+              "binId": "u"
+            },
+            {
+              "text": "ant",
+              "emoji": "🐜",
+              "binId": "ae"
+            },
+            {
+              "text": "fox",
+              "emoji": "🦊",
+              "binId": "o"
+            },
+            {
+              "text": "bug",
+              "emoji": "🐛",
+              "binId": "u"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "cat、ant 中的 a 发 /æ/；dog、fox 中的 o 发 /ɒ/；duck、bug 中的 u 发 /ʌ/。"
+        }
+      ],
+      "visualKey": "en-animals",
+      "preview": {
+        "question": "Can a fish climb a tree?（鱼会爬树吗？）",
+        "visualKey": "en-animals",
+        "emoji": "🐟",
+        "options": [
+          "Yes, it can.",
+          "No, it can't.",
+          "Yes, I am."
+        ],
+        "hint": "鱼擅长 swim（游泳），会爬树吗？",
+        "answerReveal": "No, it can't! 但小猴子 monkey 会爬树和跳。"
+      },
+      "flashcards": [
+        {
+          "front": "can 的用法",
+          "back": "can 后直接跟动词原形，不加 s。",
+          "emoji": "🦅"
+        },
+        {
+          "front": "短元音总口诀",
+          "back": "cat /æ/, pen /e/, pig /ɪ/, dog /ɒ/, duck /ʌ/",
+          "emoji": "🎵"
+        }
+      ],
+      "parentPrompt": "和孩子玩“你做动作我猜动物”的游戏，顺便说一句 It can jump/fly/swim!"
+    }
+  ]
+}

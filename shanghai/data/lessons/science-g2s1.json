@@ -1,0 +1,283 @@
+{
+  "subject": "science",
+  "grade": 2,
+  "semester": 1,
+  "edition": "沪教版（上海小学科学 · 五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "science-g2s1-u2-l1",
+      "unitId": "science-g2s1-u2",
+      "title": "磁铁能吸引什么与南北极",
+      "durationMin": 9,
+      "summary": "发现磁铁能吸引铁制物体、磁力两端强，掌握同极相斥、异极相吸的规律。",
+      "visualKey": "sci-magnet-poles",
+      "preview": {
+        "question": "磁铁靠近下面哪样东西时，会紧紧吸住它？",
+        "visualKey": "sci-magnet-poles",
+        "emoji": "🧲",
+        "options": [
+          "铁回形针",
+          "塑料尺",
+          "木头积木"
+        ],
+        "hint": "磁铁最喜欢“铁”做的朋友！",
+        "answerReveal": "铁回形针！磁铁能吸引铁，不能吸引塑料和木头。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "磁铁的本领",
+          "content": "磁铁能吸引铁（还有镍、钴）做的物体，隔着薄纸也能吸住铁回形针。",
+          "tip": "不是所有金属都能被磁铁吸住哦。"
+        },
+        {
+          "title": "磁铁有南北两极",
+          "content": "磁铁有 N（北）极和 S（南）极。同极相斥，异极相吸。",
+          "tip": "指南针就是利用磁铁指方向做成的。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g2s1-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "把两块磁铁的 N 极和 N 极互相靠近，会发生什么？（ ）",
+          "speakText": "把两块磁铁的 N 极和 N 极互相靠近，会发生什么？",
+          "options": [
+            "互相排斥（推开）",
+            "互相吸引（吸住）",
+            "没有任何反应",
+            "变成一块塑料"
+          ],
+          "answer": "互相排斥（推开）",
+          "explanation": "磁铁的规律是“同极相斥，异极相吸”。两个 N 极是同极，所以互相推开。"
+        },
+        {
+          "id": "science-g2s1-u2-l1-q2",
+          "type": "true_false",
+          "prompt": "磁铁隔着一张薄纸片，也可以吸引铁回形针。",
+          "speakText": "判断对错：磁铁隔着一张薄纸片，也可以吸引铁回形针。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "磁力可以隔着薄纸、薄木片等非磁性物体吸引铁制物品。"
+        },
+        {
+          "id": "science-g2s1-u2-l1-q3",
+          "type": "fill_blank",
+          "prompt": "磁铁上用字母 N 表示北极，用字母 ______ 表示南极。",
+          "speakText": "磁铁上用字母 N 表示北极，用哪个字母表示南极？",
+          "answer": "S",
+          "explanation": "South（南）的首字母是 S，North（北）的首字母是 N。"
+        },
+        {
+          "id": "science-g2s1-u2-l1-q4",
+          "type": "classify_bins",
+          "prompt": "把下面的物品分进“能被磁铁吸住”和“不能被吸住”的框里：",
+          "speakText": "把下面的物品分成能被磁铁吸住和不能被吸住两类。",
+          "bins": [
+            { "id": "yes", "label": "能被磁铁吸住", "emoji": "🧲" },
+            { "id": "no", "label": "不能被吸住", "emoji": "🚫" }
+          ],
+          "cardAssignments": [
+            { "text": "铁钉", "emoji": "🔩", "binId": "yes" },
+            { "text": "铁回形针", "emoji": "📎", "binId": "yes" },
+            { "text": "橡皮擦", "emoji": "🧽", "binId": "no" },
+            { "text": "塑料尺", "emoji": "📏", "binId": "no" }
+          ],
+          "answer": "classified",
+          "explanation": "铁钉、铁回形针含铁，能被磁铁吸引；橡皮擦和塑料尺不能。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "磁极规律",
+          "back": "同极相斥（N对N推开），异极相吸（N对S吸住）。",
+          "emoji": "🧲"
+        },
+        {
+          "front": "N 极和 S 极",
+          "back": "N 是北极（North），S 是南极（South）。",
+          "emoji": "🧭"
+        }
+      ],
+      "parentPrompt": "拿冰箱贴在家里安全的小物品上试一试，哪些能吸住、哪些不能吸住？"
+    },
+    {
+      "id": "science-g2s1-u4-l1",
+      "unitId": "science-g2s1-u4",
+      "title": "生活中的推力和拉力",
+      "durationMin": 8,
+      "summary": "认识推力和拉力是生活中最常见的力，理解力的大小会影响物体运动的距离。",
+      "visualKey": "sci-push-pull",
+      "preview": {
+        "question": "把抽屉关上去，你对抽屉用的是什么力？",
+        "visualKey": "sci-push-pull",
+        "emoji": "🗄️",
+        "options": [
+          "推力",
+          "拉力",
+          "吸力"
+        ],
+        "hint": "把手往离自己身体远的方向使劲，是推还是拉？",
+        "answerReveal": "是推力！拉出抽屉是拉力，关上抽屉是推力。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "区分推力和拉力",
+          "content": "远离身体的推开动作叫推力；靠近身体的拉近动作叫拉力。",
+          "tip": "推力和拉力都能让物体动起来或停下来。"
+        },
+        {
+          "title": "力的大小有影响",
+          "content": "推小车用力越大，小车滑得越远；轻轻推，小车走得近。",
+          "tip": "踢球时也能感受到用力大小不同。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g2s1-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "下列活动中，主要用到“拉力”的是（ ）。",
+          "speakText": "下列活动中，主要用到拉力的是哪一个？",
+          "options": [
+            "拔河比赛",
+            "按电梯按钮",
+            "推超市购物车",
+            "把皮球拍下去"
+          ],
+          "answer": "拔河比赛",
+          "explanation": "拔河时大家把绳子往自己身边拽，用的是拉力。"
+        },
+        {
+          "id": "science-g2s1-u4-l1-q2",
+          "type": "true_false",
+          "prompt": "推力不仅能让小车动起来，还能让橡皮泥改变形状。",
+          "speakText": "判断对错：推力能让橡皮泥改变形状。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "力可以改变物体的运动状态，也可以让物体发生形状改变（如压扁橡皮泥）。"
+        },
+        {
+          "id": "science-g2s1-u4-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把生活中的动作和它用的力连成一对：",
+          "speakText": "把左边的动作和右边的推力或拉力连起来。",
+          "pairs": [
+            { "left": "拉上衣服拉链", "right": "拉力", "emoji": "🧥" },
+            { "left": "往前推秋千", "right": "推力", "emoji": "🛝" },
+            { "left": "放风筝拉紧线", "right": "拉力", "emoji": "🪁" }
+          ],
+          "answer": "matched",
+          "explanation": "拉拉链、拉风筝线都是拉力；往前推秋千是推力。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "推力 vs 拉力",
+          "back": "推：往远离自己的方向；拉：往靠近自己的方向。",
+          "emoji": "🙌"
+        },
+        {
+          "front": "力越大，会怎样",
+          "back": "同样的小车，推得越用力，跑得越远。",
+          "emoji": "🚗"
+        }
+      ],
+      "parentPrompt": "今天开关门、拉椅子时，让孩子大声说一句：“我用的是推力 / 拉力！”"
+    },
+    {
+      "id": "science-g2s1-u5-l1",
+      "unitId": "science-g2s1-u5",
+      "title": "上海生活垃圾四分类",
+      "durationMin": 8,
+      "summary": "认识上海生活垃圾的四个类别（可回收物、有害垃圾、湿垃圾、干垃圾），养成环保好习惯。",
+      "visualKey": "sci-waste-sorting",
+      "preview": {
+        "question": "喝完的干净塑料矿泉水瓶，应该放进哪个颜色的垃圾桶？",
+        "visualKey": "sci-waste-sorting",
+        "emoji": "♻️",
+        "options": [
+          "蓝色可回收物",
+          "棕色湿垃圾",
+          "黑色干垃圾"
+        ],
+        "hint": "干净的塑料瓶可以回收再利用哦！",
+        "answerReveal": "蓝色可回收物桶！记牢口诀：蓝可回收、红有害、棕湿、黑干。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "上海垃圾四分类",
+          "content": "可回收物（蓝）、有害垃圾（红）、湿垃圾（棕）、干垃圾（黑）。",
+          "tip": "湿垃圾多是容易腐烂的厨余垃圾。"
+        },
+        {
+          "title": "为什么要垃圾分类",
+          "content": "分类能让纸张和塑料变废为宝，也能防止有害电池污染土壤。",
+          "tip": "少用一次性用品更环保。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g2s1-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "吃剩下的苹果核、香蕉皮属于哪一类垃圾？（ ）",
+          "speakText": "吃剩下的苹果核、香蕉皮属于哪一类垃圾？",
+          "options": [
+            "湿垃圾",
+            "干垃圾",
+            "可回收物",
+            "有害垃圾"
+          ],
+          "answer": "湿垃圾",
+          "explanation": "苹果核、香蕉皮是容易腐烂的食材废弃物，属于湿垃圾。"
+        },
+        {
+          "id": "science-g2s1-u5-l1-q2",
+          "type": "fill_blank",
+          "prompt": "废旧的灯管、过期药品含有害物质，应投放到 ______ 垃圾桶。",
+          "speakText": "废旧灯管和过期药品应投放到什么垃圾桶？",
+          "answer": "有害",
+          "explanation": "过期药品、废灯管、废油漆等属于有害垃圾（红色桶）。"
+        },
+        {
+          "id": "science-g2s1-u5-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的生活垃圾投进正确的上海分类桶：",
+          "speakText": "把下面的垃圾分成可回收物、湿垃圾、有害垃圾和干垃圾。",
+          "bins": [
+            { "id": "recyclable", "label": "可回收物（蓝）", "emoji": "♻️" },
+            { "id": "wet", "label": "湿垃圾（棕）", "emoji": "🍎" },
+            { "id": "hazard", "label": "有害垃圾（红）", "emoji": "☠️" },
+            { "id": "dry", "label": "干垃圾（黑）", "emoji": "🗑️" }
+          ],
+          "cardAssignments": [
+            { "text": "旧报纸", "emoji": "📰", "binId": "recyclable" },
+            { "text": "西瓜皮", "emoji": "🍉", "binId": "wet" },
+            { "text": "过期药品", "emoji": "💊", "binId": "hazard" },
+            { "text": "用过的纸巾", "emoji": "🧻", "binId": "dry" }
+          ],
+          "answer": "classified",
+          "explanation": "旧报纸可回收；西瓜皮是湿垃圾；过期药品是有害垃圾；用过的纸巾污染了，属于干垃圾。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "垃圾桶四色口诀",
+          "back": "蓝回收，红有害，棕湿黑干记心怀。",
+          "emoji": "♻️"
+        },
+        {
+          "front": "易错小提醒",
+          "back": "用过的餐巾纸不是可回收物，是干垃圾哦！",
+          "emoji": "🧻"
+        }
+      ],
+      "parentPrompt": "今晚扔垃圾时，请孩子当“分类小督导”，看看家里每样垃圾有没有投对！"
+    }
+  ]
+}

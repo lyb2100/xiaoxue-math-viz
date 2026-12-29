@@ -1,0 +1,379 @@
+{
+  "subject": "english",
+  "grade": 4,
+  "semester": 2,
+  "edition": "沪教版/牛津上海版五四学制",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "english-g4s2-u1-l1",
+      "unitId": "english-g4s2-u1",
+      "title": "Using Our Senses & Touch",
+      "durationMin": 9,
+      "summary": "掌握描述触觉、味觉的形容词（hard/soft/thick/thin），学会用 How does it feel? 问答。",
+      "visualKey": "en-generic",
+      "preview": {
+        "question": "想问“摸起来感觉怎么样？”，应该用哪一句？",
+        "visualKey": "en-generic",
+        "emoji": "🖐️",
+        "options": [
+          "How does it feel?",
+          "How do it feel?",
+          "What does it feel?"
+        ],
+        "hint": "主语是单数 it，助动词要用 does 哦！",
+        "answerReveal": "How does it feel? 回答用 It's soft / hard / thick / thin."
+      },
+      "knowledgePoints": [
+        {
+          "title": "两组常见反义触觉词",
+          "content": "hard（硬的）↔ soft（软的）；thick（厚的）↔ thin（薄的）。",
+          "tip": "摸一摸书本和枕头，马上记住它们。"
+        },
+        {
+          "title": "感官问答句型",
+          "content": "单数:How does it feel? 复数:How do they feel?",
+          "tip": "单数用does，复数用do。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "The Blind Men and the Touch",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Touch the desk, please. How does it feel?",
+              "translation": "请摸一摸书桌。它摸起来感觉怎么样？"
+            },
+            {
+              "text": "It is hard and smooth.",
+              "translation": "它又硬又光滑。"
+            },
+            {
+              "text": "Now touch this thick book and that thin paper.",
+              "translation": "现在摸一摸这本厚书和那张薄纸。"
+            },
+            {
+              "text": "Our hands help us learn about the world around us.",
+              "translation": "我们的双手帮助我们认识周围的世界。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s2-u1-l1-q1",
+          "type": "match_pairs",
+          "prompt": "把下面的英语形容词和它的反义词配成一对：",
+          "speakText": "Match each adjective with its opposite.",
+          "pairs": [
+            {
+              "left": "hard (硬的)",
+              "right": "soft (软的)",
+              "emoji": "🧸"
+            },
+            {
+              "left": "thick (厚的)",
+              "right": "thin (薄的)",
+              "emoji": "📘"
+            },
+            {
+              "left": "smooth (光滑的)",
+              "right": "rough (粗糙的)",
+              "emoji": "🪨"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "hard-soft 硬对软，thick-thin 厚对薄，smooth-rough 光滑对粗糙。"
+        },
+        {
+          "id": "english-g4s2-u1-l1-q2",
+          "type": "single_choice",
+          "prompt": "— How ______ the toy bear feel? — It's soft.",
+          "speakText": "How blank the toy bear feel? It's soft.",
+          "options": [
+            "does",
+            "do",
+            "is",
+            "are"
+          ],
+          "answer": "does",
+          "explanation": "主语 the toy bear 是第三人称单数，一般现在时疑问句用助动词 does。"
+        },
+        {
+          "id": "english-g4s2-u1-l1-q3",
+          "type": "fill_blank",
+          "prompt": "A pillow is ______ (软的), and a stone is hard.",
+          "speakText": "A pillow is blank, and a stone is hard.",
+          "answer": "soft",
+          "explanation": "枕头是软的，用 soft；石头是硬的，用 hard。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "How does it feel?",
+          "back": "它摸起来怎么样？答：It's soft / hard / thick / thin.",
+          "emoji": "✋"
+        },
+        {
+          "front": "does 还是 do",
+          "back": "单数（it/the book）用 does；复数（they/the toys）用 do。",
+          "emoji": "🔑"
+        }
+      ],
+      "parentPrompt": "蒙眼摸盲盒小游戏：选 3 样家里安全的小物件，用英语说 It's hard/soft/thick/thin。"
+    },
+    {
+      "id": "english-g4s2-u3-l1",
+      "unitId": "english-g4s2-u3",
+      "title": "What Are You Doing at Home?",
+      "durationMin": 9,
+      "summary": "初识现在进行时（be + 动词-ing），流畅描述自己和家人正在做的家庭活动。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "表达“我正在读书”，正确的英语是哪一句？",
+        "visualKey": "en-family-school",
+        "emoji": "📖",
+        "options": [
+          "I am reading a book.",
+          "I read a book now.",
+          "I am read a book."
+        ],
+        "hint": "正在做某事，be 动词和动词-ing 要手拉手一起出现！",
+        "answerReveal": "I am reading a book. 现在进行时 = am/is/are + 动词-ing。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "现在进行时核心结构",
+          "content": "be 动词（am/is/are）+ 动词-ing，表示说话此刻正在进行的动作。",
+          "tip": "I-am,he/she-is,we-are。"
+        },
+        {
+          "title": "常见动词-ing 变化",
+          "content": "直接加ing：reading；去e加ing：writing。",
+          "tip": "双写加ing：running。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Sunday Afternoon at Home",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "It is Sunday afternoon. My family is at home.",
+              "translation": "现在是星期天下午。我们全家都在家。"
+            },
+            {
+              "text": "Dad is cooking dinner in the kitchen.",
+              "translation": "爸爸正在厨房里做晚饭。"
+            },
+            {
+              "text": "Mum is reading a magazine on the sofa.",
+              "translation": "妈妈正在沙发上看杂志。"
+            },
+            {
+              "text": "What am I doing? I am writing a card for Grandma.",
+              "translation": "我正在做什么呢？我正在给奶奶写卡片。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s2-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "Look! Dad is ______ dinner in the kitchen.",
+          "speakText": "Look! Dad is blank dinner in the kitchen.",
+          "options": [
+            "cooking",
+            "cook",
+            "cooks",
+            "cooked"
+          ],
+          "answer": "cooking",
+          "explanation": "Look! 提示现在正在发生的动作，用现在进行时 is + cooking。"
+        },
+        {
+          "id": "english-g4s2-u3-l1-q2",
+          "type": "order_sequence",
+          "prompt": "把单词排成正确的句子“妈妈正在看书。”：",
+          "speakText": "Put the words in order: Mum is reading a book.",
+          "items": [
+            "reading",
+            "a book.",
+            "Mum",
+            "is"
+          ],
+          "correctOrder": [
+            "Mum",
+            "is",
+            "reading",
+            "a book."
+          ],
+          "answer": "ordered",
+          "explanation": "现在进行时陈述句语序：主语 + be 动词 + 动词-ing + 宾语。"
+        },
+        {
+          "id": "english-g4s2-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "“I am write a card.” 是正确的现在进行时句子。",
+          "speakText": "True or false: I am write a card.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "write 需要先去不发音的 e 再加 ing，正确句子是 I am writing a card."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "现在进行时公式",
+          "back": "am / is / are + 动词-ing，表示“此刻正在做”。",
+          "emoji": "⏱️"
+        },
+        {
+          "front": "write 怎么变 ing",
+          "back": "去 e 再加 ing → writing（不是 writeing 哦）。",
+          "emoji": "✍️"
+        }
+      ],
+      "parentPrompt": "晚饭前在家拍拍小肩膀问：What are you doing? 鼓励孩子用 I am ...-ing 回答。"
+    },
+    {
+      "id": "english-g4s2-u4-l1",
+      "unitId": "english-g4s2-u4",
+      "title": "Play Sports & Play the Instruments",
+      "durationMin": 8,
+      "summary": "区分 play + 球类运动 与 play the + 乐器 的冠词用法，用 Let's join ... 发出社团邀请。",
+      "visualKey": "en-generic",
+      "preview": {
+        "question": "“弹钢琴”和“踢足球”在英语里哪一个要加 the？",
+        "visualKey": "en-generic",
+        "emoji": "🎹",
+        "options": [
+          "乐器要加 the：play the piano",
+          "球类要加 the：play the football",
+          "两个都要加 the"
+        ],
+        "hint": "记住顺口溜：球类不加 the，乐器要把 the 带上！",
+        "answerReveal": "play the piano（乐器加 the），play football（球类不加 the）。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "the 的黄金口诀",
+          "content": "球类不加 the；乐器必加 the（play the violin）。",
+          "tip": "球无the，乐器有the，很好记。"
+        },
+        {
+          "title": "发出邀请 Let's join ...",
+          "content": "邀请加入社团：Let's join the ... club!",
+          "tip": "Let's 后面接动词原形。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "School Clubs",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "There are many fun clubs at our school.",
+              "translation": "我们学校有很多有趣的社团。"
+            },
+            {
+              "text": "Joe likes sports. He can play football and volleyball.",
+              "translation": "乔喜欢运动。他会踢足球和打排球。"
+            },
+            {
+              "text": "Alice loves music. She can play the piano and the violin.",
+              "translation": "爱丽丝喜欢音乐。她会弹钢琴和拉小提琴。"
+            },
+            {
+              "text": "Let's join the clubs together after class!",
+              "translation": "下课后我们一起加入社团吧！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s2-u4-l1-q1",
+          "type": "classify_bins",
+          "prompt": "把下面的词放进“play 直接加”或“play the 必须加”两个桶里：",
+          "speakText": "Sort the sports and instruments into play or play the.",
+          "bins": [
+            {
+              "id": "no_the",
+              "label": "play + 球类",
+              "emoji": "⚽"
+            },
+            {
+              "id": "with_the",
+              "label": "play the + 乐器",
+              "emoji": "🎻"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "football",
+              "emoji": "⚽",
+              "binId": "no_the"
+            },
+            {
+              "text": "piano",
+              "emoji": "🎹",
+              "binId": "with_the"
+            },
+            {
+              "text": "volleyball",
+              "emoji": "🏐",
+              "binId": "no_the"
+            },
+            {
+              "text": "violin",
+              "emoji": "🎻",
+              "binId": "with_the"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "球类运动 football/volleyball 不加 the；乐器 piano/violin 必须加 the。"
+        },
+        {
+          "id": "english-g4s2-u4-l1-q2",
+          "type": "single_choice",
+          "prompt": "My sister can play ______ very well.",
+          "speakText": "My sister can play blank very well.",
+          "options": [
+            "the guitar",
+            "guitar",
+            "the basketball",
+            "the football"
+          ],
+          "answer": "the guitar",
+          "explanation": "乐器前面必须加定冠词 the，所以是 play the guitar。"
+        },
+        {
+          "id": "english-g4s2-u4-l1-q3",
+          "type": "fill_blank",
+          "prompt": "Let's ______ (加入) the music club together!",
+          "speakText": "Let's blank the music club together!",
+          "answer": "join",
+          "explanation": "Let's 后面接动词原形，加入社团用 join。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "球类 vs 乐器",
+          "back": "play + 球类（无 the）；play the + 乐器（有 the）。",
+          "emoji": "🎵"
+        },
+        {
+          "front": "Let's join ...!",
+          "back": "让我们加入……吧！Let's 后直接跟动词原形。",
+          "emoji": "🙋"
+        }
+      ],
+      "parentPrompt": "让孩子用“I can play ..., and I can play the ...”说说自己的运动和才艺。"
+    }
+  ]
+}

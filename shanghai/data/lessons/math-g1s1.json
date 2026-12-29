@@ -1,0 +1,374 @@
+{
+  "subject": "math",
+  "grade": 1,
+  "semester": 1,
+  "edition": "沪教版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "math-g1s1-u1-l1",
+      "unitId": "math-g1s1-u1",
+      "title": "数一数与 10 以内的分与合",
+      "durationMin": 8,
+      "summary": "有序数出 1 到 10 的物体，掌握 6–10 的分与合和比大小。",
+      "visualKey": "math-balance",
+      "vizLinks": [
+        {
+          "label": "准备课数一数",
+          "href": "../小学/准备课数一数.html"
+        },
+        {
+          "label": "6 到 10 的认识",
+          "href": "../小学/6到10的认识.html"
+        },
+        {
+          "label": "分类与整理",
+          "href": "../小学/分类与整理.html"
+        }
+      ],
+      "preview": {
+        "question": "把 8 个苹果分成两盘，一盘放 5 个，另一盘放几个？",
+        "visualKey": "math-balance",
+        "emoji": "🍎",
+        "options": [
+          "2 个",
+          "3 个",
+          "4 个"
+        ],
+        "hint": "从 5 往后数到 8，看看数了几下。",
+        "answerReveal": "8 可以分成 5 和 3，另一盘放 3 个苹果！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "按顺序数数不漏掉",
+          "content": "数物体时从左到右、从上到下，一边指一边数。",
+          "tip": "数一个划掉一个，就不容易重复。"
+        },
+        {
+          "title": "10 的好朋友凑对",
+          "content": "1和9、2和8、3和7、4和6、5和5，都能合起来变成 10。",
+          "tip": "记住凑十好朋友，算加法超级快。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s1-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "下面哪两个数合起来正好是 10？",
+          "speakText": "下面哪两个数合起来正好是 10？",
+          "options": [
+            "3 和 6",
+            "4 和 6",
+            "5 和 4",
+            "2 和 7"
+          ],
+          "answer": "4 和 6",
+          "explanation": "4 + 6 = 10，4 和 6 是好朋友。"
+        },
+        {
+          "id": "math-g1s1-u1-l1-q2",
+          "type": "true_false",
+          "prompt": "7 比 5 大，可以写成 7 > 5。",
+          "speakText": "判断对错：7 比 5 大，可以写成 7 大于 5。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "大于号的大口朝向较大的数 7，所以 7 > 5 正确。"
+        },
+        {
+          "id": "math-g1s1-u1-l1-q3",
+          "type": "fill_blank",
+          "prompt": "9 可以分成 4 和 ______。",
+          "speakText": "9 可以分成 4 和几？",
+          "answer": "5",
+          "explanation": "因为 4 + 5 = 9，所以 9 可以分成 4 和 5。"
+        },
+        {
+          "id": "math-g1s1-u1-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把能凑成 10 的两个数字好朋友连起来：",
+          "speakText": "把能凑成 10 的两个数字好朋友连起来。",
+          "pairs": [
+            {
+              "left": "1",
+              "right": "9",
+              "emoji": "🎈"
+            },
+            {
+              "left": "2",
+              "right": "8",
+              "emoji": "🍎"
+            },
+            {
+              "left": "3",
+              "right": "7",
+              "emoji": "⭐"
+            },
+            {
+              "left": "4",
+              "right": "6",
+              "emoji": "🍬"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "1+9=10，2+8=10，3+7=10，4+6=10，记牢它们计算超快！"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "凑十好朋友",
+          "back": "一九、二八、三七、四六、五五凑成十。",
+          "emoji": "🤝"
+        },
+        {
+          "front": "大于号和小于号",
+          "back": "大口朝大数，尖尖朝小数。",
+          "emoji": "🐊"
+        }
+      ],
+      "parentPrompt": "摆碗筷时问问孩子：“桌子上有 3 双筷子，再拿几根变成 10 根？”"
+    },
+    {
+      "id": "math-g1s1-u3-l1",
+      "unitId": "math-g1s1-u3",
+      "title": "凑十法与破十法",
+      "durationMin": 9,
+      "summary": "理解 11–20 的数位，用凑十法算进位加法、破十法算退位减法。",
+      "visualKey": "math-place-value",
+      "vizLinks": [
+        {
+          "label": "11 到 20 的认识",
+          "href": "../小学/11到20的认识.html"
+        },
+        {
+          "label": "凑十法互动演示",
+          "href": "../小学/凑十法.html"
+        },
+        {
+          "label": "破十法互动演示",
+          "href": "../小学/破十法.html"
+        }
+      ],
+      "preview": {
+        "question": "算 8 + 5 时，把 5 拆成 2 和 3，先算 8 + 2 = 10，再算？",
+        "visualKey": "math-place-value",
+        "emoji": "🔟",
+        "options": [
+          "10 + 3 = 13",
+          "10 + 2 = 12",
+          "10 + 5 = 15"
+        ],
+        "hint": "5 分掉 2 之后，还剩下 3 哦。",
+        "answerReveal": "先凑成 10，再加剩下的 3，10 + 3 = 13！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "进位加法用凑十法",
+          "content": "看大数，分小数，凑成十，加剩数。如 9+4=9+1+3=13。",
+          "tip": "9 找 1，8 找 2，7 找 3。"
+        },
+        {
+          "title": "退位减法用破十法",
+          "content": "把十几分成 10 和几，先用 10 减，再加剩下的。如 13-9=10-9+3=4。",
+          "tip": "先从十里减，结果别忘加个位。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s1-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "计算 9 + 6 的结果是（ ）。",
+          "speakText": "计算 9 加 6 的结果是多少？",
+          "options": [
+            "14",
+            "15",
+            "16",
+            "13"
+          ],
+          "answer": "15",
+          "explanation": "把 6 分成 1 和 5，先算 9 + 1 = 10，再算 10 + 5 = 15。"
+        },
+        {
+          "id": "math-g1s1-u3-l1-q2",
+          "type": "fill_blank",
+          "prompt": "计算：14 - 8 = ______。",
+          "speakText": "计算 14 减 8 等于几？",
+          "answer": "6",
+          "explanation": "破十法：把 14 分成 10 和 4，先算 10 - 8 = 2，再算 2 + 4 = 6。"
+        },
+        {
+          "id": "math-g1s1-u3-l1-q3",
+          "type": "order_sequence",
+          "prompt": "用“凑十法”算 7 + 5，把正确步骤按顺序排好：",
+          "speakText": "用凑十法算 7 加 5，把正确步骤按顺序排好。",
+          "items": [
+            "最后算 10 + 2 = 12",
+            "先凑十：7 + 3 = 10",
+            "把 5 分成 3 和 2"
+          ],
+          "correctOrder": [
+            "把 5 分成 3 和 2",
+            "先凑十：7 + 3 = 10",
+            "最后算 10 + 2 = 12"
+          ],
+          "answer": "ordered",
+          "explanation": "7 的凑十朋友是 3，所以先把 5 分成 3 和 2，再凑成 10，最后加 2 得 12。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "凑十法口诀",
+          "back": "看大数，分小数，凑成十，加剩数。",
+          "emoji": "➕"
+        },
+        {
+          "front": "破十法口诀",
+          "back": "十几分成十和几，先用十减再加几。",
+          "emoji": "➖"
+        }
+      ],
+      "parentPrompt": "今天和孩子用扑克牌或小零食练 2 道凑十法，让孩子说一说“先拆谁、凑成十”！"
+    },
+    {
+      "id": "math-g1s1-u4-l1",
+      "unitId": "math-g1s1-u4",
+      "title": "认识立体图形与左右位置",
+      "durationMin": 7,
+      "summary": "分辨长方体、正方体、圆柱和球，分清上下、前后、左右。",
+      "visualKey": "math-area-grid",
+      "vizLinks": [
+        {
+          "label": "认识图形一",
+          "href": "../小学/认识图形一.html"
+        },
+        {
+          "label": "位置练习",
+          "href": "../小学/位置.html"
+        },
+        {
+          "label": "方块计数游戏",
+          "href": "../游戏/方块计数.html"
+        }
+      ],
+      "preview": {
+        "question": "下面哪个东西可以朝四面八方自由滚动？",
+        "visualKey": "math-area-grid",
+        "emoji": "⚽",
+        "options": [
+          "球",
+          "正方体",
+          "长方体"
+        ],
+        "hint": "踢足球的时候它会滚得很远哦。",
+        "answerReveal": "是球！球圆溜溜的，没有平平的面。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四个立体图形朋友",
+          "content": "长方体有长长的平平面，正方体六个面一样大，圆柱能站也能滚，球最会滚。",
+          "tip": "搭积木时先摸一摸平平的面。"
+        },
+        {
+          "title": "找准位置不迷路",
+          "content": "先找好参照物，再说谁在它的上面、下面、左边或右边。",
+          "tip": "写字的手通常是右手哦。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s1-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "魔方每个面都是正方形，它是什么图形？",
+          "speakText": "魔方每个面都是正方形，它是什么图形？",
+          "options": [
+            "正方体",
+            "长方体",
+            "圆柱",
+            "球"
+          ],
+          "answer": "正方体",
+          "explanation": "正方体的 6 个面都是大小一样的正方形。"
+        },
+        {
+          "id": "math-g1s1-u4-l1-q2",
+          "type": "true_false",
+          "prompt": "易拉罐和保温杯的形状通常是圆柱。",
+          "speakText": "判断对错：易拉罐和保温杯的形状通常是圆柱。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "易拉罐上下是两个一样的圆面，侧面弯弯的，是圆柱。"
+        },
+        {
+          "id": "math-g1s1-u4-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把生活中的物品按形状放进正确的筐里：",
+          "speakText": "把生活中的物品按形状放进正确的筐里。",
+          "bins": [
+            {
+              "id": "cuboid",
+              "label": "长方体/正方体",
+              "emoji": "📦"
+            },
+            {
+              "id": "cylinder",
+              "label": "圆柱",
+              "emoji": "🥫"
+            },
+            {
+              "id": "sphere",
+              "label": "球",
+              "emoji": "⚽"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "文具盒",
+              "emoji": "📐",
+              "binId": "cuboid"
+            },
+            {
+              "text": "篮球",
+              "emoji": "🏀",
+              "binId": "sphere"
+            },
+            {
+              "text": "易拉罐",
+              "emoji": "🥫",
+              "binId": "cylinder"
+            },
+            {
+              "text": "魔方",
+              "emoji": "🧊",
+              "binId": "cuboid"
+            },
+            {
+              "text": "乒乓球",
+              "emoji": "🏓",
+              "binId": "sphere"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "有平平面方方的是长方体或正方体，直筒圆底是圆柱，圆圆滚动的是球。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "圆柱的特点",
+          "back": "上下两个面是圆，立着能站，横着能滚。",
+          "emoji": "🥫"
+        },
+        {
+          "front": "怎么分左右",
+          "back": "拿笔写字的那只手，通常是右边。",
+          "emoji": "✋"
+        }
+      ],
+      "parentPrompt": "收拾玩具时玩“找形状”游戏：看看家里哪个是圆柱、哪个是长方体！"
+    }
+  ]
+}

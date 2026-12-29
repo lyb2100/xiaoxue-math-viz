@@ -1,0 +1,307 @@
+{
+  "subject": "science",
+  "grade": 1,
+  "semester": 1,
+  "edition": "上海小学科学（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "science-g1s1-u1-l1",
+      "unitId": "science-g1s1-u1",
+      "title": "用五官去观察世界",
+      "durationMin": 7,
+      "summary": "认识眼、耳、鼻、舌、手五种感觉器官，学会安全观察物体。",
+      "visualKey": "sci-generic",
+      "preview": {
+        "question": "想知道一朵花香不香，我们应该用哪个器官？",
+        "visualKey": "sci-generic",
+        "emoji": "👃",
+        "options": [
+          "鼻子",
+          "耳朵",
+          "眼睛"
+        ],
+        "hint": "轻轻扇一扇闻一闻哦！",
+        "answerReveal": "用鼻子闻！不认识的东西不要凑太近，也不要乱尝。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "神奇的观察五宝",
+          "content": "眼看颜色形状，耳听声音，鼻闻气味，舌尝味道，手摸软硬冷热。",
+          "tip": "多个感官一起用，观察得更清楚。"
+        },
+        {
+          "title": "安全观察最重要",
+          "content": "不明白是什么的液体或东西，不要随便闻，更不能用舌头尝。",
+          "tip": "扇闻法最安全，先问大人再动手。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s1-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "闭上眼睛，想知道积木是光滑的还是粗糙的，用（ ）最合适。",
+          "speakText": "闭上眼睛，想知道积木是光滑的还是粗糙的，用哪个器官最合适？",
+          "options": [
+            "手",
+            "耳朵",
+            "鼻子",
+            "舌头"
+          ],
+          "answer": "手",
+          "explanation": "手的皮肤能摸出物体的光滑、粗糙、软硬和冷热。"
+        },
+        {
+          "id": "science-g1s1-u1-l1-q2",
+          "type": "true_false",
+          "prompt": "看到桌上有一杯不知道是什么的液体，可以直接用舌头尝一尝。",
+          "speakText": "判断对错：看到桌上有一杯不知道是什么的液体，可以直接用舌头尝一尝。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "不明液体可能有危险，千万不能随便用舌头尝！"
+        },
+        {
+          "id": "science-g1s1-u1-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把感觉器官和它的本领连成一对：",
+          "speakText": "把感觉器官和它的本领连成一对。",
+          "pairs": [
+            {
+              "left": "眼睛",
+              "right": "看颜色和形状",
+              "emoji": "👀"
+            },
+            {
+              "left": "耳朵",
+              "right": "听声音大小",
+              "emoji": "👂"
+            },
+            {
+              "left": "鼻子",
+              "right": "闻气味香臭",
+              "emoji": "👃"
+            },
+            {
+              "left": "小手",
+              "right": "摸软硬和冷热",
+              "emoji": "✋"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "眼、耳、鼻、舌、手分工合作，帮我们认识世界。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "观察五官",
+          "back": "眼看、耳听、鼻闻、舌尝、手摸。",
+          "emoji": "🔍"
+        },
+        {
+          "front": "安全观察法则",
+          "back": "不明物品不乱闻，绝对不能随便尝。",
+          "emoji": "🛡️"
+        }
+      ],
+      "parentPrompt": "晚餐时请孩子闭眼闻一闻今天的汤，猜猜里面放了什么食材吧！"
+    },
+    {
+      "id": "science-g1s1-u2-l1",
+      "unitId": "science-g1s1-u2",
+      "title": "周围的植物和神奇的叶子",
+      "durationMin": 8,
+      "summary": "认识常见花草树木，比较叶子的形状，知道植物需要水和阳光。",
+      "visualKey": "sci-plant-parts",
+      "preview": {
+        "question": "家里阳台上的小盆栽很久不浇水，会怎么样？",
+        "visualKey": "sci-plant-parts",
+        "emoji": "🌱",
+        "options": [
+          "会蔫掉枯萎",
+          "会越长越高",
+          "会变成石头"
+        ],
+        "hint": "植物和小朋友一样，口渴了要喝水哦！",
+        "answerReveal": "植物是有生命的，没有水会蔫掉枯萎。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "植物是有生命的",
+          "content": "小花、小草、大树都是植物，它们会发芽、长大，也需要水和阳光。",
+          "tip": "不随意摘花折枝，做爱护植物小卫士。"
+        },
+        {
+          "title": "叶子的样子真不一样",
+          "content": "银杏叶像小扇子，松树叶像细细的针，枫叶像小手掌。",
+          "tip": "捡起落叶比一比形状和颜色。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s1-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "哪种植物的叶子长得很像一把小扇子？",
+          "speakText": "哪种植物的叶子长得很像一把小扇子？",
+          "options": [
+            "银杏叶",
+            "松树针",
+            "香蕉叶",
+            "柳树叶"
+          ],
+          "answer": "银杏叶",
+          "explanation": "银杏叶黄黄的，形状像一把漂亮的小扇子。"
+        },
+        {
+          "id": "science-g1s1-u2-l1-q2",
+          "type": "true_false",
+          "prompt": "塑料花不需要浇水和晒太阳，所以它也是有生命的植物。",
+          "speakText": "判断对错：塑料花不需要浇水和晒太阳，所以它也是有生命的植物。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "塑料花不会生长、不需要水，是没有生命的物品，不是真植物。"
+        },
+        {
+          "id": "science-g1s1-u2-l1-q3",
+          "type": "fill_blank",
+          "prompt": "植物的生长离不开阳光和 ______。",
+          "speakText": "植物的生长离不开阳光和什么？",
+          "answer": "水",
+          "explanation": "植物是有生命的，需要水、阳光和空气才能健康长大。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "银杏叶的形状",
+          "back": "像一把金黄色的小扇子。",
+          "emoji": "🍂"
+        },
+        {
+          "front": "植物需要什么",
+          "back": "需要水、阳光和空气才能长大。",
+          "emoji": "☀️"
+        }
+      ],
+      "parentPrompt": "和孩子在小区散步时，捡两片不一样的落叶，比比哪片大、边缘像什么！"
+    },
+    {
+      "id": "science-g1s1-u4-l1",
+      "unitId": "science-g1s1-u4",
+      "title": "认识物体的特征与分类",
+      "durationMin": 7,
+      "summary": "学会从颜色、形状、软硬、光滑度描述物体，并按一个标准分类。",
+      "visualKey": "sci-materials",
+      "preview": {
+        "question": "棉花和石头比起来，谁更软？",
+        "visualKey": "sci-materials",
+        "emoji": "☁️",
+        "options": [
+          "棉花",
+          "石头",
+          "一样软"
+        ],
+        "hint": "捏一捏就知道啦！",
+        "answerReveal": "棉花软绵绵的，石头硬邦邦的！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "物体的外部特征",
+          "content": "我们可以用颜色、大小、形状、软硬、轻重、光滑或粗糙来介绍物体。",
+          "tip": "说特征时一次说一个方面最清楚。"
+        },
+        {
+          "title": "按标准分类真整齐",
+          "content": "先把所有东西按同一个标准分成几堆，比如按颜色分或按软硬分。",
+          "tip": "分完数一数，看看有没有漏掉的。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s1-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "玻璃弹珠和木块比起来，哪一个通常更光滑？",
+          "speakText": "玻璃弹珠和木块比起来，哪一个通常更光滑？",
+          "options": [
+            "玻璃弹珠",
+            "粗糙木块",
+            "一样粗糙"
+          ],
+          "answer": "玻璃弹珠",
+          "explanation": "玻璃表面很平整，摸起来滑溜溜的。"
+        },
+        {
+          "id": "science-g1s1-u4-l1-q2",
+          "type": "classify_bins",
+          "prompt": "按“软硬”把下面 4 个物品分进正确的篮子：",
+          "speakText": "按软硬把下面的物品分进正确的篮子。",
+          "bins": [
+            {
+              "id": "soft",
+              "label": "软软的",
+              "emoji": "🧸"
+            },
+            {
+              "id": "hard",
+              "label": "硬硬的",
+              "emoji": "🪨"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "毛绒小熊",
+              "emoji": "🧸",
+              "binId": "soft"
+            },
+            {
+              "text": "铁钥匙",
+              "emoji": "🔑",
+              "binId": "hard"
+            },
+            {
+              "text": "海绵",
+              "emoji": "🧽",
+              "binId": "soft"
+            },
+            {
+              "text": "石子",
+              "emoji": "🪨",
+              "binId": "hard"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "毛绒小熊和海绵捏起来软软的；铁钥匙和石子硬硬的。"
+        },
+        {
+          "id": "science-g1s1-u4-l1-q3",
+          "type": "true_false",
+          "prompt": "给积木分类时，可以先按颜色分，也可以按形状分。",
+          "speakText": "判断对错：给积木分类时，可以先按颜色分，也可以按形状分。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "分类标准不同，分出来的堆可能不一样，每次选定一个标准就行。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "物体特征词",
+          "back": "颜色、大小、形状、软硬、轻重、光滑。",
+          "emoji": "🧩"
+        },
+        {
+          "front": "分类小窍门",
+          "back": "每次只选一个标准，分完数一数总数。",
+          "emoji": "🗂️"
+        }
+      ],
+      "parentPrompt": "收拾袜子或玩具时，让孩子自己想一个分类标准（颜色或大小）来整理！"
+    }
+  ]
+}

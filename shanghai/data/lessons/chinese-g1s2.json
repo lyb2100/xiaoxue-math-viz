@@ -1,0 +1,382 @@
+{
+  "subject": "chinese",
+  "grade": 1,
+  "semester": 2,
+  "edition": "统编版五四学制",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "chinese-g1s2-u1-l1",
+      "unitId": "chinese-g1s2-u1",
+      "title": "猜字谜与春天的词语",
+      "durationMin": 8,
+      "summary": "用“熟字加一加”猜有趣字谜，积累描写春天的四字词语。",
+      "visualKey": "cn-poetry-scene",
+      "preview": {
+        "question": "“日”字加“月”字，合起来是什么字？",
+        "visualKey": "cn-poetry-scene",
+        "emoji": "✨",
+        "options": [
+          "明",
+          "早",
+          "星"
+        ],
+        "hint": "太阳和月亮在一起，天空特别亮哦！",
+        "answerReveal": "日 + 月 = 明！亮晶晶的“明”字。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "熟字加减记汉字",
+          "content": "把认识的两个字合起来或拆开，可以变出新汉字，如日+月=明。",
+          "tip": "玩字谜游戏，记字又快又牢。"
+        },
+        {
+          "title": "春天里的好词语",
+          "content": "春回大地、万物复苏、百花齐放，都在夸春天真美。",
+          "tip": "去公园找一找春天的变化。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "春天来啦",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "春风轻轻吹，柳树长出了嫩绿的新芽。",
+              "note": "柳树发芽是春天的小信号。"
+            },
+            {
+              "text": "小花一朵朵开了，真的是百花齐放呀！",
+              "note": "“百花齐放”写出花儿很多、开得很热闹。"
+            },
+            {
+              "text": "小明猜出“双木林”和“日加月是明”，开心极了。",
+              "note": "两个“木”合起来是“林”字。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s2-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "猜字谜：“两个木字站一起”，是什么字？",
+          "speakText": "猜字谜：两个木字站一起，是什么字？",
+          "options": [
+            "林",
+            "森",
+            "村",
+            "本"
+          ],
+          "answer": "林",
+          "explanation": "木 + 木 = 林，两个木字排排站就是“林”字。"
+        },
+        {
+          "id": "chinese-g1s2-u1-l1-q2",
+          "type": "single_choice",
+          "prompt": "下面哪个词语是用来描写春天的？",
+          "speakText": "下面哪个词语是用来描写春天的？",
+          "options": [
+            "百花齐放",
+            "大雪纷飞",
+            "烈日炎炎",
+            "冰天雪地"
+          ],
+          "answer": "百花齐放",
+          "explanation": "春天百花盛开，所以用“百花齐放”来形容春天。"
+        },
+        {
+          "id": "chinese-g1s2-u1-l1-q3",
+          "type": "fill_blank",
+          "prompt": "“明”字去掉“日”，剩下 ______ 字。",
+          "speakText": "明字去掉日，剩下什么字？",
+          "answer": "月",
+          "explanation": "“明”由“日”和“月”组成，去掉“日”剩下“月”。"
+        },
+        {
+          "id": "chinese-g1s2-u1-l1-q4",
+          "type": "true_false",
+          "prompt": "“女”和“子”合起来是“好”字。",
+          "speakText": "判断对错：女和子合起来是好字。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "女 + 子 = 好，妈妈抱着宝宝就是“好”。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "熟字加一加",
+          "back": "日+月=明，木+木=林，女+子=好。",
+          "emoji": "🧩"
+        },
+        {
+          "front": "春天四字词",
+          "back": "春回大地、万物复苏、百花齐放。",
+          "emoji": "🌷"
+        }
+      ],
+      "parentPrompt": "今天在路上看到招牌字时，和孩子一起玩“找一找字里有哪两个老朋友”吧！"
+    },
+    {
+      "id": "chinese-g1s2-u5-l1",
+      "unitId": "chinese-g1s2-u5",
+      "title": "形声字家族：青青小青蛙",
+      "durationMin": 8,
+      "summary": "发现形旁表意思的秘密，分清“清、晴、睛、请、情”。",
+      "visualKey": "cn-metaphor-person",
+      "preview": {
+        "question": "“河水（ ）清”，应该用哪个偏旁的字？",
+        "visualKey": "cn-metaphor-person",
+        "emoji": "🐸",
+        "options": [
+          "三点水（清）",
+          "日字旁（晴）",
+          "目字旁（睛）"
+        ],
+        "hint": "河水和水有关哦！",
+        "answerReveal": "和水有关，所以用三点水的“清”！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "形旁帮我们猜意思",
+          "content": "清有水、晴有太阳、睛有眼睛，看偏旁就能分清字义。",
+          "tip": "形旁表意思，声旁提醒读音。"
+        },
+        {
+          "title": "青蛙家族真热闹",
+          "content": "“请”用言字旁表示说话礼貌，“情”用竖心旁表示心情。",
+          "tip": "遇到新字先看它的偏旁朋友。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "小青蛙找朋友",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "河水清清天气晴，小小青蛙大眼睛。",
+              "note": "清—三点水，晴—日字旁，睛—目字旁。"
+            },
+            {
+              "text": "它开心地说：“请问你要和我一起做游戏吗？”",
+              "note": "礼貌说话用言字旁的“请”。"
+            },
+            {
+              "text": "今天它的心情特别好！",
+              "note": "和心有关用竖心旁的“情”。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s2-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "“今天天气真（ ）朗！”横线里应该填哪个字？",
+          "speakText": "今天天气真晴朗，横线里应该填哪个字？",
+          "options": [
+            "晴",
+            "清",
+            "睛",
+            "情"
+          ],
+          "answer": "晴",
+          "explanation": "晴朗的天气和太阳有关，所以用日字旁的“晴”。"
+        },
+        {
+          "id": "chinese-g1s2-u5-l1-q2",
+          "type": "fill_blank",
+          "prompt": "“我要保护好自己的眼 ______。”（填：睛/晴）",
+          "speakText": "我要保护好自己的眼睛。填哪个字？",
+          "answer": "睛",
+          "explanation": "“睛”是目字旁，和眼睛有关。"
+        },
+        {
+          "id": "chinese-g1s2-u5-l1-q3",
+          "type": "match_pairs",
+          "prompt": "帮“青”字家族找到它们的好朋友：",
+          "speakText": "帮青字家族找到它们的好朋友。",
+          "pairs": [
+            {
+              "left": "清",
+              "right": "河水清清（三点水）",
+              "emoji": "💧"
+            },
+            {
+              "left": "晴",
+              "right": "天气晴朗（日字旁）",
+              "emoji": "☀️"
+            },
+            {
+              "left": "睛",
+              "right": "大大的眼睛（目字旁）",
+              "emoji": "👀"
+            },
+            {
+              "left": "请",
+              "right": "请问你好（言字旁）",
+              "emoji": "💬"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "记住偏旁意思，形声字就不会写混啦！"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "清 vs 晴",
+          "back": "水清用三点水，天晴用日字旁。",
+          "emoji": "🌦️"
+        },
+        {
+          "front": "请 vs 情",
+          "back": "说话用言字旁，心情用竖心旁。",
+          "emoji": "💗"
+        }
+      ],
+      "parentPrompt": "问问孩子：“如果是心里的感受，‘心情’的‘情’为什么带竖心旁呢？”"
+    },
+    {
+      "id": "chinese-g1s2-u6-l1",
+      "unitId": "chinese-g1s2-u6",
+      "title": "句号、问号、感叹号",
+      "durationMin": 7,
+      "summary": "认识句号、问号和感叹号，能根据语气选对标点符号。",
+      "visualKey": "cn-diary",
+      "preview": {
+        "question": "“今天我们去动物园吗（ ）”这句话末尾要加什么？",
+        "visualKey": "cn-diary",
+        "emoji": "❓",
+        "options": [
+          "问号 ？",
+          "句号 。",
+          "感叹号 ！"
+        ],
+        "hint": "这是在问问题哦。",
+        "answerReveal": "问问题的时候，句子末尾要用问号“？”！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "三种常见标点",
+          "content": "说完整的话用句号（。），问问题用问号（？），特别高兴或惊讶用感叹号（！）。",
+          "tip": "读句子听语气，标点符号不难选。"
+        },
+        {
+          "title": "把句子说完整",
+          "content": "谁 + 在哪里 + 做什么，就能组成一句清楚又完整的话。",
+          "tip": "多说一句完整的话，表达更棒。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "荷叶圆圆",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "池塘里的荷叶圆圆的，绿绿的。",
+              "note": "陈述一句话，末尾用句号。"
+            },
+            {
+              "text": "小青蛙问：“荷叶可以当我的歌台吗？”",
+              "note": "疑问的句子，末尾用问号。"
+            },
+            {
+              "text": "夏天的池塘真美呀！",
+              "note": "赞叹开心时，末尾用感叹号。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s2-u6-l1-q1",
+          "type": "single_choice",
+          "prompt": "“这朵荷花真香呀（ ）”末尾应该加哪个标点？",
+          "speakText": "这朵荷花真香呀，末尾应该加哪个标点？",
+          "options": [
+            "！",
+            "？",
+            "。"
+          ],
+          "answer": "！",
+          "explanation": "“真……呀”表达强烈赞美，末尾要用感叹号“！”。"
+        },
+        {
+          "id": "chinese-g1s2-u6-l1-q2",
+          "type": "true_false",
+          "prompt": "“小鸟在树上唱歌。”这句话的句号用对了。",
+          "speakText": "判断对错：小鸟在树上唱歌。这句话的句号用对了。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "这是一句完整平稳的陈述句，末尾用句号是正确的。"
+        },
+        {
+          "id": "chinese-g1s2-u6-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的句子放进正确的标点小房子里：",
+          "speakText": "把下面的句子放进句号、问号、感叹号的小房子里。",
+          "bins": [
+            {
+              "id": "period",
+              "label": "句号 。",
+              "emoji": "⚪"
+            },
+            {
+              "id": "question",
+              "label": "问号 ？",
+              "emoji": "❓"
+            },
+            {
+              "id": "exclaim",
+              "label": "感叹号 ！",
+              "emoji": "❗"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "我在家里看书",
+              "emoji": "📖",
+              "binId": "period"
+            },
+            {
+              "text": "你吃早饭了吗",
+              "emoji": "🥣",
+              "binId": "question"
+            },
+            {
+              "text": "彩虹真漂亮呀",
+              "emoji": "🌈",
+              "binId": "exclaim"
+            },
+            {
+              "text": "小猫在晒太阳",
+              "emoji": "🐱",
+              "binId": "period"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "陈述用句号，提问用问号，赞叹惊讶用感叹号。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "标点三兄弟",
+          "back": "。平平说，？问一问，！大声赞叹。",
+          "emoji": "✏️"
+        },
+        {
+          "front": "完整小句子",
+          "back": "谁 + 在哪里 + 做什么。",
+          "emoji": "💬"
+        }
+      ],
+      "parentPrompt": "读绘本时请孩子当“语气小导演”，碰到问号和感叹号读出不一样的感觉！"
+    }
+  ]
+}

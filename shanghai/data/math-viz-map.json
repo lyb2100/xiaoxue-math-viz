@@ -1,0 +1,2462 @@
+{
+  "edition": "沪教版（五四学制）",
+  "mappings": [
+    {
+      "topicId": "math-g1s1-u1-t1",
+      "topicTitle": "说一说、数一数",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第一单元 10以内的数",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "准备课数一数",
+          "href": "../小学/准备课数一数.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "比一比长短",
+          "href": "../拔高区/bi-jiao-chang-duan.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u1-t2",
+      "topicTitle": "1–5 的认识与比大小",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第一单元 10以内的数",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "1到5的认识",
+          "href": "../小学/1到5的认识.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u1-t3",
+      "topicTitle": "6–10 的认识与分与合",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第一单元 10以内的数",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "6到10的认识",
+          "href": "../小学/6到10的认识.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u1-t4",
+      "topicTitle": "分类与整理入门",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第一单元 10以内的数",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "分类与整理",
+          "href": "../小学/分类与整理.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "分类整理拔高",
+          "href": "../拔高区/fen-lei-zheng-li.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u2-t1",
+      "topicTitle": "10 以内加减法意义",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第二单元 10以内数的加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "6到10的认识",
+          "href": "../小学/6到10的认识.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "猜数字游戏",
+          "href": "../游戏/猜数字.html",
+          "zone": "game"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u2-t2",
+      "topicTitle": "数射线与加减法",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第二单元 10以内数的加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "凑十法动态演示",
+          "href": "../小学/凑十法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u2-t3",
+      "topicTitle": "连加、连减与加减混合",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第二单元 10以内数的加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "100以内加减法",
+          "href": "../小学/100以内加减法.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "加减巧算",
+          "href": "../拔高区/qiao-suan-jia-jian.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u3-t1",
+      "topicTitle": "11–20 的认识与数位",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第三单元 20以内的数及其加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "11到20的认识",
+          "href": "../小学/11到20的认识.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u3-t2",
+      "topicTitle": "20 以内进位加法（凑十法）",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第三单元 20以内的数及其加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "凑十法",
+          "href": "../小学/凑十法.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "加减巧算",
+          "href": "../拔高区/qiao-suan-jia-jian.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u3-t3",
+      "topicTitle": "20 以内退位减法（破十法）",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第三单元 20以内的数及其加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "破十法",
+          "href": "../小学/破十法.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "加减巧算",
+          "href": "../拔高区/qiao-suan-jia-jian.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u4-t1",
+      "topicTitle": "物体的形状与立体图形",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第四单元 识别图形",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "认识图形一",
+          "href": "../小学/认识图形一.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "立体图形计数",
+          "href": "../拔高区/li-ti-tu-xing-ji-shu.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u4-t2",
+      "topicTitle": "按形状分类与搭积木",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第四单元 识别图形",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "方块计数",
+          "href": "../游戏/方块计数.html",
+          "zone": "game"
+        },
+        {
+          "label": "认识图形（一）",
+          "href": "../小学/认识图形一.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "立体图形计数",
+          "href": "../拔高区/li-ti-tu-xing-ji-shu.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u5-t1",
+      "topicTitle": "位置（上下、前后、左右）",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第五单元 整理与提高（位置与找规律）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "位置",
+          "href": "../小学/位置.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "推箱子空间思维",
+          "href": "../游戏/推箱子.html",
+          "zone": "game"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u5-t2",
+      "topicTitle": "简单图形与数规律",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第五单元 整理与提高（位置与找规律）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "找规律",
+          "href": "../小学/找规律.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "找规律（拔高）",
+          "href": "../拔高区/zhao-gui-lv.html",
+          "zone": "boost"
+        },
+        {
+          "label": "找规律挑战",
+          "href": "../游戏/找规律.html",
+          "zone": "game"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s1-u5-t3",
+      "topicTitle": "数墙与加倍减半",
+      "grade": 1,
+      "semester": 1,
+      "unitTitle": "第五单元 整理与提高（位置与找规律）",
+      "status": "missing",
+      "links": []
+    },
+    {
+      "topicId": "math-g1s2-u1-t1",
+      "topicTitle": "20 以内加减法复习",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（20以内应用）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "凑十法",
+          "href": "../小学/凑十法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u1-t2",
+      "topicTitle": "计算三角与数墙推理",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（20以内应用）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "竖式谜",
+          "href": "../拔高区/shu-shi-mi.html",
+          "zone": "boost"
+        },
+        {
+          "label": "图文算式",
+          "href": "../拔高区/tu-wen-suan-shi.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u2-t1",
+      "topicTitle": "100 以内数的读写与组成",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第二单元 100以内数的认识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "100以内数的认识",
+          "href": "../小学/100以内数的认识.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "猜数字游戏",
+          "href": "../游戏/猜数字.html",
+          "zone": "game"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u2-t2",
+      "topicTitle": "百数图与数射线",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第二单元 100以内数的认识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "100以内数的认识",
+          "href": "../小学/100以内数的认识.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u2-t3",
+      "topicTitle": "认识人民币（元角分）",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第二单元 100以内数的认识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "认识人民币",
+          "href": "../小学/认识人民币.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u3-t1",
+      "topicTitle": "认识钟表（整时与半时）",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第三单元 时间的初步认识（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "认识钟表",
+          "href": "../小学/认识钟表.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u3-t2",
+      "topicTitle": "简单经过时间感知",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第三单元 时间的初步认识（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "认识时间",
+          "href": "../小学/认识时间.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "计算时间（拔高）",
+          "href": "../拔高区/ji-suan-shi-jian.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u4-t1",
+      "topicTitle": "两位数加减一位数与整十数",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第四单元 100以内数的加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "100以内加减法",
+          "href": "../小学/100以内加减法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u4-t2",
+      "topicTitle": "两位数加减两位数（进位与退位）",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第四单元 100以内数的加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "100以内加减法二",
+          "href": "../小学/100以内加减法二.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u4-t3",
+      "topicTitle": "连加、连减与加减巧算",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第四单元 100以内数的加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "加减巧算",
+          "href": "../拔高区/qiao-suan-jia-jian.html",
+          "zone": "boost"
+        },
+        {
+          "label": "100以内加减法二",
+          "href": "../小学/100以内加减法二.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u5-t1",
+      "topicTitle": "认识平面图形（长方形、正方形、三角形、圆）",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第五单元 几何小实践",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "认识图形二",
+          "href": "../小学/认识图形二.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "图形计数",
+          "href": "../拔高区/tu-xing-ji-shu.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u5-t2",
+      "topicTitle": "长度比较与度量（米、厘米）",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第五单元 几何小实践",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "长度单位",
+          "href": "../小学/长度单位.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g1s2-u5-t3",
+      "topicTitle": "线段的初步认识与画法",
+      "grade": 1,
+      "semester": 2,
+      "unitTitle": "第五单元 几何小实践",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "比较长短",
+          "href": "../拔高区/bi-jiao-chang-duan.html",
+          "zone": "boost"
+        },
+        {
+          "label": "长度单位",
+          "href": "../小学/长度单位.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u1-t1",
+      "topicTitle": "两位数加减法复习与巧算",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第一单元 复习与提高（加减法与巧算）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "加减巧算",
+          "href": "../拔高区/qiao-suan-jia-jian.html",
+          "zone": "boost"
+        },
+        {
+          "label": "100以内加减法二",
+          "href": "../小学/100以内加减法二.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u1-t2",
+      "topicTitle": "加减法吃掉的是几（方程思想启蒙）",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第一单元 复习与提高（加减法与巧算）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "算式谜入门",
+          "href": "../拔高区/suan-shi-mi.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u2-t1",
+      "topicTitle": "乘法的引入与 2、4、5、8 口诀",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第二单元 乘法、除法（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "表内乘法一",
+          "href": "../小学/表内乘法一.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "乘除巧算",
+          "href": "../拔高区/qiao-suan-cheng-chu.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u2-t2",
+      "topicTitle": "平均分与除法算式",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第二单元 乘法、除法（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "表内除法一",
+          "href": "../小学/表内除法一.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u2-t3",
+      "topicTitle": "倍的初步认识",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第二单元 乘法、除法（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "倍的认识",
+          "href": "../小学/倍的认识.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "倍数问题",
+          "href": "../拔高区/bei-shu-wen-ti.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u3-t1",
+      "topicTitle": "数据收集与分类统计表",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第三单元 统计（条形统计图初步）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "数据收集整理",
+          "href": "../小学/数据收集整理.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u3-t2",
+      "topicTitle": "条形统计图（一）",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第三单元 统计（条形统计图初步）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "条形统计图",
+          "href": "../小学/条形统计图.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u4-t1",
+      "topicTitle": "3、6、7、9 的乘法口诀",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第四单元 乘法、除法（二）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "表内乘法二",
+          "href": "../小学/表内乘法二.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u4-t2",
+      "topicTitle": "表内除法综合应用",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第四单元 乘法、除法（二）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "表内除法二",
+          "href": "../小学/表内除法二.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u4-t3",
+      "topicTitle": "有余数的除法（余数小于除数）",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第四单元 乘法、除法（二）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "有余数的除法",
+          "href": "../小学/有余数的除法.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "有余数除法（拔高）",
+          "href": "../拔高区/you-yu-shu-chu-fa.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u5-t1",
+      "topicTitle": "角与直角的初步认识",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（角与长正方体）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "角的初步认识",
+          "href": "../小学/角的初步认识.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u5-t2",
+      "topicTitle": "长方形、正方形的特征",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（角与长正方体）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "长方形和正方形",
+          "href": "../小学/长方形和正方形.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u5-t3",
+      "topicTitle": "正方体与长方体（面、棱、顶点）",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（角与长正方体）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "长方体和正方体",
+          "href": "../小学/长方体和正方体.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "图形折叠游戏",
+          "href": "../游戏/图形折叠.html",
+          "zone": "game"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u6-t1",
+      "topicTitle": "观察物体（前后左右）",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第六单元 整理与提高",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "观察物体一",
+          "href": "../小学/观察物体一.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s1-u6-t2",
+      "topicTitle": "幻方与趣味数独",
+      "grade": 2,
+      "semester": 1,
+      "unitTitle": "第六单元 整理与提高",
+      "status": "partial",
+      "links": [
+        {
+          "label": "数独",
+          "href": "../游戏/数独.html",
+          "zone": "game"
+        },
+        {
+          "label": "数学数独游戏",
+          "href": "../游戏/数学数独.html",
+          "zone": "game"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u1-t1",
+      "topicTitle": "分拆成几个几加几个几",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（表内乘除与混合）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "混合运算",
+          "href": "../小学/混合运算.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u1-t2",
+      "topicTitle": "相差多少与简单应用",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（表内乘除与混合）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "有余数的除法",
+          "href": "../拔高区/you-yu-shu-chu-fa.html",
+          "zone": "boost"
+        },
+        {
+          "label": "和差问题",
+          "href": "../拔高区/he-cha-wen-ti.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u2-t1",
+      "topicTitle": "千以内数的读写与组成",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第二单元 千以内数的认识与表达",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "万以内数的认识",
+          "href": "../小学/万以内数的认识.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u2-t2",
+      "topicTitle": "万以内数的大小比较与估算",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第二单元 千以内数的认识与表达",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "估算",
+          "href": "../拔高区/gu-suan.html",
+          "zone": "boost"
+        },
+        {
+          "label": "万以内数的认识",
+          "href": "../小学/万以内数的认识.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u3-t1",
+      "topicTitle": "认识几时几分",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第三单元 时间的初步认识（二）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "认识时间",
+          "href": "../小学/认识时间.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u3-t2",
+      "topicTitle": "时、分、秒与时间计算",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第三单元 时间的初步认识（二）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "时分秒",
+          "href": "../小学/时分秒.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "计算时间（拔高）",
+          "href": "../拔高区/ji-suan-shi-jian.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u4-t1",
+      "topicTitle": "三位数加减法（口算与竖式）",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第四单元 三位数的加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "万以内加减法一",
+          "href": "../小学/万以内加减法一.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u4-t2",
+      "topicTitle": "连续进位与退位加减",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第四单元 三位数的加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "万以内加减法二",
+          "href": "../小学/万以内加减法二.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u4-t3",
+      "topicTitle": "三位数加减法巧算",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第四单元 三位数的加减法",
+      "status": "partial",
+      "links": [
+        {
+          "label": "加减巧算",
+          "href": "../拔高区/qiao-suan-jia-jian.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u5-t1",
+      "topicTitle": "轻与重：克和千克",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第五单元 质量的初步认识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "克和千克",
+          "href": "../小学/克和千克.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u5-t2",
+      "topicTitle": "简易天平与等量代换启蒙",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第五单元 质量的初步认识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "等量代换",
+          "href": "../拔高区/deng-liang-dai-huan.html",
+          "zone": "boost"
+        },
+        {
+          "label": "克和千克",
+          "href": "../小学/克和千克.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u6-t1",
+      "topicTitle": "东南西北与简单位置方向",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第六单元 几何小实践（方向与三角形）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "位置与方向一",
+          "href": "../小学/位置与方向一.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u6-t2",
+      "topicTitle": "锐角、直角、钝角与三角形",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第六单元 几何小实践（方向与三角形）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "三角形",
+          "href": "../小学/三角形.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g2s2-u6-t3",
+      "topicTitle": "简单推理与找规律",
+      "grade": 2,
+      "semester": 2,
+      "unitTitle": "第六单元 几何小实践（方向与三角形）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "推理",
+          "href": "../小学/推理.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "逻辑推理（拔高）",
+          "href": "../拔高区/luo-ji-tui-li.html",
+          "zone": "boost"
+        },
+        {
+          "label": "逻辑推理游戏",
+          "href": "../游戏/逻辑推理.html",
+          "zone": "game"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u1-t1",
+      "topicTitle": "小复习与带括号混合运算",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第一单元 复习与提高（四则运算入门）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "混合运算",
+          "href": "../小学/混合运算.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u1-t2",
+      "topicTitle": "连乘、连除与计算游戏",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第一单元 复习与提高（四则运算入门）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "凑24点",
+          "href": "../游戏/凑24点.html",
+          "zone": "game"
+        },
+        {
+          "label": "巧算24点",
+          "href": "../拔高区/qiao-suan-24-dian.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u2-t1",
+      "topicTitle": "整十整百数乘一位数",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第二单元 用一位数乘",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "多位数乘一位数",
+          "href": "../小学/多位数乘一位数.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u2-t2",
+      "topicTitle": "两、三位数乘一位数笔算",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第二单元 用一位数乘",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "多位数乘一位数",
+          "href": "../小学/多位数乘一位数.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u2-t3",
+      "topicTitle": "一位数乘法的估算与倍的应用",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第二单元 用一位数乘",
+      "status": "partial",
+      "links": [
+        {
+          "label": "倍数问题",
+          "href": "../拔高区/bei-shu-wen-ti.html",
+          "zone": "boost"
+        },
+        {
+          "label": "估算（拔高）",
+          "href": "../拔高区/gu-suan.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u3-t1",
+      "topicTitle": "年、月、日与大小月记忆",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第三单元 时间的初步认识（三）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "年月日",
+          "href": "../小学/年月日.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u3-t2",
+      "topicTitle": "平年与闰年的判断",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第三单元 时间的初步认识（三）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "年月日",
+          "href": "../小学/年月日.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u3-t3",
+      "topicTitle": "经过天数与时间计算",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第三单元 时间的初步认识（三）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "计算时间的学问",
+          "href": "../拔高区/ji-suan-shi-jian.html",
+          "zone": "boost"
+        },
+        {
+          "label": "年月日",
+          "href": "../小学/年月日.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u4-t1",
+      "topicTitle": "一位数除两、三位数笔算",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第四单元 用一位数除",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "除数是一位数的除法",
+          "href": "../小学/除数是一位数的除法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u4-t2",
+      "topicTitle": "商中间和末尾有 0 的除法",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第四单元 用一位数除",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "除数是一位数的除法",
+          "href": "../小学/除数是一位数的除法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u4-t3",
+      "topicTitle": "单价、数量、总价关系",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第四单元 用一位数除",
+      "status": "missing",
+      "links": []
+    },
+    {
+      "topicId": "math-g3s1-u5-t1",
+      "topicTitle": "千米、分米、毫米的认识",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（长度单位与面积初步）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "测量",
+          "href": "../小学/测量.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u5-t2",
+      "topicTitle": "轴对称图形",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（长度单位与面积初步）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "图形的运动一",
+          "href": "../小学/图形的运动一.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u5-t3",
+      "topicTitle": "长方形与正方形面积初步",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（长度单位与面积初步）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "面积",
+          "href": "../小学/面积.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "巧求面积",
+          "href": "../拔高区/qiao-qiu-mian-ji.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u6-t1",
+      "topicTitle": "分段与植树问题入门",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第六单元 整理与提高（植树与周期问题）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "植树问题",
+          "href": "../小学/植树问题.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "植树问题（拔高）",
+          "href": "../拔高区/zhi-shu-wen-ti.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s1-u6-t2",
+      "topicTitle": "周期问题与余数应用",
+      "grade": 3,
+      "semester": 1,
+      "unitTitle": "第六单元 整理与提高（植树与周期问题）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "周期问题",
+          "href": "../拔高区/zhou-qi-wen-ti.html",
+          "zone": "boost"
+        },
+        {
+          "label": "找规律游戏",
+          "href": "../游戏/找规律.html",
+          "zone": "game"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u1-t1",
+      "topicTitle": "两步四则计算与括号运用",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（组合图形面积）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "四则运算",
+          "href": "../小学/四则运算.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u1-t2",
+      "topicTitle": "组合图形面积的割补法",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（组合图形面积）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "组合图形的面积",
+          "href": "../拔高区/zu-he-tu-xing-mian-ji.html",
+          "zone": "boost"
+        },
+        {
+          "label": "图形组合与分割",
+          "href": "../拔高区/tu-xing-zu-he-fen-ge.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u2-t1",
+      "topicTitle": "速度、时间、路程关系",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第二单元 用两位数乘除",
+      "status": "partial",
+      "links": [
+        {
+          "label": "相遇问题",
+          "href": "../拔高区/xiang-yu-wen-ti.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u2-t2",
+      "topicTitle": "两位数乘两位数笔算",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第二单元 用两位数乘除",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "两位数乘两位数",
+          "href": "../小学/两位数乘两位数.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u2-t3",
+      "topicTitle": "除数是两位数的除法",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第二单元 用两位数乘除",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "除数是两位数的除法",
+          "href": "../小学/除数是两位数的除法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u3-t1",
+      "topicTitle": "条形统计图（二）与刻度选择",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第三单元 统计（条形统计图二）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "条形统计图",
+          "href": "../小学/条形统计图.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u3-t2",
+      "topicTitle": "复式统计表解读",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第三单元 统计（条形统计图二）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "复式统计表",
+          "href": "../小学/复式统计表.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u4-t1",
+      "topicTitle": "整体与部分、几分之一",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第四单元 分数的初步认识（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "分数是什么",
+          "href": "../小学/分数是什么.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u4-t2",
+      "topicTitle": "几分之几与简单大小比较",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第四单元 分数的初步认识（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "分数是什么",
+          "href": "../小学/分数是什么.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u5-t1",
+      "topicTitle": "有序搭配与排列组合",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第五单元 计算器与数学广场",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "搭配",
+          "href": "../小学/搭配.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "搭配二",
+          "href": "../小学/搭配二.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "搭配的学问",
+          "href": "../拔高区/da-pei-de-xue-wen.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u5-t2",
+      "topicTitle": "集合与包含排除初步",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第五单元 计算器与数学广场",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "集合",
+          "href": "../小学/集合.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "包含排除问题",
+          "href": "../拔高区/bao-han-pai-chu.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u6-t1",
+      "topicTitle": "长方形和正方形周长",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第六单元 几何小实践（周长）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "长方形和正方形",
+          "href": "../小学/长方形和正方形.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "巧求周长",
+          "href": "../拔高区/qiao-qiu-zhou-chang.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g3s2-u6-t2",
+      "topicTitle": "巧求不规则图形周长",
+      "grade": 3,
+      "semester": 2,
+      "unitTitle": "第六单元 几何小实践（周长）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "巧求周长",
+          "href": "../拔高区/qiao-qiu-zhou-chang.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u1-t1",
+      "topicTitle": "加减与乘除各部分关系",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第一单元 复习与提高（加减乘除关系）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "四则运算",
+          "href": "../小学/四则运算.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u1-t2",
+      "topicTitle": "同分母分数加减入门",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第一单元 复习与提高（加减乘除关系）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "分数的加法和减法",
+          "href": "../小学/分数的加法和减法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u2-t1",
+      "topicTitle": "大数的认识与读写",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第二单元 数与量（大数与单位换算）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "大数的认识",
+          "href": "../小学/大数的认识.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u2-t2",
+      "topicTitle": "公顷和平方千米",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第二单元 数与量（大数与单位换算）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "公顷和平方千米",
+          "href": "../小学/公顷和平方千米.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u2-t3",
+      "topicTitle": "吨、升与毫升的认识",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第二单元 数与量（大数与单位换算）",
+      "status": "missing",
+      "links": []
+    },
+    {
+      "topicId": "math-g4s1-u3-t1",
+      "topicTitle": "分数的大小比较与等值分数",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第三单元 分数的初步认识（二）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "分数的意义和性质",
+          "href": "../小学/分数的意义和性质.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u3-t2",
+      "topicTitle": "分数的加减计算",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第三单元 分数的初步认识（二）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "分数的加法和减法",
+          "href": "../小学/分数的加法和减法.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "分数巧算",
+          "href": "../拔高区/fen-shu-qiao-suan.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u4-t1",
+      "topicTitle": "三步计算式题与四则顺序",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第四单元 整数的四则运算",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "四则运算",
+          "href": "../小学/四则运算.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u4-t2",
+      "topicTitle": "运算定律（交换、结合、分配律）",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第四单元 整数的四则运算",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "运算定律",
+          "href": "../小学/运算定律.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "乘除巧算",
+          "href": "../拔高区/qiao-suan-cheng-chu.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u4-t3",
+      "topicTitle": "逆推与树状算图（还原问题）",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第四单元 整数的四则运算",
+      "status": "partial",
+      "links": [
+        {
+          "label": "还原问题",
+          "href": "../拔高区/huan-yuan-wen-ti.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u5-t1",
+      "topicTitle": "圆的初步认识",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（圆与角的度量）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "圆",
+          "href": "../小学/圆.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "圆的周长与弧长",
+          "href": "../拔高区/yuan-zhou-chang-hu-chang.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u5-t2",
+      "topicTitle": "射线、直线与角的度量",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（圆与角的度量）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "角的度量",
+          "href": "../小学/角的度量.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u5-t3",
+      "topicTitle": "角的计算与平角周角",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（圆与角的度量）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "角度的计算",
+          "href": "../拔高区/jiao-du-ji-suan.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u6-t1",
+      "topicTitle": "和差与和倍问题",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第六单元 整理与提高（大数与综合）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "和倍问题",
+          "href": "../拔高区/he-bei-wen-ti.html",
+          "zone": "boost"
+        },
+        {
+          "label": "差倍问题",
+          "href": "../拔高区/cha-bei-wen-ti.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s1-u6-t2",
+      "topicTitle": "三位数乘两位数拓展",
+      "grade": 4,
+      "semester": 1,
+      "unitTitle": "第六单元 整理与提高（大数与综合）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "三位数乘两位数",
+          "href": "../小学/三位数乘两位数.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u1-t1",
+      "topicTitle": "减法与除法运算性质",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（整数运算性质）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "运算定律",
+          "href": "../小学/运算定律.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u1-t2",
+      "topicTitle": "乘除巧算技巧",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（整数运算性质）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "乘除巧算",
+          "href": "../拔高区/qiao-suan-cheng-chu.html",
+          "zone": "boost"
+        },
+        {
+          "label": "运算定律",
+          "href": "../小学/运算定律.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u2-t1",
+      "topicTitle": "小数的意义与读写",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第二单元 小数的认识与加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "小数的初步认识",
+          "href": "../小学/小数的初步认识.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u2-t2",
+      "topicTitle": "小数的性质与小数点移动",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第二单元 小数的认识与加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "小数的意义和性质",
+          "href": "../小学/小数的意义和性质.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u2-t3",
+      "topicTitle": "小数加减法与简便运算",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第二单元 小数的认识与加减法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "小数加减法",
+          "href": "../小学/小数加减法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u3-t1",
+      "topicTitle": "折线统计图的绘制与解读",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第三单元 统计（折线统计图）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "折线统计图",
+          "href": "../小学/折线统计图.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u3-t2",
+      "topicTitle": "变化趋势分析与预测",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第三单元 统计（折线统计图）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "折线统计图",
+          "href": "../小学/折线统计图.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u4-t1",
+      "topicTitle": "垂直、平行与点到直线距离",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第四单元 几何小实践（垂直与平行）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "平行四边形和梯形",
+          "href": "../小学/平行四边形和梯形.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u4-t2",
+      "topicTitle": "观察物体（三视图入门）",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第四单元 几何小实践（垂直与平行）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "观察物体二",
+          "href": "../小学/观察物体二.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "观察物体（三）",
+          "href": "../小学/观察物体三.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u5-t1",
+      "topicTitle": "鸡兔同笼与假设法",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第五单元 整理与提高（问题解决与位置）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "鸡兔同笼",
+          "href": "../小学/鸡兔同笼.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "鸡兔同笼（拔高）",
+          "href": "../拔高区/ji-tu-tong-long.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u5-t2",
+      "topicTitle": "位置与方向（二）",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第五单元 整理与提高（问题解决与位置）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "位置与方向二",
+          "href": "../小学/位置与方向二.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g4s2-u5-t3",
+      "topicTitle": "图形的平移与旋转",
+      "grade": 4,
+      "semester": 2,
+      "unitTitle": "第五单元 整理与提高（问题解决与位置）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "图形的运动二",
+          "href": "../小学/图形的运动二.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "图形变换（拔高）",
+          "href": "../拔高区/tu-xing-bian-huan.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u1-t1",
+      "topicTitle": "符号表示数与小数复习",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第一单元 复习与提高（符号表示数）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "小数的意义和性质",
+          "href": "../小学/小数的意义和性质.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u1-t2",
+      "topicTitle": "数对与位置表示",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第一单元 复习与提高（符号表示数）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "位置数对",
+          "href": "../小学/位置数对.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u2-t1",
+      "topicTitle": "小数乘整数与小数乘小数",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第二单元 小数乘除法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "小数乘法",
+          "href": "../小学/小数乘法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u2-t2",
+      "topicTitle": "小数除法与商的近似值",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第二单元 小数乘除法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "小数除法",
+          "href": "../小学/小数除法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u2-t3",
+      "topicTitle": "小数混合运算与巧算",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第二单元 小数乘除法",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "小数乘法",
+          "href": "../小学/小数乘法.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u3-t1",
+      "topicTitle": "平均数的意义与计算",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第三单元 统计（平均数）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "平均数与条形统计图",
+          "href": "../小学/平均数与条形统计图.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u3-t2",
+      "topicTitle": "平均数应用与对比分析",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第三单元 统计（平均数）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "平均数问题",
+          "href": "../拔高区/ping-jun-shu-wen-ti.html",
+          "zone": "boost"
+        },
+        {
+          "label": "平均数与条形统计图",
+          "href": "../小学/平均数与条形统计图.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u4-t1",
+      "topicTitle": "用字母表示数与化简求值",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第四单元 简易方程（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "简易方程",
+          "href": "../小学/简易方程.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u4-t2",
+      "topicTitle": "解简易方程与等式性质",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第四单元 简易方程（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "简易方程",
+          "href": "../小学/简易方程.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u4-t3",
+      "topicTitle": "列方程解决问题",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第四单元 简易方程（一）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "方程问题",
+          "href": "../拔高区/fang-cheng-ying-yong.html",
+          "zone": "boost"
+        },
+        {
+          "label": "简易方程",
+          "href": "../小学/简易方程.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u5-t1",
+      "topicTitle": "平行四边形的面积",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（多边形面积）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "多边形的面积",
+          "href": "../小学/多边形的面积.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u5-t2",
+      "topicTitle": "三角形与梯形的面积",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（多边形面积）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "多边形的面积",
+          "href": "../小学/多边形的面积.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "三角形面积（拔高）",
+          "href": "../拔高区/san-jiao-xing-mian-ji.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u5-t3",
+      "topicTitle": "组合图形面积计算",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第五单元 几何小实践（多边形面积）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "组合图形的面积",
+          "href": "../拔高区/zu-he-tu-xing-mian-ji.html",
+          "zone": "boost"
+        },
+        {
+          "label": "巧求面积",
+          "href": "../拔高区/qiao-qiu-mian-ji.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u6-t1",
+      "topicTitle": "事件的可能性大小",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第六单元 整理与提高（时间与可能性）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "可能性",
+          "href": "../小学/可能性.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s1-u6-t2",
+      "topicTitle": "统筹优化与打电话策略",
+      "grade": 5,
+      "semester": 1,
+      "unitTitle": "第六单元 整理与提高（时间与可能性）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "优化",
+          "href": "../小学/优化.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "打电话",
+          "href": "../小学/打电话.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "取胜妙策",
+          "href": "../拔高区/qu-sheng-miao-ce.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u1-t1",
+      "topicTitle": "因数与倍数复习",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（自然数与方程）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "因数与倍数",
+          "href": "../小学/因数与倍数.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u1-t2",
+      "topicTitle": "复杂方程与相遇追及问题",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第一单元 复习与提高（自然数与方程）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "相遇问题",
+          "href": "../拔高区/xiang-yu-wen-ti.html",
+          "zone": "boost"
+        },
+        {
+          "label": "列车过桥",
+          "href": "../拔高区/lie-che-guo-qiao.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u2-t1",
+      "topicTitle": "正数、负数与 0 的意义",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第二单元 正数和负数的初步认识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "负数",
+          "href": "../小学/负数.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u2-t2",
+      "topicTitle": "数轴与正负数大小比较",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第二单元 正数和负数的初步认识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "负数",
+          "href": "../小学/负数.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u3-t1",
+      "topicTitle": "列方程解和倍差倍问题",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第三单元 简易方程（二）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "和倍问题",
+          "href": "../拔高区/he-bei-wen-ti.html",
+          "zone": "boost"
+        },
+        {
+          "label": "年龄问题",
+          "href": "../拔高区/nian-ling-wen-ti.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u3-t2",
+      "topicTitle": "列方程解行程与相遇问题",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第三单元 简易方程（二）",
+      "status": "partial",
+      "links": [
+        {
+          "label": "追及问题",
+          "href": "../拔高区/zhui-ji-wen-ti.html",
+          "zone": "boost"
+        },
+        {
+          "label": "相遇问题",
+          "href": "../拔高区/xiang-yu-wen-ti.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u4-t1",
+      "topicTitle": "长方体与正方体展开图及表面积",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第四单元 几何小实践（长正方体体积与表面积）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "长方体和正方体",
+          "href": "../小学/长方体和正方体.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "长正方体表面积（拔高）",
+          "href": "../拔高区/chang-zheng-fang-ti-biao-mian-ji.html",
+          "zone": "boost"
+        },
+        {
+          "label": "图形折叠游戏",
+          "href": "../游戏/图形折叠.html",
+          "zone": "game"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u4-t2",
+      "topicTitle": "体积单位、体积与容积计算",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第四单元 几何小实践（长正方体体积与表面积）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "长方体和正方体",
+          "href": "../小学/长方体和正方体.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u4-t3",
+      "topicTitle": "不规则物体体积（排水法）",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第四单元 几何小实践（长正方体体积与表面积）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "不规则物体体积",
+          "href": "../拔高区/bu-gui-ze-ti-ji.html",
+          "zone": "boost"
+        },
+        {
+          "label": "长方体和正方体",
+          "href": "../小学/长方体和正方体.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u5-t1",
+      "topicTitle": "分数乘除拓展",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第五单元 可能性与比和比例初识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "分数乘法",
+          "href": "../小学/分数乘法.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "分数应用",
+          "href": "../拔高区/fen-shu-ying-yong.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u5-t2",
+      "topicTitle": "比和比例初识",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第五单元 可能性与比和比例初识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "比",
+          "href": "../小学/比.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "比例",
+          "href": "../小学/比例.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "按比例分配",
+          "href": "../拔高区/an-bi-li-fen-pei.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u5-t3",
+      "topicTitle": "图形的运动（旋转与对称）",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第五单元 可能性与比和比例初识",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "图形的运动三",
+          "href": "../小学/图形的运动三.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u6-t1",
+      "topicTitle": "数与形规律探究",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第六单元 总复习（数与形及数学广角）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "数与形",
+          "href": "../小学/数与形.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "等差求和",
+          "href": "../拔高区/deng-cha-qiu-he.html",
+          "zone": "boost"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u6-t2",
+      "topicTitle": "鸽巢问题（抽屉原理）",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第六单元 总复习（数与形及数学广角）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "鸽巢问题",
+          "href": "../小学/鸽巢问题.html",
+          "zone": "ordinary"
+        }
+      ]
+    },
+    {
+      "topicId": "math-g5s2-u6-t3",
+      "topicTitle": "扇形统计图与百分数衔接",
+      "grade": 5,
+      "semester": 2,
+      "unitTitle": "第六单元 总复习（数与形及数学广角）",
+      "status": "mapped",
+      "links": [
+        {
+          "label": "扇形统计图",
+          "href": "../小学/扇形统计图.html",
+          "zone": "ordinary"
+        },
+        {
+          "label": "百分数二",
+          "href": "../小学/百分数二.html",
+          "zone": "ordinary"
+        }
+      ]
+    }
+  ]
+}

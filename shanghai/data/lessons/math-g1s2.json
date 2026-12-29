@@ -1,0 +1,328 @@
+{
+  "subject": "math",
+  "grade": 1,
+  "semester": 2,
+  "edition": "沪教版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "math-g1s2-u2-l1",
+      "unitId": "math-g1s2-u2",
+      "title": "100 以内的数与认识人民币",
+      "durationMin": 8,
+      "summary": "读懂 100 以内数的组成，掌握 1 元 = 10 角、1 角 = 10 分。",
+      "visualKey": "math-place-value",
+      "vizLinks": [
+        {
+          "label": "100 以内数的认识",
+          "href": "../小学/100以内数的认识.html"
+        },
+        {
+          "label": "认识人民币",
+          "href": "../小学/认识人民币.html"
+        }
+      ],
+      "preview": {
+        "question": "3 个十和 7 个一合起来是多少？",
+        "visualKey": "math-place-value",
+        "emoji": "💯",
+        "options": [
+          "37",
+          "73",
+          "10"
+        ],
+        "hint": "十位上是 3，个位上是 7。",
+        "answerReveal": "3 个十是 30，加上 7 个一，合起来就是 37！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "十位和个位",
+          "content": "两位数左边是十位，表示几个十；右边是个位，表示几个一。",
+          "tip": "读数写数都从高位开始。"
+        },
+        {
+          "title": "人民币小换算",
+          "content": "1 元 = 10 角，1 角 = 10 分。买东西付钱要看清单位。",
+          "tip": "1 元纸币能换 10 张 1 角。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s2-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "1 张 1 元可以换几张 5 角？",
+          "speakText": "1 张 1 元可以换几张 5 角？",
+          "options": [
+            "2 张",
+            "5 张",
+            "10 张",
+            "1 张"
+          ],
+          "answer": "2 张",
+          "explanation": "1 元 = 10 角，5 角 + 5 角 = 10 角，所以能换 2 张 5 角。"
+        },
+        {
+          "id": "math-g1s2-u2-l1-q2",
+          "type": "fill_blank",
+          "prompt": "6 个十和 4 个一组成的数是 ______。",
+          "speakText": "6 个十和 4 个一组成的数是多少？",
+          "answer": "64",
+          "explanation": "十位写 6，个位写 4，合起来是 64。"
+        },
+        {
+          "id": "math-g1s2-u2-l1-q3",
+          "type": "true_false",
+          "prompt": "数字 55 里的两个“5”表示的意思一样。",
+          "speakText": "判断对错：数字 55 里的两个 5 表示的意思一样。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "左边的 5 在十位上，表示 5 个十；右边的 5 在个位上，表示 5 个一。"
+        },
+        {
+          "id": "math-g1s2-u2-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把相等的人民币金额连成一对：",
+          "speakText": "把相等的人民币金额连成一对。",
+          "pairs": [
+            {
+              "left": "1 元",
+              "right": "10 角",
+              "emoji": "🪙"
+            },
+            {
+              "left": "1 角",
+              "right": "10 分",
+              "emoji": "💰"
+            },
+            {
+              "left": "2 元",
+              "right": "20 角",
+              "emoji": "💵"
+            },
+            {
+              "left": "1 元 5 角",
+              "right": "15 角",
+              "emoji": "🛍️"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "牢记 1 元 = 10 角、1 角 = 10 分，就能轻松换算啦。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "数的组成",
+          "back": "十位上是几表示几个十，个位是几表示几个一。",
+          "emoji": "🔢"
+        },
+        {
+          "front": "人民币单位",
+          "back": "1 元 = 10 角，1 角 = 10 分。",
+          "emoji": "💴"
+        }
+      ],
+      "parentPrompt": "去超市买小东西时，让孩子试试用“几元几角”口头算一算怎么付钱！"
+    },
+    {
+      "id": "math-g1s2-u3-l1",
+      "unitId": "math-g1s2-u3",
+      "title": "认识钟表：整时与半时",
+      "durationMin": 7,
+      "summary": "认识时针和分针，学会看懂整时和半时。",
+      "visualKey": "math-clock-calendar",
+      "vizLinks": [
+        {
+          "label": "认识钟表互动",
+          "href": "../小学/认识钟表.html"
+        },
+        {
+          "label": "认识时间",
+          "href": "../小学/认识时间.html"
+        }
+      ],
+      "preview": {
+        "question": "钟面上又短又粗的是时针，又细又长的是？",
+        "visualKey": "math-clock-calendar",
+        "emoji": "⏰",
+        "options": [
+          "分针",
+          "数字",
+          "闹铃"
+        ],
+        "hint": "它走得比时针快一些。",
+        "answerReveal": "又细又长的是分针！它指着 12 就是整时。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "整时怎么看",
+          "content": "分针指着 12，时针指着几，就是几时。",
+          "tip": "长针指 12，短针指几就几时。"
+        },
+        {
+          "title": "半时怎么看",
+          "content": "分针指着 6，时针走过几，就是几时半。",
+          "tip": "长针指 6，就是“半”啦。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s2-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "分针指着 12，时针指着 8，现在是（ ）。",
+          "speakText": "分针指着 12，时针指着 8，现在是几点？",
+          "options": [
+            "8 时",
+            "12 时",
+            "8 时半",
+            "7 时半"
+          ],
+          "answer": "8 时",
+          "explanation": "分针指着 12 表示整时，时针指着 8 就是 8 时。"
+        },
+        {
+          "id": "math-g1s2-u3-l1-q2",
+          "type": "true_false",
+          "prompt": "分针指着 6，时针在 9 和 10 中间，现在是 9 时半。",
+          "speakText": "判断对错：分针指着 6，时针在 9 和 10 中间，现在是 9 时半。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "时针刚走过 9，分针指着 6，所以是 9 时半。"
+        },
+        {
+          "id": "math-g1s2-u3-l1-q3",
+          "type": "fill_blank",
+          "prompt": "晚上 8 时过了 1 小时，是晚上 ______ 时。",
+          "speakText": "晚上 8 时过了 1 小时，是晚上几时？",
+          "answer": "9",
+          "explanation": "8 + 1 = 9，再过 1 小时是晚上 9 时。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "看整时口诀",
+          "back": "分针指 12，时针指几就是几时。",
+          "emoji": "🕛"
+        },
+        {
+          "front": "看半时口诀",
+          "back": "分针指 6，时针走过几就是几时半。",
+          "emoji": "🕡"
+        }
+      ],
+      "parentPrompt": "今天起床、吃饭、睡觉时，请孩子报一报钟面上是“几时”还是“几时半”！"
+    },
+    {
+      "id": "math-g1s2-u5-l1",
+      "unitId": "math-g1s2-u5",
+      "title": "平面图形与长度测量（厘米、米）",
+      "durationMin": 8,
+      "summary": "认识长方形、正方形、三角形和圆，学会用直尺量厘米、认识米。",
+      "visualKey": "math-measure-ruler",
+      "vizLinks": [
+        {
+          "label": "认识图形二",
+          "href": "../小学/认识图形二.html"
+        },
+        {
+          "label": "长度单位",
+          "href": "../小学/长度单位.html"
+        },
+        {
+          "label": "找规律游戏",
+          "href": "../游戏/找规律.html"
+        }
+      ],
+      "preview": {
+        "question": "量一支铅笔的长度，一般用哪个单位更合适？",
+        "visualKey": "math-measure-ruler",
+        "emoji": "📏",
+        "options": [
+          "厘米",
+          "米",
+          "元"
+        ],
+        "hint": "铅笔大概和你的直尺差不多长哦。",
+        "answerReveal": "铅笔比较短，用“厘米”量最合适！教室长度才用“米”。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四个平面图形",
+          "content": "长方形、正方形有 4 条边，三角形有 3 条边，圆的边弯弯的。",
+          "tip": "从积木脸上印出来的就是平面图形。"
+        },
+        {
+          "title": "直尺测量从 0 开始",
+          "content": "量长度时把物体一端对齐 0 刻度，另一端对准几就是几厘米。1 米 = 100 厘米。",
+          "tip": "1 米大约是小朋友张开双臂的长度。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s2-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "红领巾展开后的形状通常是（ ）。",
+          "speakText": "红领巾展开后的形状通常是什么图形？",
+          "options": [
+            "三角形",
+            "长方形",
+            "正方形",
+            "圆"
+          ],
+          "answer": "三角形",
+          "explanation": "红领巾有 3 条直直的边和 3 个角，是三角形。"
+        },
+        {
+          "id": "math-g1s2-u5-l1-q2",
+          "type": "single_choice",
+          "prompt": "1 米等于多少厘米？",
+          "speakText": "1 米等于多少厘米？",
+          "options": [
+            "100 厘米",
+            "10 厘米",
+            "50 厘米",
+            "1000 厘米"
+          ],
+          "answer": "100 厘米",
+          "explanation": "1 米 = 100 厘米。"
+        },
+        {
+          "id": "math-g1s2-u5-l1-q3",
+          "type": "order_sequence",
+          "prompt": "用直尺量橡皮的长度，把正确步骤排一排：",
+          "speakText": "用直尺量橡皮的长度，把正确步骤排一排。",
+          "items": [
+            "看橡皮右端对着几，读出几厘米",
+            "把橡皮放平，贴紧直尺边",
+            "把橡皮左端对齐 0 刻度"
+          ],
+          "correctOrder": [
+            "把橡皮放平，贴紧直尺边",
+            "把橡皮左端对齐 0 刻度",
+            "看橡皮右端对着几，读出几厘米"
+          ],
+          "answer": "ordered",
+          "explanation": "量长度先放平，一端对准 0 刻度，再读另一端的刻度。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "1 米 = ?",
+          "back": "1 米 = 100 厘米。",
+          "emoji": "📏"
+        },
+        {
+          "front": "三角形特点",
+          "back": "有 3 条直边和 3 个尖尖的角。",
+          "emoji": "🔺"
+        }
+      ],
+      "parentPrompt": "拿一把小尺子，和孩子一起量一量遥控器、汤勺分别有多少厘米吧！"
+    }
+  ]
+}

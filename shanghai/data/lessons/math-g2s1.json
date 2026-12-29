@@ -1,0 +1,319 @@
+{
+  "subject": "math",
+  "grade": 2,
+  "semester": 1,
+  "edition": "沪教版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "math-g2s1-u2-l1",
+      "unitId": "math-g2s1-u2",
+      "title": "乘法口诀与平均分",
+      "durationMin": 9,
+      "summary": "理解“几个几相加”可以用乘法计算，认识平均分与除法算式的关系。",
+      "visualKey": "math-mult-div",
+      "vizLinks": [
+        {
+          "label": "表内乘法（一）",
+          "href": "../小学/表内乘法一.html"
+        },
+        {
+          "label": "表内除法（一）",
+          "href": "../小学/表内除法一.html"
+        }
+      ],
+      "preview": {
+        "question": "每盘放 4 个苹果，放了 3 盘，用哪个算式算总数最简便？",
+        "visualKey": "math-mult-div",
+        "emoji": "🍎",
+        "options": [
+          "4 × 3",
+          "4 + 3",
+          "4 - 3"
+        ],
+        "hint": "3 个 4 相加，可以用乘法哦！",
+        "answerReveal": "4 × 3 = 12（个）！相同加数连加写成乘法最简便。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "乘法是几个几相加",
+          "content": "求 5 个 4 相加的和，写成 5 × 4 = 20，用口诀“四五二十”。",
+          "tip": "熟背 2、4、5、8、10 乘法口诀。"
+        },
+        {
+          "title": "平均分用除法算",
+          "content": "把 12 颗糖平均分给 3 个小朋友，每人 12 ÷ 3 = 4（颗）。",
+          "tip": "想乘法口诀“三四十二”就能算出商。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s1-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "计算 8 × 4 的结果是（ ）。",
+          "speakText": "计算 8 乘 4 的结果是多少？",
+          "options": [
+            "12",
+            "24",
+            "32",
+            "36"
+          ],
+          "answer": "32",
+          "explanation": "用乘法口诀“四八三十二”，所以 8 × 4 = 32。"
+        },
+        {
+          "id": "math-g2s1-u2-l1-q2",
+          "type": "fill_blank",
+          "prompt": "把 20 本书平均分给 5 个小组，每个小组分到 ______ 本。",
+          "speakText": "把 20 本书平均分给 5 个小组，每个小组分到几本？",
+          "answer": "4",
+          "explanation": "20 ÷ 5 = 4（本），想口诀“四五二十”。"
+        },
+        {
+          "id": "math-g2s1-u2-l1-q3",
+          "type": "true_false",
+          "prompt": "4 + 4 + 4 + 4 + 4 可以写成乘法算式 4 × 5。",
+          "speakText": "判断对错：5 个 4 相加可以写成乘法算式 4 乘 5。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "共有 5 个相同的加数 4，写成乘法就是 4 × 5 或 5 × 4，结果都是 20。"
+        },
+        {
+          "id": "math-g2s1-u2-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把算式和对应的得数连成一对：",
+          "speakText": "把左边的乘除算式和右边的得数连成一对。",
+          "pairs": [
+            { "left": "5 × 6", "right": "30", "emoji": "✖️" },
+            { "left": "16 ÷ 4", "right": "4", "emoji": "➗" },
+            { "left": "2 × 8", "right": "16", "emoji": "🔢" }
+          ],
+          "answer": "matched",
+          "explanation": "5×6=30，16÷4=4，2×8=16。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "乘法和加法的关系",
+          "back": "几个相同的数相加，写成乘法最简单。",
+          "emoji": "✖️"
+        },
+        {
+          "front": "做除法的小秘密",
+          "back": "想乘法口诀，比如 16÷4 想“四四十六”。",
+          "emoji": "➗"
+        }
+      ],
+      "parentPrompt": "分水果时让孩子当小管家，用乘法算总数，再用除法平均分给家人！"
+    },
+    {
+      "id": "math-g2s1-u4-l1",
+      "unitId": "math-g2s1-u4",
+      "title": "有余数的除法小秘密",
+      "durationMin": 9,
+      "summary": "掌握 3、6、7、9 的乘法口诀，理解有余数除法中“余数必须比除数小”的规律。",
+      "visualKey": "math-remainder-div",
+      "vizLinks": [
+        {
+          "label": "表内乘法（二）",
+          "href": "../小学/表内乘法二.html"
+        },
+        {
+          "label": "有余数的除法",
+          "href": "../小学/有余数的除法.html"
+        }
+      ],
+      "preview": {
+        "question": "把 14 颗草莓每 4 颗装一盘，最多装满几盘？还剩几颗？",
+        "visualKey": "math-remainder-div",
+        "emoji": "🍓",
+        "options": [
+          "3 盘，剩 2 颗",
+          "2 盘，剩 6 颗",
+          "4 盘，剩 0 颗"
+        ],
+        "hint": "剩下的草莓如果还够装一盘，就还能继续分哦！",
+        "answerReveal": "14 ÷ 4 = 3（盘）…… 2（颗）。余数 2 必须比除数 4 小！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "什么是余数",
+          "content": "平均分后剩下的、不够再分一份的数叫做余数，如 14÷4=3……2。",
+          "tip": "记住：余数一定比除数小。"
+        },
+        {
+          "title": "验算有余数的除法",
+          "content": "可以用“除数 × 商 + 余数”看是不是等于被除数。",
+          "tip": "算完顺手口算检查一遍，准确率更高。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s1-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "计算 23 ÷ 6 的结果是（ ）。",
+          "speakText": "计算 23 除以 6 的结果是多少？",
+          "options": [
+            "3……5",
+            "4……1",
+            "2……11",
+            "3……4"
+          ],
+          "answer": "3……5",
+          "explanation": "6 × 3 = 18，23 - 18 = 5，且余数 5 < 6，所以是 3……5。"
+        },
+        {
+          "id": "math-g2s1-u4-l1-q2",
+          "type": "fill_blank",
+          "prompt": "在算式 □ ÷ 5 = 4 …… △ 中，余数 △ 最大可能是 ______。",
+          "speakText": "一个数除以 5 商 4 有余数，余数最大可能是几？",
+          "answer": "4",
+          "explanation": "余数必须比除数 5 小，比 5 小的最大整数是 4。"
+        },
+        {
+          "id": "math-g2s1-u4-l1-q3",
+          "type": "true_false",
+          "prompt": "在有余数的除法里，余数可以和除数一样大。",
+          "speakText": "判断对错：余数可以和除数一样大。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "如果余数和除数一样大，说明还能再分 1 份，所以余数必须小于除数。"
+        },
+        {
+          "id": "math-g2s1-u4-l1-q4",
+          "type": "order_sequence",
+          "prompt": "把计算 29 ÷ 7 的正确思考步骤排好序：",
+          "speakText": "把计算 29 除以 7 的正确步骤排好顺序。",
+          "items": [
+            "检查余数 1 < 7，写出 4……1",
+            "用 29 - 28 = 1 算出余数",
+            "想 7 的口诀，7×4=28 最接近 29"
+          ],
+          "correctOrder": [
+            "想 7 的口诀，7×4=28 最接近 29",
+            "用 29 - 28 = 1 算出余数",
+            "检查余数 1 < 7，写出 4……1"
+          ],
+          "answer": "ordered",
+          "explanation": "计算有余数除法：先试商（找乘积最接近但不超过被除数）→ 求余数 → 检查余数小于除数。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "余数铁律",
+          "back": "余数永远比除数小（余数 < 除数）。",
+          "emoji": "📏"
+        },
+        {
+          "front": "怎样检查算没算对",
+          "back": "除数 × 商 + 余数 = 被除数。",
+          "emoji": "✅"
+        }
+      ],
+      "parentPrompt": "拿 15 颗坚果或积木，让孩子试着每 4 个摆一堆，看看摆几堆、剩几个！"
+    },
+    {
+      "id": "math-g2s1-u5-l1",
+      "unitId": "math-g2s1-u5",
+      "title": "角、直角与长正方形",
+      "durationMin": 8,
+      "summary": "认识角有一个顶点和两条直边，学会辨认直角以及长方形、正方形的特征。",
+      "visualKey": "math-angles-shapes",
+      "vizLinks": [
+        {
+          "label": "角的初步认识",
+          "href": "../小学/角的初步认识.html"
+        },
+        {
+          "label": "长方形和正方形",
+          "href": "../小学/长方形和正方形.html"
+        }
+      ],
+      "preview": {
+        "question": "数学书封面上的 4 个角，都是什么角？",
+        "visualKey": "math-angles-shapes",
+        "emoji": "📐",
+        "options": [
+          "直角",
+          "弯弯的线",
+          "不是角"
+        ],
+        "hint": "用三角尺上最方正的那个角比一比！",
+        "answerReveal": "都是直角！长方形和正方形都有 4 个直角。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "角的组成与大小",
+          "content": "一个角有 1 个顶点和 2 条直边。角的大小看两条边张开得多大。",
+          "tip": "画出的边长短变了，角的大小不变。"
+        },
+        {
+          "title": "长方形与正方形",
+          "content": "长方形对边相等，正方形四条边都相等，它们都有 4 个直角。",
+          "tip": "正方形是特殊的长方形哦。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s1-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "一个角是由什么组成的？（ ）",
+          "speakText": "一个角是由什么组成的？",
+          "options": [
+            "1 个顶点和 2 条直边",
+            "2 个顶点和 1 条边",
+            "1 个顶点和 2 条弯边",
+            "3 个顶点和 3 条边"
+          ],
+          "answer": "1 个顶点和 2 条直边",
+          "explanation": "角有 1 个尖尖的顶点和从顶点出发的 2 条直直的边。"
+        },
+        {
+          "id": "math-g2s1-u5-l1-q2",
+          "type": "fill_blank",
+          "prompt": "一个长方形有 ______ 个直角。",
+          "speakText": "一个长方形有几个直角？",
+          "answer": "4",
+          "explanation": "长方形的四个角都是直角，一共 4 个。"
+        },
+        {
+          "id": "math-g2s1-u5-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的特征放进正确的图形框里（选“只有正方形”或“长方形和正方形都有”）：",
+          "speakText": "把下面的特征分给只有正方形还是两者都有。",
+          "bins": [
+            { "id": "square_only", "label": "只有正方形一定有", "emoji": "🟧" },
+            { "id": "both", "label": "长正方形都有", "emoji": "📐" }
+          ],
+          "cardAssignments": [
+            { "text": "四条边都相等", "emoji": "🟰", "binId": "square_only" },
+            { "text": "有 4 个直角", "emoji": "📏", "binId": "both" },
+            { "text": "有 4 条直边", "emoji": "✏️", "binId": "both" },
+            { "text": "邻边也一定相等", "emoji": "🔲", "binId": "square_only" }
+          ],
+          "answer": "classified",
+          "explanation": "长方形和正方形都有 4 条边和 4 个直角；正方形的特点是四条边（包括邻边）都相等。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "角的大小看什么",
+          "back": "看两条边张开的大小，和边的长短无关。",
+          "emoji": "📐"
+        },
+        {
+          "front": "长方形 vs 正方形",
+          "back": "都是 4 个直角；长方形对边等，正方形四边等。",
+          "emoji": "🟦"
+        }
+      ],
+      "parentPrompt": "拿一张三角尺在家里找一找 3 个直角，看看桌子、相框和地砖上有没有！"
+    }
+  ]
+}

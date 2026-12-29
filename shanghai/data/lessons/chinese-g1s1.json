@@ -1,0 +1,386 @@
+{
+  "subject": "chinese",
+  "grade": 1,
+  "semester": 1,
+  "edition": "统编版五四学制",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "chinese-g1s1-u1-l1",
+      "unitId": "chinese-g1s1-u1",
+      "title": "象形字：画出来的汉字",
+      "durationMin": 8,
+      "summary": "认识日、月、水、火等象形字，感受汉字像图画一样的趣味。",
+      "visualKey": "cn-poetry-scene",
+      "preview": {
+        "question": "猜一猜：圆圆的、里面有一横，像太阳的字是哪个？",
+        "visualKey": "cn-poetry-scene",
+        "emoji": "☀️",
+        "options": [
+          "日",
+          "月",
+          "水"
+        ],
+        "hint": "天亮了，太阳公公挂在天上。",
+        "answerReveal": "是“日”字！古人画了一个太阳，后来变成了今天的“日”。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "汉字像小图画",
+          "content": "日、月、水、火、山都是象形字，形状像它们表示的东西。",
+          "tip": "看字形，想画面，记住真轻松。"
+        },
+        {
+          "title": "基本笔画要写端正",
+          "content": "写汉字从横、竖、撇、捺开始，坐姿端正，手腕放松。",
+          "tip": "横平竖直，一笔一画慢慢写。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "小太阳和大山",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "红红的日，从大山后面慢慢升起来。",
+              "note": "“日”就是太阳，“山”像三座小山峰。"
+            },
+            {
+              "text": "清清的水，在石块中间哗啦啦地唱着歌。",
+              "note": "“水”像弯弯曲曲的小溪。"
+            },
+            {
+              "text": "晚上到了，弯弯的月挂在天上笑。",
+              "note": "“月”就像弯弯的小船。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s1-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "下面哪个字像三座连在一起的山峰？",
+          "speakText": "下面哪个字像三座连在一起的山峰？",
+          "options": [
+            "山",
+            "火",
+            "口",
+            "木"
+          ],
+          "answer": "山",
+          "explanation": "“山”字中间高、两边低，正好和连绵的山峰形状相似。"
+        },
+        {
+          "id": "chinese-g1s1-u1-l1-q2",
+          "type": "true_false",
+          "prompt": "“火”字是象形字，它的样子像燃烧的小火苗。",
+          "speakText": "判断对错：火字是象形字，它的样子像燃烧的小火苗。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "古人画出跳动的火苗，慢慢演变就成了今天的“火”字。"
+        },
+        {
+          "id": "chinese-g1s1-u1-l1-q3",
+          "type": "fill_blank",
+          "prompt": "晚上天上弯弯的、发光的是 ______（填一个汉字：日/月）。",
+          "speakText": "晚上天上弯弯的、发光的是什么？填日或者月。",
+          "answer": "月",
+          "explanation": "太阳叫“日”，晚上弯弯的月亮叫“月”。"
+        },
+        {
+          "id": "chinese-g1s1-u1-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把象形字和它像的东西连成一对：",
+          "speakText": "把象形字和它像的东西连成一对。",
+          "pairs": [
+            {
+              "left": "日",
+              "right": "红红的太阳",
+              "emoji": "☀️"
+            },
+            {
+              "left": "月",
+              "right": "弯弯的月亮",
+              "emoji": "🌙"
+            },
+            {
+              "left": "水",
+              "right": "清清的小溪",
+              "emoji": "💧"
+            },
+            {
+              "left": "木",
+              "right": "挺直的大树",
+              "emoji": "🌳"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "象形字就像图画，记住样子就能轻松认字啦！"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "象形字：日",
+          "back": "像圆圆的太阳，代表白天和阳光。",
+          "emoji": "☀️"
+        },
+        {
+          "front": "象形字：山",
+          "back": "中间高两边低，像三座小山峰。",
+          "emoji": "⛰️"
+        }
+      ],
+      "parentPrompt": "吃饭时指一指桌上的水杯或窗外的月亮，问孩子它像哪个象形字吧！"
+    },
+    {
+      "id": "chinese-g1s1-u2-l1",
+      "unitId": "chinese-g1s1-u2",
+      "title": "单韵母和四声宝宝",
+      "durationMin": 8,
+      "summary": "读准 a、o、e、i、u、ü，学会用小手划出四声声调。",
+      "visualKey": "cn-five-senses",
+      "preview": {
+        "question": "张大嘴巴“啊——”，发出的是哪个单韵母的声音？",
+        "visualKey": "cn-five-senses",
+        "emoji": "😮",
+        "options": [
+          "a",
+          "o",
+          "u"
+        ],
+        "hint": "看医生检查喉咙时常发这个音哦。",
+        "answerReveal": "张大嘴巴 a a a，就是单韵母 a！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "六个单韵母",
+          "content": "a、o、e、i、u、ü 是六个单韵母，口型圆圆声音响亮。",
+          "tip": "张大嘴巴 a，圆圆嘴巴 o。"
+        },
+        {
+          "title": "四声小滑梯",
+          "content": "一声平，二声扬，三声拐弯，四声降。",
+          "tip": "边读边用小手画声调线。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "声调小儿歌",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "ā á ǎ à，小汽车开上山坡啦。",
+              "note": "一声平平开，二声往上爬。"
+            },
+            {
+              "text": "ō ó ǒ ò，大公鸡清早喔喔叫。",
+              "note": "嘴巴要保持圆圆的哦。"
+            },
+            {
+              "text": "ē é ě è，大白鹅在水里游。",
+              "note": "三声先向下再向上拐弯。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s1-u2-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听一听，老师读的是哪个字母的四声？",
+          "speakText": "à",
+          "options": [
+            "ā（一声）",
+            "á（二声）",
+            "ǎ（三声）",
+            "à（四声）"
+          ],
+          "answer": "à（四声）",
+          "explanation": "“à”声音从高往下滑，像下楼梯一样，是第四声。"
+        },
+        {
+          "id": "chinese-g1s1-u2-l1-q2",
+          "type": "single_choice",
+          "prompt": "大公鸡清早“喔喔叫”，对应哪个单韵母？",
+          "speakText": "大公鸡清早喔喔叫，对应哪个单韵母？",
+          "options": [
+            "o",
+            "e",
+            "i",
+            "u"
+          ],
+          "answer": "o",
+          "explanation": "公鸡啼叫“喔喔喔”，圆圆嘴巴发 o 的音。"
+        },
+        {
+          "id": "chinese-g1s1-u2-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把四个声调按“一声、二声、三声、四声”的顺序排好：",
+          "speakText": "把四个声调按一声、二声、三声、四声的顺序排好。",
+          "items": [
+            "à（四声降）",
+            "ǎ（三声拐弯）",
+            "ā（一声平）",
+            "á（二声扬）"
+          ],
+          "correctOrder": [
+            "ā（一声平）",
+            "á（二声扬）",
+            "ǎ（三声拐弯）",
+            "à（四声降）"
+          ],
+          "answer": "ordered",
+          "explanation": "口诀：一声平（ā），二声扬（á），三声拐弯（ǎ），四声降（à）。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "单韵母口型",
+          "back": "a 张大嘴，o 圆嘴，e 扁嘴。",
+          "emoji": "🗣️"
+        },
+        {
+          "front": "四声口诀",
+          "back": "一声平，二声扬，三声拐弯，四声降。",
+          "emoji": "🎵"
+        }
+      ],
+      "parentPrompt": "今天一起用“ā á ǎ à”学小汽车开山坡，看看谁的声音最响亮！"
+    },
+    {
+      "id": "chinese-g1s1-u5-l1",
+      "unitId": "chinese-g1s1-u5",
+      "title": "反义词和量词小火车",
+      "durationMin": 7,
+      "summary": "学会大—小、多—少等反义词，用好“只、本、朵”等量词。",
+      "visualKey": "cn-story-arc",
+      "preview": {
+        "question": "“大象很大，蚂蚁很____。”横线里填哪个反义词？",
+        "visualKey": "cn-story-arc",
+        "emoji": "🐘",
+        "options": [
+          "小",
+          "多",
+          "高"
+        ],
+        "hint": "和大正好相反的词哦。",
+        "answerReveal": "“大”的反义词是“小”！蚂蚁很小。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "反义词一对对",
+          "content": "意思相反的词叫反义词，比如大—小、多—少、上—下。",
+          "tip": "边做动作边记反义词更有趣。"
+        },
+        {
+          "title": "量词要搭配好",
+          "content": "不同的东西用不同的量词：一头牛、一只猫、一本书。",
+          "tip": "平时说话多听多用就不会错。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "校园小景",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "操场上一头大黄牛模型旁边，停着一只小蜻蜓。",
+              "note": "“大”和“小”是一对反义词。"
+            },
+            {
+              "text": "教室的桌子上放着一本书和两支铅笔。",
+              "note": "书用“本”，铅笔用“支”。"
+            },
+            {
+              "text": "花坛里的红花多，黄花少，真好看呀！",
+              "note": "“多”和“少”也是一对反义词。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s1-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "“一（ ）铅笔”括号里应该填哪个量词？",
+          "speakText": "一什么铅笔，括号里应该填哪个量词？",
+          "options": [
+            "支",
+            "头",
+            "朵",
+            "颗"
+          ],
+          "answer": "支",
+          "explanation": "细长的铅笔、钢笔一般用量词“支”。"
+        },
+        {
+          "id": "chinese-g1s1-u5-l1-q2",
+          "type": "true_false",
+          "prompt": "“上”和“下”是一对反义词。",
+          "speakText": "判断对错：上和下是一对反义词。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "“上”表示高处，“下”表示低处，意思正好相反。"
+        },
+        {
+          "id": "chinese-g1s1-u5-l1-q3",
+          "type": "fill_blank",
+          "prompt": "“红花多，黄花少。”“多”的反义词是 ______。",
+          "speakText": "红花多，黄花少。多的反义词是什么？",
+          "answer": "少",
+          "explanation": "数量很多叫“多”，相反就是“少”。"
+        },
+        {
+          "id": "chinese-g1s1-u5-l1-q4",
+          "type": "match_pairs",
+          "prompt": "把合适的量词和名词连起来：",
+          "speakText": "把合适的量词和名词连起来。",
+          "pairs": [
+            {
+              "left": "一只",
+              "right": "小猫",
+              "emoji": "🐱"
+            },
+            {
+              "left": "一本",
+              "right": "故事书",
+              "emoji": "📘"
+            },
+            {
+              "left": "一朵",
+              "right": "小红花",
+              "emoji": "🌸"
+            },
+            {
+              "left": "一颗",
+              "right": "小星星",
+              "emoji": "⭐"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "一只小猫、一本书、一朵花、一颗星，都是常用搭配。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "常见反义词",
+          "back": "大—小，多—少，上—下，左—右。",
+          "emoji": "↔️"
+        },
+        {
+          "front": "常用量词",
+          "back": "一只猫，一本书，一朵花，一支笔。",
+          "emoji": "🚂"
+        }
+      ],
+      "parentPrompt": "晚饭后玩个反义词接龙：家长说“高”，孩子接“矮”，看能接几轮！"
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "subject": "english",
+  "grade": 4,
+  "semester": 1,
+  "edition": "沪教版/牛津上海版五四学制",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "english-g4s1-u1-l1",
+      "unitId": "english-g4s1-u1",
+      "title": "Meeting New Friends & Introducing",
+      "durationMin": 9,
+      "summary": "熟练运用 he/she/his/her 介绍新同学和好朋友，掌握礼貌问候与基本人物信息问答。",
+      "visualKey": "en-greeting",
+      "preview": {
+        "question": "向大家介绍一位新来的男同学“他的名字叫 Leo”，应该怎么说？",
+        "visualKey": "en-greeting",
+        "emoji": "👋",
+        "options": [
+          "His name is Leo.",
+          "Her name is Leo.",
+          "My name is Leo."
+        ],
+        "hint": "男生“他的”用 His，女生“她的”用 Her 哦！",
+        "answerReveal": "His name is Leo. 记得男生用 His，女生用 Her。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "分清 his 与 her",
+          "content": "男生用 He is / His name；女生用 She is / Her。",
+          "tip": "he对his，she对her。"
+        },
+        {
+          "title": "介绍新朋友三步曲",
+          "content": "先问好，再说名字和年龄，最后说很高兴认识你。",
+          "tip": "回应问好记得加上 too。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "A New Classmate",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Good morning, everyone! This is our new classmate.",
+              "translation": "大家早上好！这是我们的新同学。"
+            },
+            {
+              "text": "Her name is Emma. She is ten years old.",
+              "translation": "她的名字叫艾玛。她十岁了。"
+            },
+            {
+              "text": "She can draw very well and she likes reading.",
+              "translation": "她画画画得很好，而且喜欢阅读。"
+            },
+            {
+              "text": "Nice to meet you, Emma! Welcome to our class.",
+              "translation": "很高兴认识你，艾玛！欢迎来到我们班。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s1-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "This is my new friend Peter. ______ name is Peter.",
+          "speakText": "This is my new friend Peter. Blank name is Peter.",
+          "options": [
+            "His",
+            "Her",
+            "My",
+            "You"
+          ],
+          "answer": "His",
+          "explanation": "Peter 是男生的名字，表示“他的”用 His。"
+        },
+        {
+          "id": "english-g4s1-u1-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把下面的英语人称代词和对应的意思连成一对：",
+          "speakText": "Match the English words with their Chinese meanings.",
+          "pairs": [
+            {
+              "left": "His name",
+              "right": "他的名字",
+              "emoji": "👦"
+            },
+            {
+              "left": "Her name",
+              "right": "她的名字",
+              "emoji": "👧"
+            },
+            {
+              "left": "Classmate",
+              "right": "同班同学",
+              "emoji": "🏫"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "his 他的，her 她的，classmate 同班同学。"
+        },
+        {
+          "id": "english-g4s1-u1-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把单词排成正确的句子“她今年十岁了。”：",
+          "speakText": "Put the words in order to make the sentence: She is ten years old.",
+          "items": [
+            "years old.",
+            "She",
+            "ten",
+            "is"
+          ],
+          "correctOrder": [
+            "She",
+            "is",
+            "ten",
+            "years old."
+          ],
+          "answer": "ordered",
+          "explanation": "表达年龄的基本句型：She is + 数字 + years old."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "His / Her 怎么选",
+          "back": "男孩子用 his（他的），女孩子用 her（她的）。",
+          "emoji": "🪪"
+        },
+        {
+          "front": "Nice to meet you!",
+          "back": "很高兴认识你！礼貌回应：Nice to meet you, too!",
+          "emoji": "🤝"
+        }
+      ],
+      "parentPrompt": "用英语介绍家里的一位成员：“This is my ... His/Her name is ...”吧！"
+    },
+    {
+      "id": "english-g4s1-u4-l1",
+      "unitId": "english-g4s1-u4",
+      "title": "Around My Home & Prepositions",
+      "durationMin": 9,
+      "summary": "掌握超市、公园、书店等社区场所词汇，并用 There is/are 和方位介词描述街区位置。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "想说“公园就在我家旁边”，用哪个方位介词？",
+        "visualKey": "en-family-school",
+        "emoji": "🏘️",
+        "options": [
+          "beside / near",
+          "under",
+          "in"
+        ],
+        "hint": "under 是在下面，in 是在里面哦！",
+        "answerReveal": "beside 表示“在旁边”，near 表示“在附近”，都很贴切！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "There is / There are 用法",
+          "content": "单数用 There is，复数用 There are，都表示“有”。",
+          "tip": "看紧跟在后面的名词是单数还是复数。"
+        },
+        {
+          "title": "常用方位介词",
+          "content": "near附近，beside旁边，between两者间，behind后面。",
+          "tip": "画张简笔画地图来记方位词超好用。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Neighbourhood",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "I live near a quiet park in Shanghai.",
+              "translation": "我住在上海一个安静的公园附近。"
+            },
+            {
+              "text": "There is a big supermarket beside the park.",
+              "translation": "公园旁边有一家大超市。"
+            },
+            {
+              "text": "There are two small bookshops on the street.",
+              "translation": "这条街上有两家小书店。"
+            },
+            {
+              "text": "I love walking there with my family after dinner.",
+              "translation": "我喜欢晚饭后和家人一起去那里散步。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s1-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "______ a library and a park near my home.",
+          "speakText": "Blank a library and a park near my home.",
+          "options": [
+            "There is",
+            "There are",
+            "They are",
+            "This are"
+          ],
+          "answer": "There is",
+          "explanation": "There be 句型遵循“就近原则”，紧跟在后面的是单数 a library，所以用 There is。"
+        },
+        {
+          "id": "english-g4s1-u4-l1-q2",
+          "type": "classify_bins",
+          "prompt": "把下面的英语单词放进“社区场所”或“方位介词”篮子里：",
+          "speakText": "Sort the words into places or prepositions.",
+          "bins": [
+            {
+              "id": "place",
+              "label": "社区场所",
+              "emoji": "🏢"
+            },
+            {
+              "id": "prep",
+              "label": "方位介词",
+              "emoji": "📍"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "supermarket",
+              "emoji": "🛒",
+              "binId": "place"
+            },
+            {
+              "text": "beside",
+              "emoji": "↔️",
+              "binId": "prep"
+            },
+            {
+              "text": "bookshop",
+              "emoji": "📚",
+              "binId": "place"
+            },
+            {
+              "text": "behind",
+              "emoji": "🔙",
+              "binId": "prep"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "supermarket 和 bookshop 是场所；beside 和 behind 是方位介词。"
+        },
+        {
+          "id": "english-g4s1-u4-l1-q3",
+          "type": "fill_blank",
+          "prompt": "There ______ two bookshops on the street. (填 is 或 are)",
+          "speakText": "There blank two bookshops on the street.",
+          "answer": "are",
+          "explanation": "two bookshops 是复数，所以用 There are。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "There is vs There are",
+          "back": "单数用 is，复数用 are，就近原则记心间。",
+          "emoji": "📌"
+        },
+        {
+          "front": "beside / between / behind",
+          "back": "beside 在旁边；between 在两者间；behind 在后面。",
+          "emoji": "🗺️"
+        }
+      ],
+      "parentPrompt": "回家路上，让孩子用“There is a ... beside/near ...”描述小区门口的 2 处地方。"
+    },
+    {
+      "id": "english-g4s1-u6-l1",
+      "unitId": "english-g4s1-u6",
+      "title": "Talking About Weather & Months",
+      "durationMin": 8,
+      "summary": "熟练运用天气词汇与月份名称，学会用 How's the weather in ...? 问答季节与天气。",
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "询问“七月天气怎么样？”，正确句型是哪一句？",
+        "visualKey": "en-food-weather",
+        "emoji": "☀️",
+        "options": [
+          "How's the weather in July?",
+          "How's the weather on July?",
+          "What's the weather in July?"
+        ],
+        "hint": "月份前面用介词 in，问天气用 How's the weather。",
+        "answerReveal": "How's the weather in July? 月份前记得加介词 in！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "天气问答固定句型",
+          "content": "问：How's the weather? 答：It's sunny/rainy.",
+          "tip": "所有月份单词首字母都要大写，前面用 in。"
+        },
+        {
+          "title": "月份与季节小联想",
+          "content": "3-5月春暖，6-8月夏热，9-11月秋凉。",
+          "tip": "把天气和穿衣、活动一起说更地道。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Four Seasons in Shanghai",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "How's the weather in April? It's warm and rainy.",
+              "translation": "四月的天气怎么样？温暖又多雨。"
+            },
+            {
+              "text": "In July and August, it is hot and sunny.",
+              "translation": "在七月和八月，天气炎热又晴朗。"
+            },
+            {
+              "text": "October is cool and windy. We can fly kites in the park.",
+              "translation": "十月凉爽又多风。我们可以在公园放风筝。"
+            },
+            {
+              "text": "January is cold. We wear warm coats and scarves.",
+              "translation": "一月很冷。我们穿着厚外套和围巾。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s1-u6-l1-q1",
+          "type": "single_choice",
+          "prompt": "______ October, the weather is cool and windy.",
+          "speakText": "Blank October, the weather is cool and windy.",
+          "options": [
+            "In",
+            "On",
+            "At",
+            "To"
+          ],
+          "answer": "In",
+          "explanation": "在某个月份里固定使用介词 in（首字母大写 In）。"
+        },
+        {
+          "id": "english-g4s1-u6-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把月份和它对应的典型上海天气连成一对：",
+          "speakText": "Match the months with their weather.",
+          "pairs": [
+            {
+              "left": "January",
+              "right": "cold (寒冷)",
+              "emoji": "🧣"
+            },
+            {
+              "left": "July",
+              "right": "hot and sunny (炎热晴朗)",
+              "emoji": "☀️"
+            },
+            {
+              "left": "October",
+              "right": "cool and windy (凉爽多风)",
+              "emoji": "🪁"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "一月寒冷，七月炎热晴朗，十月凉爽多风。"
+        },
+        {
+          "id": "english-g4s1-u6-l1-q3",
+          "type": "true_false",
+          "prompt": "在英语书写中，月份单词如 april、july 可以全部小写。",
+          "speakText": "True or false: month names can be written in lowercase.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "英语中 12 个月份都是专有名词，首字母必须大写，如 April、July。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "How's the weather in ...?",
+          "back": "询问某月天气，回答 It's sunny / rainy / windy / cool.",
+          "emoji": "🌤️"
+        },
+        {
+          "front": "月份拼写小提醒",
+          "back": "12 个月份首字母永远大写，前面搭配介词 in。",
+          "emoji": "📅"
+        }
+      ],
+      "parentPrompt": "每天出门前用英语问孩子：How's the weather today? 让孩子看窗外回答。"
+    }
+  ]
+}

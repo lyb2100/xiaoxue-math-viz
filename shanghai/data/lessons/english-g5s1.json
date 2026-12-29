@@ -1,0 +1,300 @@
+{
+  "subject": "english",
+  "grade": 5,
+  "semester": 1,
+  "edition": "沪教版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "english-g5s1-u2-l1",
+      "unitId": "english-g5s1-u2",
+      "title": "Green Ways to School",
+      "durationMin": 11,
+      "summary": "用 How do you come to school? 询问出行方式，准确运用 by + 交通工具与 on foot。",
+      "knowledgePoints": [
+        {
+          "title": "交通方式介词搭配",
+          "content": "乘坐交通工具用 by（如 by underground / by bus），步行固定用 on foot。",
+          "tip": "by 后面直接加单数名词，不加 the。"
+        },
+        {
+          "title": "询问出行方式句型",
+          "content": "问对方怎么上学用 How do you come to school?；第三人称用 does 和 comes。",
+          "tip": "I come by... / She comes on foot."
+        }
+      ],
+      "passages": [
+        {
+          "title": "How Do We Go to School?",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "I live near my school, so I walk to school on foot every morning.",
+              "translation": "我住在学校附近，所以每天早上步行去上学。"
+            },
+            {
+              "text": "My friend Kitty lives far away, so she comes to school by underground.",
+              "translation": "我的朋友凯蒂住得很远，所以她乘地铁来上学。"
+            },
+            {
+              "text": "Ben sometimes rides his bike. Riding bikes is fast and green!",
+              "translation": "本有时骑自行车。骑自行车既快捷又环保！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s1-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "— How do you come to school? — I come to school ______ foot.",
+          "speakText": "How do you come to school? I come to school blank foot.",
+          "options": ["by", "on", "in", "at"],
+          "answer": "on",
+          "explanation": "步行是固定搭配 on foot，乘坐地铁、公交等才用 by。"
+        },
+        {
+          "id": "en-g5s1-u2-l1-q2",
+          "type": "single_choice",
+          "prompt": "Kitty lives far from school, so she ______ to school by underground.",
+          "speakText": "Kitty lives far from school, so she blank to school by underground.",
+          "options": ["come", "comes", "coming", "walk"],
+          "answer": "comes",
+          "explanation": "主语 Kitty 是第三人称单数，一般现在时动词 come 要加 -s，变成 comes。"
+        },
+        {
+          "id": "en-g5s1-u2-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把下面的英语出行短语和正确的中文意思配成一对：",
+          "speakText": "Match the English transport phrases with their Chinese meanings.",
+          "pairs": [
+            { "left": "by underground", "right": "乘地铁", "emoji": "🚇" },
+            { "left": "on foot", "right": "步行", "emoji": "🚶" },
+            { "left": "by bike", "right": "骑自行车", "emoji": "🚲" },
+            { "left": "by bus", "right": "乘公共汽车", "emoji": "🚌" }
+          ],
+          "answer": "matched",
+          "explanation": "underground 是地铁（英式常用），foot 用介词 on，其余交通工具直接用 by。"
+        }
+      ],
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "上海小朋友每天坐地铁上学，英文应该说哪一个？",
+        "visualKey": "en-family-school",
+        "emoji": "🚇",
+        "options": ["on underground", "by underground", "in bus"],
+        "hint": "乘坐交通工具前面用哪一个介词？",
+        "answerReveal": "乘地铁是 by underground，步行才是 on foot。"
+      },
+      "flashcards": [
+        {
+          "front": "by vs on",
+          "back": "by + 交通工具（by bus/underground）；步行是 on foot。",
+          "emoji": "🚦"
+        },
+        {
+          "front": "How do you come...?",
+          "back": "问怎么来上学；问他/她怎么来用 How does he/she come...?",
+          "emoji": "❓"
+        }
+      ],
+      "parentPrompt": "出门时和孩子用英文一问一答：“How do we go to the park today?”"
+    },
+    {
+      "id": "english-g5s1-u4-l1",
+      "unitId": "english-g5s1-u4",
+      "title": "Asking & Giving Directions",
+      "durationMin": 11,
+      "summary": "学会用礼貌用语问路，掌握 turn left/right、walk along 和 crossing 等指路表达。",
+      "knowledgePoints": [
+        {
+          "title": "礼貌问路固定句型",
+          "content": "Excuse me, how do I get to the ...? 也可表达为 Where is the ...?",
+          "tip": "开头先说 Excuse me，更礼貌也更地道。"
+        },
+        {
+          "title": "常见指路短语",
+          "content": "walk along（沿着走）、turn left/right（左/右转）、at the crossing（在路口）。",
+          "tip": "搭配地图指一指，记起来最快。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "On the Way to the Library",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Excuse me, how do I get to the City Library?",
+              "translation": "打扰一下，我怎么去市图书馆？"
+            },
+            {
+              "text": "Walk along Nanjing Road and turn right at the first crossing.",
+              "translation": "沿着南京路走，在第一个十字路口向右转。"
+            },
+            {
+              "text": "You can see the library on your left. It's next to a park.",
+              "translation": "你会看到图书馆在你的左边。它就在公园旁边。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s1-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "“在第一个十字路口向左转”用英语说是（ ）。",
+          "speakText": "How do you say turn left at the first crossing in English?",
+          "options": [
+            "Turn right at the first crossing.",
+            "Turn left at the first crossing.",
+            "Walk along the first crossing.",
+            "Stop at the first park."
+          ],
+          "answer": "Turn left at the first crossing.",
+          "explanation": "turn left 向左转，at the first crossing 在第一个十字路口。"
+        },
+        {
+          "id": "en-g5s1-u4-l1-q2",
+          "type": "fill_blank",
+          "prompt": "补全礼貌问路句型：______ me, how do I get to the museum?",
+          "speakText": "Blank me, how do I get to the museum?",
+          "answer": "Excuse",
+          "explanation": "向陌生人问路或打扰别人时，常用 Excuse me 开头。"
+        },
+        {
+          "id": "en-g5s1-u4-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把单词排成正确的问路句子“我怎么去公园？”：",
+          "speakText": "Put the words in order to ask how to get to the park.",
+          "items": ["the park?", "get to", "How", "do I"],
+          "correctOrder": ["How", "do I", "get to", "the park?"],
+          "answer": "ordered",
+          "explanation": "固定问路句型：How do I get to + 地点？"
+        }
+      ],
+      "visualKey": "en-greeting",
+      "preview": {
+        "question": "在街上想请叔叔指路，第一句该说哪一个？",
+        "visualKey": "en-greeting",
+        "emoji": "🗺️",
+        "options": ["I'm sorry!", "Excuse me!", "Goodbye!"],
+        "hint": "打扰别人之前要说“劳驾、打扰一下”。",
+        "answerReveal": "问路前礼貌开口应说 Excuse me!"
+      },
+      "flashcards": [
+        {
+          "front": "turn left / turn right",
+          "back": "turn left 向左转，turn right 向右转。",
+          "emoji": "↪️"
+        },
+        {
+          "front": "walk along",
+          "back": "沿着……走（后接街道名，如 walk along Green Street）。",
+          "emoji": "🛣️"
+        }
+      ],
+      "parentPrompt": "去小区门口超市的路上，让孩子当“英文小导游”，用 turn left / right 指挥你走！"
+    },
+    {
+      "id": "english-g5s1-u5-l1",
+      "unitId": "english-g5s1-u5",
+      "title": "Health Advice with should",
+      "durationMin": 11,
+      "summary": "掌握常见身体不适单词，学会用 should / shouldn't 提出合理又贴心的健康建议。",
+      "knowledgePoints": [
+        {
+          "title": "表达身体不舒服",
+          "content": "What's wrong with you? — I have a toothache / headache / fever / cold.",
+          "tip": "词尾 -ache 表示“疼痛”（牙痛/头痛）。"
+        },
+        {
+          "title": "should / shouldn't 提建议",
+          "content": "情态动词 should 和 shouldn't 后面必须接动词原形，如 drink warm water。",
+          "tip": "should 表示应该，shouldn't 表示不应该。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Seeing the Doctor",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "What's wrong with you, Tom? You don't look well.",
+              "translation": "汤姆，你怎么了？你看起来不太舒服。"
+            },
+            {
+              "text": "I have a bad toothache and a little fever.",
+              "translation": "我牙疼得厉害，还有点发烧。"
+            },
+            {
+              "text": "You should drink some warm water and have a good rest. You shouldn't eat too many sweets!",
+              "translation": "你应该多喝点温水并好好休息。你不应该吃太多甜食！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s1-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "You have a bad cold. You should ______ some warm water.",
+          "speakText": "You have a bad cold. You should blank some warm water.",
+          "options": ["drinks", "drinking", "drink", "drank"],
+          "answer": "drink",
+          "explanation": "情态动词 should 后面接动词原形，所以选 drink。"
+        },
+        {
+          "id": "en-g5s1-u5-l1-q2",
+          "type": "true_false",
+          "prompt": "句子“You shouldn't eat too many sweets.”的意思是“你应该多吃甜食”。",
+          "speakText": "True or false: You shouldn't eat too many sweets means you should eat lots of candy.",
+          "options": ["正确", "错误"],
+          "answer": "错误",
+          "explanation": "shouldn't 是 should not 的缩写，表示“不应该”。"
+        },
+        {
+          "id": "en-g5s1-u5-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的建议放进正确的“医生叮嘱”篮子里：",
+          "speakText": "Sort the health advice into You should and You shouldn't.",
+          "bins": [
+            { "id": "do", "label": "You should", "emoji": "✅" },
+            { "id": "dont", "label": "You shouldn't", "emoji": "🚫" }
+          ],
+          "cardAssignments": [
+            { "text": "have a good rest", "emoji": "🛌", "binId": "do" },
+            { "text": "drink warm water", "emoji": "🥛", "binId": "do" },
+            { "text": "eat too many sweets", "emoji": "🍬", "binId": "dont" },
+            { "text": "go to bed very late", "emoji": "🌙", "binId": "dont" },
+            { "text": "brush teeth twice a day", "emoji": "🪥", "binId": "do" },
+            { "text": "drink ice water with a fever", "emoji": "🧊", "binId": "dont" }
+          ],
+          "answer": "classified",
+          "explanation": "好习惯放进 You should（应该），不健康的行为放进 You shouldn't（不应该）。"
+        }
+      ],
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "朋友牙痛（toothache），下面哪句是正确的英文关心？",
+        "visualKey": "en-food-weather",
+        "emoji": "🩺",
+        "options": ["You should eat ice cream!", "You shouldn't eat too many sweets!", "You should run fast!"],
+        "hint": "牙痛可不能再吃太多甜食啦。",
+        "answerReveal": "You shouldn't eat too many sweets! 是最贴心的建议。"
+      },
+      "flashcards": [
+        {
+          "front": "toothache / headache",
+          "back": "toothache 牙痛，headache 头痛，-ache 表示疼痛。",
+          "emoji": "🤕"
+        },
+        {
+          "front": "should + 动词原形",
+          "back": "情态动词后永远跟动词原形，不加 s/ed/ing。",
+          "emoji": "💊"
+        }
+      ],
+      "parentPrompt": "睡前互相给对方提一条英文健康小建议：“You should ... / You shouldn't ...”！"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "subject": "science",
+  "name": "科学",
+  "edition": "沪教版（上海小学科学 · 五四学制）",
+  "grades": [
+    {
+      "grade": 1,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "一年级上册",
+          "units": [
+            {
+              "id": "science-g1s1-u1",
+              "title": "第一单元 走进科学",
+              "summary": "认识我们的感官和观察方法，激发对自然世界的好奇心。",
+              "topics": [
+                { "id": "science-g1s1-u1-t1", "title": "用眼、耳、鼻、舌、手去观察" },
+                { "id": "science-g1s1-u1-t2", "title": "安全观察与记录习惯" }
+              ]
+            },
+            {
+              "id": "science-g1s1-u2",
+              "title": "第二单元 周围的植物",
+              "summary": "观察校园里常见植物的颜色、形状与生长位置，认识植物是有生命的。",
+              "topics": [
+                { "id": "science-g1s1-u2-t1", "title": "认识常见花草树木" },
+                { "id": "science-g1s1-u2-t2", "title": "叶子的形状与特征比较" },
+                { "id": "science-g1s1-u2-t3", "title": "植物也需要水和阳光" }
+              ]
+            },
+            {
+              "id": "science-g1s1-u3",
+              "title": "第三单元 比较与测量",
+              "summary": "学习用直观比较和非标准单位进行简单的长短、大小、轻重测量。",
+              "topics": [
+                { "id": "science-g1s1-u3-t1", "title": "观察和比较物体的长短" },
+                { "id": "science-g1s1-u3-t2", "title": "使用回形针或手掌做简易测量" }
+              ]
+            },
+            {
+              "id": "science-g1s1-u4",
+              "title": "第四单元 认识物体特征",
+              "summary": "从颜色、形状、软硬、光滑度等角度对常见物品分类。",
+              "topics": [
+                { "id": "science-g1s1-u4-t1", "title": "描述物体的外部特征" },
+                { "id": "science-g1s1-u4-t2", "title": "按一个标准给物品分类" }
+              ]
+            },
+            {
+              "id": "science-g1s1-u5",
+              "title": "第五单元 我们的身体",
+              "summary": "认识身体主要外部结构及其功能，养成健康卫生习惯。",
+              "topics": [
+                { "id": "science-g1s1-u5-t1", "title": "认识头、躯干与四肢" },
+                { "id": "science-g1s1-u5-t2", "title": "保护眼睛与牙齿的方法" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "一年级下册",
+          "units": [
+            {
+              "id": "science-g1s2-u1",
+              "title": "第一单元 周围的动物",
+              "summary": "观察常见小动物的外形与运动方式，学会爱护小动物。",
+              "topics": [
+                { "id": "science-g1s2-u1-t1", "title": "动物的外形与运动本领" },
+                { "id": "science-g1s2-u1-t2", "title": "观察蜗牛或金鱼的简单习性" }
+              ]
+            },
+            {
+              "id": "science-g1s2-u2",
+              "title": "第二单元 认识水和空气",
+              "summary": "通过简单实验发现水会流动、没有固定形状，感受空气无处不在。",
+              "topics": [
+                { "id": "science-g1s2-u2-t1", "title": "水的基本特征（透明、会流动）" },
+                { "id": "science-g1s2-u2-t2", "title": "寻找身边的空气" },
+                { "id": "science-g1s2-u2-t3", "title": "珍惜与节约水资源" }
+              ]
+            },
+            {
+              "id": "science-g1s2-u3",
+              "title": "第三单元 常见的材料",
+              "summary": "识别木头、塑料、纸、金属等常见材料及其用途。",
+              "topics": [
+                { "id": "science-g1s2-u3-t1", "title": "辨认生活中的常见材料" },
+                { "id": "science-g1s2-u3-t2", "title": "纸的吸水与折纸小实验" }
+              ]
+            },
+            {
+              "id": "science-g1s2-u4",
+              "title": "第四单元 天气与季节",
+              "summary": "认识晴、阴、雨、雪等常见天气符号，感受四季变化。",
+              "topics": [
+                { "id": "science-g1s2-u4-t1", "title": "识别常见天气现象与符号" },
+                { "id": "science-g1s2-u4-t2", "title": "天气变化对穿衣和出行的影响" }
+              ]
+            },
+            {
+              "id": "science-g1s2-u5",
+              "title": "第五单元 玩具与工具",
+              "summary": "体验常见玩具的运动方式，初步认识生活中的简单工具。",
+              "topics": [
+                { "id": "science-g1s2-u5-t1", "title": "推和拉让物体动起来" },
+                { "id": "science-g1s2-u5-t2", "title": "认识剪刀、直尺等实用工具" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "二年级上册",
+          "units": [
+            {
+              "id": "science-g2s1-u1",
+              "title": "第一单元 我们的地球家园",
+              "summary": "认识土壤、岩石、太阳、月亮等自然要素及其对生物的意义。",
+              "topics": [
+                { "id": "science-g2s1-u1-t1", "title": "观察土壤里有什么" },
+                { "id": "science-g2s1-u1-t2", "title": "太阳的位置与早中晚方向" },
+                { "id": "science-g2s1-u1-t3", "title": "月亮形状的变化现象" }
+              ]
+            },
+            {
+              "id": "science-g2s1-u2",
+              "title": "第二单元 磁铁的秘密",
+              "summary": "探究磁铁能吸引铁、有两极以及同极相斥异极相吸的现象。",
+              "topics": [
+                { "id": "science-g2s1-u2-t1", "title": "磁铁能吸引哪些物体" },
+                { "id": "science-g2s1-u2-t2", "title": "磁铁的南北极与指南针" },
+                { "id": "science-g2s1-u2-t3", "title": "同极相斥、异极相吸" }
+              ]
+            },
+            {
+              "id": "science-g2s1-u3",
+              "title": "第三单元 材料的性能",
+              "summary": "比较不同材料的硬度、防水性和保温性，理解材料选择与用途的关系。",
+              "topics": [
+                { "id": "science-g2s1-u3-t1", "title": "对比不同材料的特性" },
+                { "id": "science-g2s1-u3-t2", "title": "设计一顶防水或遮阳小帽子" }
+              ]
+            },
+            {
+              "id": "science-g2s1-u4",
+              "title": "第四单元 推力与拉力",
+              "summary": "理解推力和拉力能改变物体的运动状态或形状。",
+              "topics": [
+                { "id": "science-g2s1-u4-t1", "title": "生活中的推力和拉力" },
+                { "id": "science-g2s1-u4-t2", "title": "力的大小影响物体运动距离" }
+              ]
+            },
+            {
+              "id": "science-g2s1-u5",
+              "title": "第五单元 保护身边环境",
+              "summary": "了解垃圾分类和资源再利用，培养爱护环境的日常行为。",
+              "topics": [
+                { "id": "science-g2s1-u5-t1", "title": "认识上海四类生活垃圾分类" },
+                { "id": "science-g2s1-u5-t2", "title": "变废为宝的环保创意" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "二年级下册",
+          "units": [
+            {
+              "id": "science-g2s2-u1",
+              "title": "第一单元 动物的一生与生长",
+              "summary": "观察常见小动物从幼体到成体的成长变化，对比人与动物的成长。",
+              "topics": [
+                { "id": "science-g2s2-u1-t1", "title": "动物繁殖与生长变化" },
+                { "id": "science-g2s2-u1-t2", "title": "保护动物栖息环境" }
+              ]
+            },
+            {
+              "id": "science-g2s2-u2",
+              "title": "第二单元 光与影子的游戏",
+              "summary": "发现光源、遮挡物和屏是影子形成的条件，探索影子大小变化。",
+              "topics": [
+                { "id": "science-g2s2-u2-t1", "title": "影子产生的三个条件" },
+                { "id": "science-g2s2-u2-t2", "title": "光影变化规律与皮影戏" }
+              ]
+            },
+            {
+              "id": "science-g2s2-u3",
+              "title": "第三单元 溶解的秘密",
+              "summary": "观察食盐、白糖、沙子在水中的不同现象，初步认识溶解。",
+              "topics": [
+                { "id": "science-g2s2-u3-t1", "title": "哪些物质能溶解在水中" },
+                { "id": "science-g2s2-u3-t2", "title": "搅拌与水温对溶解速度的影响" }
+              ]
+            },
+            {
+              "id": "science-g2s2-u4",
+              "title": "第四单元 声音与乐器",
+              "summary": "初步感知声音是由物体振动产生的，区分声音的大小和高低。",
+              "topics": [
+                { "id": "science-g2s2-u4-t1", "title": "声音产生的秘密（振动）" },
+                { "id": "science-g2s2-u4-t2", "title": "声音强弱与音调高低的体验" }
+              ]
+            },
+            {
+              "id": "science-g2s2-u5",
+              "title": "第五单元 植物种植小达人",
+              "summary": "亲手种植绿豆或盆栽植物，记录发芽和生长过程。",
+              "topics": [
+                { "id": "science-g2s2-u5-t1", "title": "种子发芽需要的基本条件" },
+                { "id": "science-g2s2-u5-t2", "title": "坚持观察并绘制生长记录表" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "三年级上册",
+          "units": [
+            {
+              "id": "science-g3s1-u1",
+              "title": "第一单元 水的三态变化",
+              "summary": "探究水、水蒸气与冰之间的状态转换以及温度条件。",
+              "topics": [
+                { "id": "science-g3s1-u1-t1", "title": "水的蒸发、沸腾与凝结" },
+                { "id": "science-g3s1-u1-t2", "title": "水结冰与冰融化的温度变化" },
+                { "id": "science-g3s1-u1-t3", "title": "分离食盐和沙子的简单方法" }
+              ]
+            },
+            {
+              "id": "science-g3s1-u2",
+              "title": "第二单元 空气的特征与作用",
+              "summary": "通过实验验证空气占据空间、可以被压缩且有一定质量。",
+              "topics": [
+                { "id": "science-g3s1-u2-t1", "title": "空气占据空间与压缩现象" },
+                { "id": "science-g3s1-u2-t2", "title": "风的形成与空气流动" },
+                { "id": "science-g3s1-u2-t3", "title": "空气对动植物生存的重要性" }
+              ]
+            },
+            {
+              "id": "science-g3s1-u3",
+              "title": "第三单元 天气观测与记录",
+              "summary": "学会使用气温计、风向标、雨量器等工具记录并分析天气。",
+              "topics": [
+                { "id": "science-g3s1-u3-t1", "title": "气温计的正确读数与使用" },
+                { "id": "science-g3s1-u3-t2", "title": "观测风向、风力与降水量" },
+                { "id": "science-g3s1-u3-t3", "title": "制作一周天气观察统计表" }
+              ]
+            },
+            {
+              "id": "science-g3s1-u4",
+              "title": "第四单元 土壤与岩石",
+              "summary": "比较沙质土、黏质土和壤土的特征，了解不同土壤对植物生长的影响。",
+              "topics": [
+                { "id": "science-g3s1-u4-t1", "title": "三种常见土壤的渗水性比较" },
+                { "id": "science-g3s1-u4-t2", "title": "观察岩石的颜色、纹理与硬度" }
+              ]
+            },
+            {
+              "id": "science-g3s1-u5",
+              "title": "第五单元 食物与营养",
+              "summary": "了解食物中的主要营养成分，学会科学搭配均衡膳食。",
+              "topics": [
+                { "id": "science-g3s1-u5-t1", "title": "五大基础营养素的作用" },
+                { "id": "science-g3s1-u5-t2", "title": "膳食宝塔与健康饮食习惯" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "三年级下册",
+          "units": [
+            {
+              "id": "science-g3s2-u1",
+              "title": "第一单元 物体的运动",
+              "summary": "描述物体的位置和运动路线，学会比较物体运动的快慢。",
+              "topics": [
+                { "id": "science-g3s2-u1-t1", "title": "参照物与物体位置描述" },
+                { "id": "science-g3s2-u1-t2", "title": "直线运动与曲线运动" },
+                { "id": "science-g3s2-u1-t3", "title": "相同距离比时间、相同时间比距离" }
+              ]
+            },
+            {
+              "id": "science-g3s2-u2",
+              "title": "第二单元 植物的一生",
+              "summary": "认识根、茎、叶、花、果实、种子的结构与功能，了解植物生命周期。",
+              "topics": [
+                { "id": "science-g3s2-u2-t1", "title": "根吸收水分与茎输送养分" },
+                { "id": "science-g3s2-u2-t2", "title": "花的结构与传粉作用" },
+                { "id": "science-g3s2-u2-t3", "title": "果实与种子的传播方式" }
+              ]
+            },
+            {
+              "id": "science-g3s2-u3",
+              "title": "第三单元 昆虫与动物生命周期",
+              "summary": "观察蚕或蝴蝶的一生，比较完全变态与不完全变态及卵生/胎生。",
+              "topics": [
+                { "id": "science-g3s2-u3-t1", "title": "蚕的一生四个阶段观察" },
+                { "id": "science-g3s2-u3-t2", "title": "卵生动物与胎生动物区分" }
+              ]
+            },
+            {
+              "id": "science-g3s2-u4",
+              "title": "第四单元 太阳、地球和月球",
+              "summary": "认识太阳、地球、月球的相对大小、形状与基本运动关系。",
+              "topics": [
+                { "id": "science-g3s2-u4-t1", "title": "太阳和月球的基本特征对比" },
+                { "id": "science-g3s2-u4-t2", "title": "月相变化规律初步认知" },
+                { "id": "science-g3s2-u4-t3", "title": "地球是个蔚蓝色的球体" }
+              ]
+            },
+            {
+              "id": "science-g3s2-u5",
+              "title": "第五单元 桥梁与结构设计",
+              "summary": "通过搭纸桥小工程活动，理解形状和结构对承重能力的影响。",
+              "topics": [
+                { "id": "science-g3s2-u5-t1", "title": "改变纸的形状增强抗弯曲能力" },
+                { "id": "science-g3s2-u5-t2", "title": "认识常见桥梁结构与工程测试" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "四年级上册",
+          "units": [
+            {
+              "id": "science-g4s1-u1",
+              "title": "第一单元 声音的传播与控制",
+              "summary": "探究声音能在固体、液体、气体中传播及防止噪声的方法。",
+              "topics": [
+                { "id": "science-g4s1-u1-t1", "title": "声音传播需要介质" },
+                { "id": "science-g4s1-u1-t2", "title": "耳的结构与听觉保护" },
+                { "id": "science-g4s1-u1-t3", "title": "控制和减弱噪声的途径" }
+              ]
+            },
+            {
+              "id": "science-g4s1-u2",
+              "title": "第二单元 呼吸与消化",
+              "summary": "认识人体呼吸系统和消化系统的主要器官，养成良好生活习惯。",
+              "topics": [
+                { "id": "science-g4s1-u2-t1", "title": "人体呼吸过程与肺活量" },
+                { "id": "science-g4s1-u2-t2", "title": "口腔、食道、胃与肠道消化分工" }
+              ]
+            },
+            {
+              "id": "science-g4s1-u3",
+              "title": "第三单元 运动和力",
+              "summary": "认识重力、弹力、反冲力和摩擦力，学会用弹簧测力计测量力的大小。",
+              "topics": [
+                { "id": "science-g4s1-u3-t1", "title": "弹簧测力计的使用与读数" },
+                { "id": "science-g4s1-u3-t2", "title": "增大与减小摩擦力的方法" },
+                { "id": "science-g4s1-u3-t3", "title": "设计与测试小车动力系统" }
+              ]
+            },
+            {
+              "id": "science-g4s1-u4",
+              "title": "第四单元 简单电路",
+              "summary": "认识电源、导线、开关、用电器，学会连接串联与并联并区分导体绝缘体。",
+              "topics": [
+                { "id": "science-g4s1-u4-t1", "title": "点亮小灯泡与闭合回路" },
+                { "id": "science-g4s1-u4-t2", "title": "导体与绝缘体的实验检测" },
+                { "id": "science-g4s1-u4-t3", "title": "安全用电常识" }
+              ]
+            },
+            {
+              "id": "science-g4s1-u5",
+              "title": "第五单元 热传导与保温",
+              "summary": "探究热在固体和液体中的传递规律，认识热的良导体和不良导体。",
+              "topics": [
+                { "id": "science-g4s1-u5-t1", "title": "热总是从高温物体传向低温物体" },
+                { "id": "science-g4s1-u5-t2", "title": "保温材料与保温杯设计" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "四年级下册",
+          "units": [
+            {
+              "id": "science-g4s2-u1",
+              "title": "第一单元 生物与环境",
+              "summary": "了解食物链、食物网和生态平衡，认识生物对环境的适应性。",
+              "topics": [
+                { "id": "science-g4s2-u1-t1", "title": "生产者、消费者与分解者" },
+                { "id": "science-g4s2-u1-t2", "title": "食物链与生态平衡保护" }
+              ]
+            },
+            {
+              "id": "science-g4s2-u2",
+              "title": "第二单元 岩石与矿物",
+              "summary": "学习岩石的三大成因类型，识别常见矿物的特征与用途。",
+              "topics": [
+                { "id": "science-g4s2-u2-t1", "title": "岩浆岩、沉积岩、变质岩初识" },
+                { "id": "science-g4s2-u2-t2", "title": "矿物光泽、条痕与硬度鉴定" }
+              ]
+            },
+            {
+              "id": "science-g4s2-u3",
+              "title": "第三单元 光的传播与反射",
+              "summary": "探究光沿直线传播、光的反射和折射现象，了解彩虹的色散。",
+              "topics": [
+                { "id": "science-g4s2-u3-t1", "title": "光沿直线传播与小孔成像" },
+                { "id": "science-g4s2-u3-t2", "title": "平面镜反射与潜望镜原理" },
+                { "id": "science-g4s2-u3-t3", "title": "太阳光色散与七色光" }
+              ]
+            },
+            {
+              "id": "science-g4s2-u4",
+              "title": "第四单元 地球表面变化",
+              "summary": "认识风化、侵蚀、地震和火山等作用如何塑造地形地貌。",
+              "topics": [
+                { "id": "science-g4s2-u4-t1", "title": "流水、风力对地表的侵蚀与沉积" },
+                { "id": "science-g4s2-u4-t2", "title": "地震、火山与防灾避险" }
+              ]
+            },
+            {
+              "id": "science-g4s2-u5",
+              "title": "第五单元 浮力与沉浮",
+              "summary": "探究物体在水中沉浮的影响因素，体验船体形状与载重量的关系。",
+              "topics": [
+                { "id": "science-g4s2-u5-t1", "title": "同体积比轻重与排水量初识" },
+                { "id": "science-g4s2-u5-t2", "title": "设计与改进载重小船" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "semesters": [
+        {
+          "semester": 1,
+          "label": "五年级上册",
+          "units": [
+            {
+              "id": "science-g5s1-u1",
+              "title": "第一单元 地球的运动",
+              "summary": "理解地球自转产生昼夜交替、公转产生四季更替。",
+              "topics": [
+                { "id": "science-g5s1-u1-t1", "title": "地球自转与昼夜交替" },
+                { "id": "science-g5s1-u1-t2", "title": "地球公转、地轴倾斜与四季" },
+                { "id": "science-g5s1-u1-t3", "title": "不同地区的时差现象" }
+              ]
+            },
+            {
+              "id": "science-g5s1-u2",
+              "title": "第二单元 简单机械",
+              "summary": "认识杠杆、轮轴、滑轮与斜面的省力原理及生活应用。",
+              "topics": [
+                { "id": "science-g5s1-u2-t1", "title": "杠杆的三点与省力/费力判断" },
+                { "id": "science-g5s1-u2-t2", "title": "定滑轮、动滑轮与滑轮组" },
+                { "id": "science-g5s1-u2-t3", "title": "斜面坡度与省力效果" }
+              ]
+            },
+            {
+              "id": "science-g5s1-u3",
+              "title": "第三单元 物质的变化",
+              "summary": "区分没有生成新物质的物理变化与生成新物质的化学变化。",
+              "topics": [
+                { "id": "science-g5s1-u3-t1", "title": "物理变化与化学变化的判断" },
+                { "id": "science-g5s1-u3-t2", "title": "铁生锈的原因与防锈方法" }
+              ]
+            },
+            {
+              "id": "science-g5s1-u4",
+              "title": "第四单元 计量时间",
+              "summary": "了解日晷、水钟和摆钟的计时原理，探究摆的快慢影响因素。",
+              "topics": [
+                { "id": "science-g5s1-u4-t1", "title": "古代计时工具的工作原理" },
+                { "id": "science-g5s1-u4-t2", "title": "摆长决定单摆周期" }
+              ]
+            },
+            {
+              "id": "science-g5s1-u5",
+              "title": "第五单元 健康与人体系统",
+              "summary": "认识神经系统、血液循环系统和运动保护的基本知识。",
+              "topics": [
+                { "id": "science-g5s1-u5-t1", "title": "大脑与神经系统的协调作用" },
+                { "id": "science-g5s1-u5-t2", "title": "心脏跳动与血液循环" }
+              ]
+            }
+          ]
+        },
+        {
+          "semester": 2,
+          "label": "五年级下册",
+          "units": [
+            {
+              "id": "science-g5s2-u1",
+              "title": "第一单元 显微镜下的微小世界",
+              "summary": "了解放大镜与显微镜的作用，初识细胞与常见微生物。",
+              "topics": [
+                { "id": "science-g5s2-u1-t1", "title": "凸透镜放大作用与显微镜结构" },
+                { "id": "science-g5s2-u1-t2", "title": "细胞是生物体的基本单位" },
+                { "id": "science-g5s2-u1-t3", "title": "有益微生物与食品发霉防护" }
+              ]
+            },
+            {
+              "id": "science-g5s2-u2",
+              "title": "第二单元 能量与转换",
+              "summary": "认识机械能、热能、光能、电能与化学能及其相互转换。",
+              "topics": [
+                { "id": "science-g5s2-u2-t1", "title": "电磁铁的性质与磁性强弱" },
+                { "id": "science-g5s2-u2-t2", "title": "生活中的能量转换实例" },
+                { "id": "science-g5s2-u2-t3", "title": "风能、太阳能等清洁能源" }
+              ]
+            },
+            {
+              "id": "science-g5s2-u3",
+              "title": "第三单元 浩瀚宇宙",
+              "summary": "认识太阳系八大行星、银河系及人类航天探索历程。",
+              "topics": [
+                { "id": "science-g5s2-u3-t1", "title": "太阳系八大行星与排列特征" },
+                { "id": "science-g5s2-u3-t2", "title": "日食与月食的成因" },
+                { "id": "science-g5s2-u3-t3", "title": "中国航天与太空探索成就" }
+              ]
+            },
+            {
+              "id": "science-g5s2-u4",
+              "title": "第四单元 生物多样性与保护",
+              "summary": "理解遗传与变异现象，认识到保护生物多样性的重要意义。",
+              "topics": [
+                { "id": "science-g5s2-u4-t1", "title": "生物的遗传与变异现象" },
+                { "id": "science-g5s2-u4-t2", "title": "濒危物种保护与湿地生态" }
+              ]
+            },
+            {
+              "id": "science-g5s2-u5",
+              "title": "第五单元 工程设计与可持续发展",
+              "summary": "综合运用科学与数学知识完成一项小型绿色工程设计与改进。",
+              "topics": [
+                { "id": "science-g5s2-u5-t1", "title": "工程设计流程：需求-设计-制作-测试" },
+                { "id": "science-g5s2-u5-t2", "title": "低碳生活与可持续发展方案" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "subject": "science",
+  "grade": 1,
+  "semester": 2,
+  "edition": "上海小学科学（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "science-g1s2-u1-l1",
+      "unitId": "science-g1s2-u1",
+      "title": "周围的动物和它们的本领",
+      "durationMin": 7,
+      "summary": "观察金鱼、蜗牛、小鸟等动物的外形和运动方式，学会爱护动物。",
+      "visualKey": "sci-generic",
+      "preview": {
+        "question": "小金鱼在水里自由自在地游动，靠的是什么？",
+        "visualKey": "sci-generic",
+        "emoji": "🐟",
+        "options": [
+          "鳍",
+          "翅膀",
+          "腿"
+        ],
+        "hint": "它身体两边和尾巴上摇来摇去的部分哦！",
+        "answerReveal": "金鱼靠鳍在水中划水、保持平衡。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "动物运动方式真多",
+          "content": "金鱼靠鳍游，小鸟靠翅膀飞，蜗牛靠腹足慢慢爬，兔子靠腿跳。",
+          "tip": "不同的身体结构帮助它们适应家园。"
+        },
+        {
+          "title": "观察小动物要温柔",
+          "content": "观察蜗牛或蚂蚁时轻拿轻放，观察完送它们回到大自然。",
+          "tip": "不吓唬、不伤害小生命。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s2-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "蜗牛背着硬硬的壳，它是怎么走路的？",
+          "speakText": "蜗牛背着硬硬的壳，它是怎么走路的？",
+          "options": [
+            "贴着地面慢慢爬",
+            "在天空飞",
+            "像兔子一样跳",
+            "在水里游泳"
+          ],
+          "answer": "贴着地面慢慢爬",
+          "explanation": "蜗牛没有脚，它靠肚子下面软软的腹足波浪一样慢慢爬行。"
+        },
+        {
+          "id": "science-g1s2-u1-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把小动物和它的运动本领连起来：",
+          "speakText": "把小动物和它的运动本领连起来。",
+          "pairs": [
+            {
+              "left": "金鱼",
+              "right": "在水里游",
+              "emoji": "🐟"
+            },
+            {
+              "left": "小鸟",
+              "right": "在天上飞",
+              "emoji": "🐦"
+            },
+            {
+              "left": "蜗牛",
+              "right": "在叶上爬",
+              "emoji": "🐌"
+            },
+            {
+              "left": "兔子",
+              "right": "在草地跳",
+              "emoji": "🐰"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "每种小动物都有自己独特的运动本领。"
+        },
+        {
+          "id": "science-g1s2-u1-l1-q3",
+          "type": "true_false",
+          "prompt": "观察完抓来的小蜗牛，可以把它放回湿润的草丛里。",
+          "speakText": "判断对错：观察完抓来的小蜗牛，可以把它放回湿润的草丛里。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "草丛湿润阴凉，是蜗牛喜欢的新家，观察后要送它回家。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "金鱼的本领",
+          "back": "用鳍游泳，用鳃在水里呼吸。",
+          "emoji": "🐠"
+        },
+        {
+          "front": "爱护小动物",
+          "back": "轻声观察不打扰，看完送它回家。",
+          "emoji": "💚"
+        }
+      ],
+      "parentPrompt": "和孩子聊聊：“如果明天可以变成一种小动物，你想变成会游、会飞还是会跳的？”"
+    },
+    {
+      "id": "science-g1s2-u2-l1",
+      "unitId": "science-g1s2-u2",
+      "title": "认识水和身边的空气",
+      "durationMin": 8,
+      "summary": "发现水无色透明、会流动、没有固定形状，感受空气无处不在。",
+      "visualKey": "sci-water-states",
+      "preview": {
+        "question": "把水倒进圆杯子和方碗里，水的形状会？",
+        "visualKey": "sci-water-states",
+        "emoji": "💧",
+        "options": [
+          "跟着杯子变形状",
+          "一直是方形",
+          "一直是圆形"
+        ],
+        "hint": "水是会流动的液体哦！",
+        "answerReveal": "水没有固定形状，倒进什么容器就变成什么形状。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "水的三个小秘密",
+          "content": "清水没有颜色、没有气味、透明、会流动，也没有固定形状。",
+          "tip": "牛奶是白色的，不透明哦。"
+        },
+        {
+          "title": "看不见的空气",
+          "content": "空气看不见也摸不着，但扇一扇能感觉到风，它到处都有。",
+          "tip": "每天都要节约用水，关紧水龙头。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s2-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "下面哪句话说的是清水的特点？",
+          "speakText": "下面哪句话说的是清水的特点？",
+          "options": [
+            "没有颜色、透明、会流动",
+            "白色的、不透明",
+            "有固定形状、硬硬的",
+            "酸酸的、黄色"
+          ],
+          "answer": "没有颜色、透明、会流动",
+          "explanation": "清水无色无味、透明、会流动、没有固定形状。"
+        },
+        {
+          "id": "science-g1s2-u2-l1-q2",
+          "type": "true_false",
+          "prompt": "我们看不见空气，所以教室里没有空气。",
+          "speakText": "判断对错：我们看不见空气，所以教室里没有空气。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "空气无色透明看不见，但它无处不在，我们每天都在呼吸空气。"
+        },
+        {
+          "id": "science-g1s2-u2-l1-q3",
+          "type": "fill_blank",
+          "prompt": "用完水要及时关紧水龙头，我们要 ______ 用水。",
+          "speakText": "用完水要及时关紧水龙头，我们要什么用水？",
+          "answer": "节约",
+          "explanation": "淡水资源非常宝贵，每个人都要节约用水。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "清水的特点",
+          "back": "无色、无味、透明、会流动、无固定形状。",
+          "emoji": "🚰"
+        },
+        {
+          "front": "怎么找到空气",
+          "back": "用扇子扇风，吹起塑料袋都能感受到。",
+          "emoji": "💨"
+        }
+      ],
+      "parentPrompt": "洗手时问问孩子：“打肥皂时把水龙头关掉，能帮地球省下好多水对不对？”"
+    },
+    {
+      "id": "science-g1s2-u3-l1",
+      "unitId": "science-g1s2-u3",
+      "title": "生活中的常见材料",
+      "durationMin": 7,
+      "summary": "辨认木头、塑料、纸、金属等常见材料，知道纸会吸水。",
+      "visualKey": "sci-materials",
+      "preview": {
+        "question": "下雨天穿的雨衣，通常用哪种不怕水的材料做成？",
+        "visualKey": "sci-materials",
+        "emoji": "🧥",
+        "options": [
+          "塑料",
+          "普通纸",
+          "棉花"
+        ],
+        "hint": "纸遇到水会湿透破掉哦！",
+        "answerReveal": "雨衣用塑料做，防水又轻便！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "材料大点名",
+          "content": "铅笔是木头，尺子常是塑料，钥匙是金属，绘本是纸做的。",
+          "tip": "不同材料有不同的本领。"
+        },
+        {
+          "title": "纸的吸水小本领",
+          "content": "餐巾纸吸水性很强，普通打印纸吸水性弱一些，蜡纸不太吸水。",
+          "tip": "洒了水，用餐巾纸擦得最干净。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s2-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "牛奶洒在桌上了，用哪种纸擦起来吸水性最好？",
+          "speakText": "牛奶洒在桌上了，用哪种纸擦起来吸水性最好？",
+          "options": [
+            "餐巾纸",
+            "光滑卡片纸",
+            "塑料袋",
+            "油蜡纸"
+          ],
+          "answer": "餐巾纸",
+          "explanation": "餐巾纸松软多孔，吸水性特别强。"
+        },
+        {
+          "id": "science-g1s2-u3-l1-q2",
+          "type": "classify_bins",
+          "prompt": "把下面的物品放进它们对应的材料筐里：",
+          "speakText": "把下面的物品放进木头、塑料、金属对应的材料筐里。",
+          "bins": [
+            {
+              "id": "wood",
+              "label": "木头",
+              "emoji": "🪵"
+            },
+            {
+              "id": "plastic",
+              "label": "塑料",
+              "emoji": "🧴"
+            },
+            {
+              "id": "metal",
+              "label": "金属",
+              "emoji": "🔩"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "木头积木",
+              "emoji": "🧱",
+              "binId": "wood"
+            },
+            {
+              "text": "矿泉水瓶",
+              "emoji": "🧴",
+              "binId": "plastic"
+            },
+            {
+              "text": "不锈钢勺子",
+              "emoji": "🥄",
+              "binId": "metal"
+            },
+            {
+              "text": "钥匙",
+              "emoji": "🔑",
+              "binId": "metal"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "生活里每件物品都有合适的材料，木头轻便结实，塑料防水，金属坚硬。"
+        },
+        {
+          "id": "science-g1s2-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "做饭用的铁锅用金属做，是因为金属不怕火烧。",
+          "speakText": "判断对错：做饭用的铁锅用金属做，是因为金属不怕火烧。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "金属导热快、不怕高温，很适合用来做锅。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "常见四大材料",
+          "back": "木头、塑料、纸、金属。",
+          "emoji": "🛠️"
+        },
+        {
+          "front": "谁最吸水",
+          "back": "餐巾纸吸水最快，塑料不吸水。",
+          "emoji": "🧻"
+        }
+      ],
+      "parentPrompt": "餐桌上摸一摸勺子、碗、筷子和餐巾纸，猜猜它们分别是什么材料做的！"
+    }
+  ]
+}

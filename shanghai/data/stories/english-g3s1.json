@@ -1,0 +1,250 @@
+{
+  "subject": "english",
+  "grade": 3,
+  "semester": 1,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g3s1-1",
+      "unitId": "english-g3s1-u1",
+      "title": "The Lost Yellow Hat",
+      "level": "L3-A",
+      "lang": "en-US",
+      "summary": "Mia finds a yellow hat near the classroom door and helps a new friend get it back.",
+      "paragraphs": [
+        {
+          "text": "It is Monday morning. Mia walks into her classroom with a big smile.",
+          "translation": "这是一个星期一的早晨。米娅带着大大的微笑走进教室。"
+        },
+        {
+          "text": "Near the door, she sees a bright yellow hat on the floor.",
+          "translation": "在门附近，她看见地板上有一顶亮黄色的帽子。"
+        },
+        {
+          "text": "Mia picks up the hat and asks a boy, \"Hi! What's your name? Is this your hat?\"",
+          "translation": "米娅捡起帽子问一个男孩：“嗨！你叫什么名字？这是你的帽子吗？”"
+        },
+        {
+          "text": "The boy looks at the hat and says, \"I'm Sam! Yes, that is my yellow hat!\"",
+          "translation": "男孩看了看帽子说：“我叫山姆！是的，那是我的黄帽子！”"
+        },
+        {
+          "text": "Mia hands it to him. Sam says, \"Thank you so much! You are very kind.\"",
+          "translation": "米娅把帽子递给他。山姆说：“非常感谢你！你真善良。”"
+        },
+        {
+          "text": "Now Mia and Sam are good friends. They sit together and read books every day.",
+          "translation": "现在米娅和山姆成了好朋友。他们每天坐在一起看书。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "bright",
+          "meaning": "明亮的、鲜艳的"
+        },
+        {
+          "word": "pick up",
+          "meaning": "捡起、拾起"
+        },
+        {
+          "word": "kind",
+          "meaning": "善良的、友好的"
+        },
+        {
+          "word": "together",
+          "meaning": "一起"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g3s1-1-q1",
+          "type": "single_choice",
+          "prompt": "What color is the lost hat?",
+          "speakText": "What color is the lost hat?",
+          "options": ["Red", "Blue", "Yellow", "Green"],
+          "answer": "Yellow",
+          "explanation": "第二句写道：she sees a bright yellow hat on the floor.（亮黄色的帽子）。"
+        },
+        {
+          "id": "en-story-g3s1-1-q2",
+          "type": "listen_choice",
+          "prompt": "听问题，选出这顶帽子的主人是谁。",
+          "speakText": "Whose hat is it?",
+          "options": ["Mia", "Sam", "Miss Chen", "Tom"],
+          "answer": "Sam",
+          "explanation": "男孩说：I'm Sam! Yes, that is my yellow hat!"
+        },
+        {
+          "id": "en-story-g3s1-1-q3",
+          "type": "true_false",
+          "prompt": "Mia and Sam become good friends at the end of the story.",
+          "speakText": "Mia and Sam become good friends.",
+          "options": ["对", "错"],
+          "answer": "对",
+          "explanation": "最后一段说 Now Mia and Sam are good friends.（现在他们成了好朋友）。"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g3s1-2",
+      "unitId": "english-g3s1-u4",
+      "title": "A Windy Kite Day",
+      "level": "L3-A",
+      "lang": "en-US",
+      "summary": "On a sunny and windy autumn afternoon, Ben and Lily go to the park to fly their red kite.",
+      "paragraphs": [
+        {
+          "text": "Today is Saturday. Ben looks out of the window in the morning.",
+          "translation": "今天是星期六。本早上往窗外看。"
+        },
+        {
+          "text": "The sky is blue and sunny. In the afternoon, it is cool and a little windy.",
+          "translation": "天空又蓝又晴朗。到了下午，天气凉爽，还有一点刮风。"
+        },
+        {
+          "text": "\"Let's go to the park and fly a kite!\" says his sister Lily.",
+          "translation": "“我们去公园放风筝吧！”他的妹妹莉莉说。"
+        },
+        {
+          "text": "Ben puts on his blue jacket and carries a big red kite.",
+          "translation": "本穿上他的蓝外套，拿着一只大红风筝。"
+        },
+        {
+          "text": "They run on the green grass. Soon, the red kite flies high in the sky!",
+          "translation": "他们在绿草地上奔跑。很快，红风筝飞得高高的！"
+        },
+        {
+          "text": "Lily claps her hands and laughs, \"Look! Our kite looks like a happy bird!\"",
+          "translation": "莉莉拍着手笑起来：“看！我们的风筝看起来像一只快乐的小鸟！”"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "windy",
+          "meaning": "刮风的、多风的"
+        },
+        {
+          "word": "put on",
+          "meaning": "穿上"
+        },
+        {
+          "word": "jacket",
+          "meaning": "夹克衫、外套"
+        },
+        {
+          "word": "clap",
+          "meaning": "拍手、鼓掌"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g3s1-2-q1",
+          "type": "single_choice",
+          "prompt": "How is the weather in the afternoon?",
+          "speakText": "How is the weather in the afternoon?",
+          "options": ["Rainy and cold", "Cool and windy", "Hot and sunny", "Cloudy and wet"],
+          "answer": "Cool and windy",
+          "explanation": "第二句写道：In the afternoon, it is cool and a little windy."
+        },
+        {
+          "id": "en-story-g3s1-2-q2",
+          "type": "fill_blank",
+          "prompt": "Ben carries a big ____ kite.（请填入颜色单词，小写）",
+          "speakText": "Ben carries a big red kite.",
+          "answer": "red",
+          "explanation": "第四句明确写道：carries a big red kite."
+        },
+        {
+          "id": "en-story-g3s1-2-q3",
+          "type": "single_choice",
+          "prompt": "What does the kite look like in the sky?",
+          "speakText": "What does the kite look like in the sky?",
+          "options": ["A big elephant", "A happy bird", "A yellow cat", "A small fish"],
+          "answer": "A happy bird",
+          "explanation": "最后一句莉莉说：Our kite looks like a happy bird!"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g3s1-3",
+      "unitId": "english-g3s1-u6",
+      "title": "Pip the Little Duck",
+      "level": "L3-B",
+      "lang": "en-US",
+      "summary": "Pip the little duck learns that every animal has its own special talent.",
+      "paragraphs": [
+        {
+          "text": "Pip is a small yellow duck. He lives near a quiet green pond.",
+          "translation": "皮普是一只黄色的小鸭子。他住在一个安静的绿色池塘边。"
+        },
+        {
+          "text": "One day, he sees a bird. \"Wow, you can fly so high!\" says Pip.",
+          "translation": "一天，他看见一只小鸟。“哇，你能飞这么高！”皮普说。"
+        },
+        {
+          "text": "Next, he sees a monkey. \"Cool! You can climb a tall tree!\" says Pip.",
+          "translation": "接着，他看见一只猴子。“真酷！你能爬高高的树！”皮普说。"
+        },
+        {
+          "text": "Pip feels a little sad. He cannot fly high, and he cannot climb a tree.",
+          "translation": "皮普有点难过。他既不能飞得高，也不会爬树。"
+        },
+        {
+          "text": "Suddenly, a red ball falls into the pond. Pip jumps in and swims very fast to get it!",
+          "translation": "突然，一个红球掉进了池塘。皮普跳进水里，游得飞快把球拿了回来！"
+        },
+        {
+          "text": "The bird and the monkey cheer for him. Now Pip knows he can swim the best!",
+          "translation": "小鸟和猴子都为他欢呼。现在皮普知道，他游泳最棒啦！"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "pond",
+          "meaning": "池塘"
+        },
+        {
+          "word": "climb",
+          "meaning": "爬、攀登"
+        },
+        {
+          "word": "suddenly",
+          "meaning": "突然"
+        },
+        {
+          "word": "cheer",
+          "meaning": "欢呼、加油"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g3s1-3-q1",
+          "type": "single_choice",
+          "prompt": "What can Pip the little duck do best?",
+          "speakText": "What can Pip the little duck do best?",
+          "options": ["Fly high", "Climb a tree", "Swim fast", "Read books"],
+          "answer": "Swim fast",
+          "explanation": "最后两句说明皮普游泳飞快，he can swim the best!"
+        },
+        {
+          "id": "en-story-g3s1-3-q2",
+          "type": "listen_choice",
+          "prompt": "听问题，选出掉进池塘里的东西。",
+          "speakText": "What falls into the pond?",
+          "options": ["A yellow hat", "A red ball", "A green apple", "A blue pen"],
+          "answer": "A red ball",
+          "explanation": "第五句写道：a red ball falls into the pond."
+        },
+        {
+          "id": "en-story-g3s1-3-q3",
+          "type": "true_false",
+          "prompt": "The monkey can climb a tall tree.",
+          "speakText": "The monkey can climb a tall tree.",
+          "options": ["对", "错"],
+          "answer": "对",
+          "explanation": "第三句皮普对猴子说：You can climb a tall tree!"
+        }
+      ]
+    }
+  ]
+}

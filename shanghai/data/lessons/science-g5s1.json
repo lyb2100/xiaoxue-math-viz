@@ -1,0 +1,256 @@
+{
+  "subject": "science",
+  "grade": 5,
+  "semester": 1,
+  "edition": "沪教版（五四学制）",
+  "reviewStatus": "ai_draft_pending_review",
+  "lessons": [
+    {
+      "id": "science-g5s1-u1-l1",
+      "unitId": "science-g5s1-u1",
+      "title": "地球自转、公转与四季交替",
+      "durationMin": 11,
+      "summary": "理解地球自转产生昼夜交替和时差，公转加上地轴倾斜导致四季变化。",
+      "knowledgePoints": [
+        {
+          "title": "自转产生昼夜交替",
+          "content": "地球绕地轴自西向东自转，约 24 小时一周，带来昼夜交替和东边先看到日出。",
+          "tip": "自西向东转，太阳看起来东升西落。"
+        },
+        {
+          "title": "公转与地轴倾斜造就四季",
+          "content": "地球绕太阳公转约一年，地轴始终倾斜，阳光直射点南北移动从而形成四季。",
+          "tip": "不是离太阳近就热，而是直射光更集中。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sci-g5s1-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "地球自转的方向和周期分别是（ ）。",
+          "speakText": "地球自转的方向和周期分别是什么？",
+          "options": [
+            "自东向西，约 24 小时",
+            "自西向东，约 24 小时",
+            "自西向东，约 365 天",
+            "自东向西，约 365 天"
+          ],
+          "answer": "自西向东，约 24 小时",
+          "explanation": "地球自转方向是自西向东，周期约 24 小时（一天），由此产生昼夜交替。"
+        },
+        {
+          "id": "sci-g5s1-u1-l1-q2",
+          "type": "true_false",
+          "prompt": "北半球夏天比冬天热，是因为夏天地球离太阳更近。",
+          "speakText": "判断对错：北半球夏天比冬天热，是因为夏天地球离太阳更近。",
+          "options": ["正确", "错误"],
+          "answer": "错误",
+          "explanation": "四季冷暖主要由地轴倾斜导致太阳直射点变化（照射角度和昼长）决定，与日地距离远近关系不大。"
+        },
+        {
+          "id": "sci-g5s1-u1-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把地球运动和它产生的自然现象配成一对：",
+          "speakText": "把地球运动和它产生的自然现象配成一对。",
+          "pairs": [
+            { "left": "地球自转", "right": "昼夜交替与时差", "emoji": "🌓" },
+            { "left": "地球公转+地轴倾斜", "right": "春夏秋冬四季更替", "emoji": "🍂" },
+            { "left": "太阳直射北半球", "right": "上海昼长夜短（夏季）", "emoji": "☀️" },
+            { "left": "东边先迎来黎明", "right": "上海比乌鲁木齐先见日出", "emoji": "🌅" }
+          ],
+          "answer": "matched",
+          "explanation": "自转管“一天”（昼夜、时差），公转加倾斜管“一年”（四季、昼夜长短变化）。"
+        }
+      ],
+      "visualKey": "sci-thermometer",
+      "preview": {
+        "question": "上海和乌鲁木齐，哪个城市早晨更先看到太阳升起？",
+        "visualKey": "sci-thermometer",
+        "emoji": "🌍",
+        "options": ["上海", "乌鲁木齐", "同时看到"],
+        "hint": "地球自西向东转，谁在东边谁先照到太阳！",
+        "answerReveal": "上海在东边，所以比乌鲁木齐更早迎来日出。"
+      },
+      "flashcards": [
+        {
+          "front": "自转 vs 公转",
+          "back": "自转一周 24 小时（昼夜）；公转一周 1 年（四季）。",
+          "emoji": "🪐"
+        },
+        {
+          "front": "为什么有四季？",
+          "back": "地轴倾斜 + 地球公转 → 太阳直射角度周期变化。",
+          "emoji": "🌤️"
+        }
+      ],
+      "parentPrompt": "晚上关灯用手电筒照一个橘子慢慢转动，带孩子亲眼看看“白天和黑夜”是怎么交替的！"
+    },
+    {
+      "id": "science-g5s1-u2-l1",
+      "unitId": "science-g5s1-u2",
+      "title": "杠杆、滑轮与斜面的省力秘密",
+      "durationMin": 11,
+      "summary": "认识常见简单机械（杠杆、定滑轮、动滑轮、斜面），理解省力原理与生活应用。",
+      "knowledgePoints": [
+        {
+          "title": "杠杆省力还是费力",
+          "content": "支点离阻力点近、离用力点远时省力（如开瓶器）；反之则费力但省距离（如筷子）。",
+          "tip": "找准支点、用力点、阻力点这三个点。"
+        },
+        {
+          "title": "滑轮与斜面特点",
+          "content": "定滑轮只改方向不省力，动滑轮省力不改方向；斜面坡度越小越省力。",
+          "tip": "盘山公路就是把陡坡拉长，省力上山。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sci-g5s1-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "学校升旗杆顶端安装的滑轮是（ ），它能改变用力方向。",
+          "speakText": "学校升旗杆顶端安装的滑轮是什么？",
+          "options": ["定滑轮", "动滑轮", "斜面", "齿轮"],
+          "answer": "定滑轮",
+          "explanation": "旗杆顶端滑轮位置固定不动，属于定滑轮，向下拉绳就能让国旗向上升。"
+        },
+        {
+          "id": "sci-g5s1-u2-l1-q2",
+          "type": "true_false",
+          "prompt": "把同一箱重物推上车厢，木板搭得越陡（坡度越大）就越省力。",
+          "speakText": "判断对错：木板搭得越陡就越省力。",
+          "options": ["正确", "错误"],
+          "answer": "错误",
+          "explanation": "斜面坡度越小（越平缓），推上去越省力，但走的路程更长。"
+        },
+        {
+          "id": "sci-g5s1-u2-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面 6 种生活工具放进“省力杠杆”或“费力杠杆”篮子里：",
+          "speakText": "把下面的生活工具按省力杠杆和费力杠杆分一分类。",
+          "bins": [
+            { "id": "save", "label": "省力杠杆", "emoji": "💪" },
+            { "id": "cost", "label": "费力杠杆", "emoji": "🥢" }
+          ],
+          "cardAssignments": [
+            { "text": "开瓶器", "emoji": "🍾", "binId": "save" },
+            { "text": "筷子", "emoji": "🥢", "binId": "cost" },
+            { "text": "核桃夹", "emoji": "🌰", "binId": "save" },
+            { "text": "镊子", "emoji": "🤏", "binId": "cost" },
+            { "text": "剪铁皮的大剪刀", "emoji": "✂️", "binId": "save" },
+            { "text": "钓鱼竿", "emoji": "🎣", "binId": "cost" }
+          ],
+          "answer": "classified",
+          "explanation": "动力臂大于阻力臂省力（开瓶器、核桃夹、铁皮剪）；反之费力但灵活（筷子、镊子、钓鱼竿）。"
+        }
+      ],
+      "visualKey": "sci-materials",
+      "preview": {
+        "question": "为什么盘山公路要修得弯弯曲曲绕好几圈？",
+        "visualKey": "sci-materials",
+        "emoji": "⚙️",
+        "options": ["为了好看", "延长路程减小坡度，开车更省力", "为了让车开得更快"],
+        "hint": "想想爬陡楼梯和走缓坡哪个更轻松！",
+        "answerReveal": "坡度越缓的斜面越省力，盘山公路就是大斜面。"
+      },
+      "flashcards": [
+        {
+          "front": "定滑轮 vs 动滑轮",
+          "back": "定滑轮：改方向不省力；动滑轮：省力不改方向。",
+          "emoji": "🏗️"
+        },
+        {
+          "front": "斜面的秘密",
+          "back": "坡度越平缓越省力，但需要移动的距离越长。",
+          "emoji": "📐"
+        }
+      ],
+      "parentPrompt": "在厨房里找找剪刀、筷子和开瓶器，让孩子指一指它们的“支点”分别在哪里！"
+    },
+    {
+      "id": "science-g5s1-u3-l1",
+      "unitId": "science-g5s1-u3",
+      "title": "物理变化与化学变化辨析",
+      "durationMin": 11,
+      "summary": "掌握区分物理变化与化学变化的根本标准——是否产生新物质，了解铁生锈原因与防锈法。",
+      "knowledgePoints": [
+        {
+          "title": "物理变化与化学变化",
+          "content": "物理变化只改变形状或状态，不产生新物质；化学变化一定产生了新的物质。",
+          "tip": "发光、发热、变色、冒泡常提示化学变化。"
+        },
+        {
+          "title": "铁生锈需要水和空气",
+          "content": "铁在同时接触水和空气（氧气）时容易生锈。刷漆、涂油、保持干燥都能防锈。",
+          "tip": "隔绝水或空气之一，就能减慢生锈。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "sci-g5s1-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "判断一种变化是物理变化还是化学变化，最根本的标准是（ ）。",
+          "speakText": "判断物理变化还是化学变化，最根本的标准是什么？",
+          "options": [
+            "有没有发光",
+            "形状有没有变",
+            "有没有产生新物质",
+            "温度有没有变"
+          ],
+          "answer": "有没有产生新物质",
+          "explanation": "产生新物质的变化才是化学变化，只改变形态、状态而物质本身不变的是物理变化。"
+        },
+        {
+          "id": "sci-g5s1-u3-l1-q2",
+          "type": "classify_bins",
+          "prompt": "把下面 6 个生活现象放进“物理变化”或“化学变化”篮子里：",
+          "speakText": "把下面 6 个生活现象按物理变化和化学变化分一分类。",
+          "bins": [
+            { "id": "phy", "label": "物理变化", "emoji": "🧊" },
+            { "id": "chem", "label": "化学变化", "emoji": "🔥" }
+          ],
+          "cardAssignments": [
+            { "text": "冰块融化成水", "emoji": "💧", "binId": "phy" },
+            { "text": "木柴燃烧成灰", "emoji": "🔥", "binId": "chem" },
+            { "text": "铁钉生锈", "emoji": "🔩", "binId": "chem" },
+            { "text": "把纸折成千纸鹤", "emoji": "📄", "binId": "phy" },
+            { "text": "小苏打加白醋冒泡", "emoji": "🫧", "binId": "chem" },
+            { "text": "玻璃杯摔碎", "emoji": "🥛", "binId": "phy" }
+          ],
+          "answer": "classified",
+          "explanation": "融化、折纸、摔碎都没有产生新物质；燃烧、生锈、产生二氧化碳气体都生成了新物质。"
+        },
+        {
+          "id": "sci-g5s1-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "自行车链条上涂润滑油，既能减少摩擦，又能隔绝水和空气防止生锈。",
+          "speakText": "判断对错：自行车链条涂润滑油既能减少摩擦，又能防锈。",
+          "options": ["正确", "错误"],
+          "answer": "正确",
+          "explanation": "涂油形成保护膜，隔绝了水和氧气，同时起润滑作用，一举两得。"
+        }
+      ],
+      "visualKey": "sci-water-states",
+      "preview": {
+        "question": "把一张纸撕成碎片，和把一张纸烧成灰，哪个是化学变化？",
+        "visualKey": "sci-water-states",
+        "emoji": "🧪",
+        "options": ["撕成碎片", "烧成灰", "两个都是"],
+        "hint": "哪一个变成了完全不同的新物质？",
+        "answerReveal": "烧成灰产生了新物质，所以是化学变化。"
+      },
+      "flashcards": [
+        {
+          "front": "核心判断金标准",
+          "back": "有没有生成新物质！有 → 化学变化；没有 → 物理变化。",
+          "emoji": "⭐"
+        },
+        {
+          "front": "铁防锈三大招",
+          "back": "保持干燥、刷油漆/涂油、电镀隔绝空气与水。",
+          "emoji": "🛡️"
+        }
+      ],
+      "parentPrompt": "和孩子在厨房找一个铁锅或铁勺，说说家里是怎么保护它不生锈的！"
+    }
+  ]
+}
