@@ -1,0 +1,11 @@
+{
+  "name": "xiaoxue-math-viz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "人教版小学 1-6 年级数学交互可视化 + 思维训练营（Cloudflare 静态部署版）",
+  "scripts": {
+    "build": "node scripts/build_dist.mjs",
+    "verify:ordinary": "node scripts/verify_ordinary_refactor.mjs",
+    "verify:direct": "node scripts/verify_direct_manipulation.mjs"
+  }
+}
