@@ -11,10 +11,10 @@
       "title": "精准动词让画面动起来",
       "durationMin": 9,
       "summary": "在自然观察短文中辨析“披、鼓、露、甩”等精准动词，学会把小动物的动作写得活灵活现。",
-      "visualKey": "cn-action-verbs",
+      "visualKey": "cn-metaphor-person",
       "preview": {
         "question": "小青蛙跳进池塘，用哪个词最能写出它慢慢靠近荷叶的样子？",
-        "visualKey": "cn-action-verbs",
+        "visualKey": "cn-metaphor-person",
         "emoji": "🐸",
         "options": [
           "游过去",
@@ -101,14 +101,38 @@
           "prompt": "把下面的动词送回对应的小动物身边：",
           "speakText": "把下面的动词分给天上飞的小鸟和水里游的小鱼。",
           "bins": [
-            { "id": "sky", "label": "小鸟的动作", "emoji": "🐦" },
-            { "id": "water", "label": "小鱼的动作", "emoji": "🐟" }
+            {
+              "id": "sky",
+              "label": "小鸟的动作",
+              "emoji": "🐦"
+            },
+            {
+              "id": "water",
+              "label": "小鱼的动作",
+              "emoji": "🐟"
+            }
           ],
           "cardAssignments": [
-            { "text": "展翅飞翔", "emoji": "🕊️", "binId": "sky" },
-            { "text": "摇尾游泳", "emoji": "🌊", "binId": "water" },
-            { "text": "停在枝头", "emoji": "🌿", "binId": "sky" },
-            { "text": "吐出泡泡", "emoji": "🫧", "binId": "water" }
+            {
+              "text": "展翅飞翔",
+              "emoji": "🕊️",
+              "binId": "sky"
+            },
+            {
+              "text": "摇尾游泳",
+              "emoji": "🌊",
+              "binId": "water"
+            },
+            {
+              "text": "停在枝头",
+              "emoji": "🌿",
+              "binId": "sky"
+            },
+            {
+              "text": "吐出泡泡",
+              "emoji": "🫧",
+              "binId": "water"
+            }
           ],
           "answer": "classified",
           "explanation": "飞翔、停在枝头是小鸟的动作；游泳、吐泡泡是小鱼的动作。"
@@ -134,10 +158,10 @@
       "title": "部首查字法小帮手",
       "durationMin": 8,
       "summary": "掌握部首查字法的四个基本步骤，能独立用字典查出不认识的汉字。",
-      "visualKey": "cn-radical-lookup",
+      "visualKey": "cn-diary",
       "preview": {
         "question": "遇到一个完全不认识的字“榕”，应该用哪种方法查字典？",
-        "visualKey": "cn-radical-lookup",
+        "visualKey": "cn-diary",
         "emoji": "📖",
         "options": [
           "音序查字法",
@@ -247,10 +271,10 @@
       "title": "比喻句里的山水画",
       "durationMin": 9,
       "summary": "读懂描写山水的比喻句，学会用“像”“好像”把看到的景物写得美丽又形象。",
-      "visualKey": "cn-simile-landscape",
+      "visualKey": "cn-poetry-scene",
       "preview": {
         "question": "“弯弯的月亮像____。”下面哪个比喻最形象？",
-        "visualKey": "cn-simile-landscape",
+        "visualKey": "cn-poetry-scene",
         "emoji": "🌙",
         "options": [
           "一条小船",
@@ -333,9 +357,21 @@
           "prompt": "把景物和最合适的比喻连成一对：",
           "speakText": "把左边的景物和右边最像的事物连起来。",
           "pairs": [
-            { "left": "弯弯的月亮", "right": "一条小船", "emoji": "🌙" },
-            { "left": "平静的湖面", "right": "一面大镜子", "emoji": "🪞" },
-            { "left": "弯曲的小路", "right": "一条长丝带", "emoji": "🎀" }
+            {
+              "left": "弯弯的月亮",
+              "right": "一条小船",
+              "emoji": "🌙"
+            },
+            {
+              "left": "平静的湖面",
+              "right": "一面大镜子",
+              "emoji": "🪞"
+            },
+            {
+              "left": "弯曲的小路",
+              "right": "一条长丝带",
+              "emoji": "🎀"
+            }
           ],
           "answer": "matched",
           "explanation": "比喻要抓住相似点：月亮像小船、湖面像镜子、小路像丝带。"

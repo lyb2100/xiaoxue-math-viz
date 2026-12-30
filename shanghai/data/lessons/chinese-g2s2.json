@@ -11,10 +11,10 @@
       "title": "春天的脚步与朗读重音",
       "durationMin": 9,
       "summary": "读好描写春天的轻快短文，学会抓住关键词读出重音和喜悦的语气。",
-      "visualKey": "cn-spring-reading",
+      "visualKey": "cn-poetry-scene",
       "preview": {
         "question": "“小草从地下探出头来，那是春天的眉毛吧？”这句话应该用什么语气读？",
-        "visualKey": "cn-spring-reading",
+        "visualKey": "cn-poetry-scene",
         "emoji": "🌱",
         "options": [
           "好奇又惊喜",
@@ -101,9 +101,21 @@
           "prompt": "把春天的景物和短文里对应的样子连起来：",
           "speakText": "把春天的景物和它们的特点连成一对。",
           "pairs": [
-            { "left": "小草", "right": "探出头来", "emoji": "🌱" },
-            { "left": "桃花", "right": "粉红像笑脸", "emoji": "🌸" },
-            { "left": "燕子", "right": "叽叽喳喳唱歌", "emoji": "🐦" }
+            {
+              "left": "小草",
+              "right": "探出头来",
+              "emoji": "🌱"
+            },
+            {
+              "left": "桃花",
+              "right": "粉红像笑脸",
+              "emoji": "🌸"
+            },
+            {
+              "left": "燕子",
+              "right": "叽叽喳喳唱歌",
+              "emoji": "🐦"
+            }
           ],
           "answer": "matched",
           "explanation": "短文里小草探头、桃花粉红像笑脸、燕子唱歌。"
@@ -129,10 +141,10 @@
       "title": "传统节日与偏旁识字",
       "durationMin": 9,
       "summary": "了解春节、元宵、端午、中秋等传统节日的时间顺序，掌握“火/灬、刂、心/忄”偏旁表义规律。",
-      "visualKey": "cn-traditional-festivals",
+      "visualKey": "cn-story-arc",
       "preview": {
         "question": "汉字“煎、煮、蒸”下面都有四点底（灬），它们都和什么有关？",
-        "visualKey": "cn-traditional-festivals",
+        "visualKey": "cn-story-arc",
         "emoji": "🍲",
         "options": [
           "火和做饭",
@@ -242,10 +254,10 @@
       "title": "读好对话与动脑想办法",
       "durationMin": 8,
       "summary": "学会根据提示语（如“连声说”“笑着说”）读好角色对话，并从寓言故事里懂得遇事要多动脑。",
-      "visualKey": "cn-dialogue-wisdom",
+      "visualKey": "cn-story-arc",
       "preview": {
         "question": "小马遇到一条河，不知道深浅，它最好先怎么做？",
-        "visualKey": "cn-dialogue-wisdom",
+        "visualKey": "cn-story-arc",
         "emoji": "🐴",
         "options": [
           "自己先试一试水深",
@@ -324,14 +336,38 @@
           "prompt": "把下面的词语分成“近义词组合”和“反义词组合”：",
           "speakText": "把下面的词语分成近义词组合和反义词组合。",
           "bins": [
-            { "id": "syn", "label": "近义词组合", "emoji": "🤝" },
-            { "id": "ant", "label": "反义词组合", "emoji": "↔️" }
+            {
+              "id": "syn",
+              "label": "近义词组合",
+              "emoji": "🤝"
+            },
+            {
+              "id": "ant",
+              "label": "反义词组合",
+              "emoji": "↔️"
+            }
           ],
           "cardAssignments": [
-            { "text": "寻找", "emoji": "🔎", "binId": "syn" },
-            { "text": "明亮", "emoji": "☀️", "binId": "syn" },
-            { "text": "快慢", "emoji": "🐢", "binId": "ant" },
-            { "text": "开关", "emoji": "🔘", "binId": "ant" }
+            {
+              "text": "寻找",
+              "emoji": "🔎",
+              "binId": "syn"
+            },
+            {
+              "text": "明亮",
+              "emoji": "☀️",
+              "binId": "syn"
+            },
+            {
+              "text": "快慢",
+              "emoji": "🐢",
+              "binId": "ant"
+            },
+            {
+              "text": "开关",
+              "emoji": "🔘",
+              "binId": "ant"
+            }
           ],
           "answer": "classified",
           "explanation": "寻和找、明和亮意思相近；快和慢、开和关意思相反。"

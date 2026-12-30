@@ -13,6 +13,11 @@ import { DEFAULT_REVIEW_LIMIT, getDueCards, getSRSStats } from '../core/srs';
 import { SUBJECT_META, SUBJECT_ORDER, getQuestionLookup } from '../data';
 import { AITutorDrawer } from '../components/AITutorDrawer';
 import { CardDeck } from '../components/CardDeck';
+import {
+  ClassifyBinsGame,
+  MatchPairsGame,
+  OrderSequenceGame,
+} from '../components/InteractiveExercises';
 import { MascotCompanion, type MascotMood } from '../components/MascotCompanion';
 import { EmptyState, SubjectPill, TactileButton } from '../components/SubjectBadge';
 import { TTSBar } from '../components/TTSBar';
@@ -134,6 +139,23 @@ export function ReviewCenterPage({
       });
     };
 
+    const handleInteractiveResult = (qId: string, ok: boolean, label: string) => {
+      if (answersMap[qId]) return;
+      const lookup = getQuestionLookup(qId);
+      if (!lookup) return;
+      const nextCombo = ok ? combo + 1 : 0;
+      setCombo(nextCombo);
+      setAnswersMap((prev) => ({ ...prev, [qId]: { value: label, ok } }));
+      onReviewAnswer({
+        question: lookup.question,
+        subject: lookup.subject,
+        lessonId: lookup.lessonId,
+        storyId: lookup.storyId,
+        isCorrect: ok,
+        combo: nextCombo,
+      });
+    };
+
     const questionSlides = sessionIds.map((qId, idx) => {
       const lookup = getQuestionLookup(qId);
       if (!lookup) return null;
@@ -191,7 +213,27 @@ export function ReviewCenterPage({
             />
           )}
 
-          {q.type === 'fill_blank' ? (
+          {q.type === 'match_pairs' ? (
+            <MatchPairsGame
+              pairs={q.pairs ?? []}
+              disabled={submitted}
+              onComplete={(ok) => handleInteractiveResult(qId, ok, ok ? '全部配对成功' : '已重试完成')}
+            />
+          ) : q.type === 'order_sequence' ? (
+            <OrderSequenceGame
+              items={q.items ?? []}
+              correctOrder={q.correctOrder ?? []}
+              disabled={submitted}
+              onSubmit={(ok) => handleInteractiveResult(qId, ok, ok ? '排序正确' : '排序有误')}
+            />
+          ) : q.type === 'classify_bins' ? (
+            <ClassifyBinsGame
+              bins={q.bins ?? []}
+              cardAssignments={q.cardAssignments ?? []}
+              disabled={submitted}
+              onComplete={(ok) => handleInteractiveResult(qId, ok, ok ? '全部分类正确' : '已重试完成')}
+            />
+          ) : q.type === 'fill_blank' ? (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
               <input
                 className="text-input"
@@ -248,7 +290,11 @@ export function ReviewCenterPage({
               <div className={`feedback-box ${result.ok ? 'ok' : 'err'}`} style={{ padding: '14px 16px' }}>
                 <div style={{ fontWeight: 900, fontSize: 16, display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4 }}>
                   {result.ok ? <CheckCircle2 size={18} /> : <XCircle size={18} />}
-                  {result.ok ? '记得真牢！记忆树长大一格！' : `正确答案：${q.answer}`}
+                  {result.ok
+                    ? '记得真牢！记忆树长大一格！'
+                    : q.type === 'match_pairs' || q.type === 'order_sequence' || q.type === 'classify_bins'
+                      ? '再看一眼解析，下次一定一次通关！'
+                      : `正确答案：${q.answer}`}
                 </div>
                 <div style={{ fontSize: 14.5, lineHeight: 1.6 }}>{q.explanation}</div>
               </div>

@@ -11,7 +11,7 @@
       "title": "乘法口诀与平均分",
       "durationMin": 9,
       "summary": "理解“几个几相加”可以用乘法计算，认识平均分与除法算式的关系。",
-      "visualKey": "math-mult-div",
+      "visualKey": "math-order-tree",
       "vizLinks": [
         {
           "label": "表内乘法（一）",
@@ -24,7 +24,7 @@
       ],
       "preview": {
         "question": "每盘放 4 个苹果，放了 3 盘，用哪个算式算总数最简便？",
-        "visualKey": "math-mult-div",
+        "visualKey": "math-order-tree",
         "emoji": "🍎",
         "options": [
           "4 × 3",
@@ -87,9 +87,21 @@
           "prompt": "把算式和对应的得数连成一对：",
           "speakText": "把左边的乘除算式和右边的得数连成一对。",
           "pairs": [
-            { "left": "5 × 6", "right": "30", "emoji": "✖️" },
-            { "left": "16 ÷ 4", "right": "4", "emoji": "➗" },
-            { "left": "2 × 8", "right": "16", "emoji": "🔢" }
+            {
+              "left": "5 × 6",
+              "right": "30",
+              "emoji": "✖️"
+            },
+            {
+              "left": "16 ÷ 4",
+              "right": "4",
+              "emoji": "➗"
+            },
+            {
+              "left": "2 × 8",
+              "right": "16",
+              "emoji": "🔢"
+            }
           ],
           "answer": "matched",
           "explanation": "5×6=30，16÷4=4，2×8=16。"
@@ -115,7 +127,7 @@
       "title": "有余数的除法小秘密",
       "durationMin": 9,
       "summary": "掌握 3、6、7、9 的乘法口诀，理解有余数除法中“余数必须比除数小”的规律。",
-      "visualKey": "math-remainder-div",
+      "visualKey": "math-balance",
       "vizLinks": [
         {
           "label": "表内乘法（二）",
@@ -128,7 +140,7 @@
       ],
       "preview": {
         "question": "把 14 颗草莓每 4 颗装一盘，最多装满几盘？还剩几颗？",
-        "visualKey": "math-remainder-div",
+        "visualKey": "math-balance",
         "emoji": "🍓",
         "options": [
           "3 盘，剩 2 颗",
@@ -224,7 +236,7 @@
       "title": "角、直角与长正方形",
       "durationMin": 8,
       "summary": "认识角有一个顶点和两条直边，学会辨认直角以及长方形、正方形的特征。",
-      "visualKey": "math-angles-shapes",
+      "visualKey": "math-area-grid",
       "vizLinks": [
         {
           "label": "角的初步认识",
@@ -237,7 +249,7 @@
       ],
       "preview": {
         "question": "数学书封面上的 4 个角，都是什么角？",
-        "visualKey": "math-angles-shapes",
+        "visualKey": "math-area-grid",
         "emoji": "📐",
         "options": [
           "直角",
@@ -288,14 +300,38 @@
           "prompt": "把下面的特征放进正确的图形框里（选“只有正方形”或“长方形和正方形都有”）：",
           "speakText": "把下面的特征分给只有正方形还是两者都有。",
           "bins": [
-            { "id": "square_only", "label": "只有正方形一定有", "emoji": "🟧" },
-            { "id": "both", "label": "长正方形都有", "emoji": "📐" }
+            {
+              "id": "square_only",
+              "label": "只有正方形一定有",
+              "emoji": "🟧"
+            },
+            {
+              "id": "both",
+              "label": "长正方形都有",
+              "emoji": "📐"
+            }
           ],
           "cardAssignments": [
-            { "text": "四条边都相等", "emoji": "🟰", "binId": "square_only" },
-            { "text": "有 4 个直角", "emoji": "📏", "binId": "both" },
-            { "text": "有 4 条直边", "emoji": "✏️", "binId": "both" },
-            { "text": "邻边也一定相等", "emoji": "🔲", "binId": "square_only" }
+            {
+              "text": "四条边都相等",
+              "emoji": "🟰",
+              "binId": "square_only"
+            },
+            {
+              "text": "有 4 个直角",
+              "emoji": "📏",
+              "binId": "both"
+            },
+            {
+              "text": "有 4 条直边",
+              "emoji": "✏️",
+              "binId": "both"
+            },
+            {
+              "text": "邻边也一定相等",
+              "emoji": "🔲",
+              "binId": "square_only"
+            }
           ],
           "answer": "classified",
           "explanation": "长方形和正方形都有 4 条边和 4 个直角；正方形的特点是四条边（包括邻边）都相等。"

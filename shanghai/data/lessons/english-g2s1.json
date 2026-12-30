@@ -11,10 +11,10 @@
       "title": "Tall, Short, Big and Small",
       "durationMin": 8,
       "summary": "学会用 big, small, tall, short 描述自己和朋友的外貌特征，掌握 Are you ...? 的肯定与否定回答。",
-      "visualKey": "en-big-tall-adj",
+      "visualKey": "en-family-school",
       "preview": {
         "question": "长颈鹿个子很高，用哪个英文单词形容它最合适？",
-        "visualKey": "en-big-tall-adj",
+        "visualKey": "en-family-school",
         "emoji": "🦒",
         "options": [
           "tall",
@@ -103,9 +103,21 @@
           "prompt": "把英文形容词和对应的中文意思连成一对：",
           "speakText": "Match the adjectives with their Chinese meanings.",
           "pairs": [
-            { "left": "big", "right": "大的", "emoji": "🐘" },
-            { "left": "small", "right": "小的", "emoji": "🐭" },
-            { "left": "tall", "right": "高的", "emoji": "🦒" }
+            {
+              "left": "big",
+              "right": "大的",
+              "emoji": "🐘"
+            },
+            {
+              "left": "small",
+              "right": "小的",
+              "emoji": "🐭"
+            },
+            {
+              "left": "tall",
+              "right": "高的",
+              "emoji": "🦒"
+            }
           ],
           "answer": "matched",
           "explanation": "big 大的，small 小的，tall 高的。"
@@ -131,10 +143,10 @@
       "title": "Where Is My Book?",
       "durationMin": 9,
       "summary": "认识房间家具词汇 desk, chair, bed, box，熟练使用方位介词 in, on, under 描述物品位置。",
-      "visualKey": "en-room-prepositions",
+      "visualKey": "en-family-school",
       "preview": {
         "question": "小猫躲在桌子下面，应该用哪个词？",
-        "visualKey": "en-room-prepositions",
+        "visualKey": "en-family-school",
         "emoji": "🐱",
         "options": [
           "under the desk",
@@ -223,14 +235,38 @@
           "prompt": "把下面的英文词分成“家具物品”和“方位介词”：",
           "speakText": "Sort the words into furniture and prepositions.",
           "bins": [
-            { "id": "furniture", "label": "家具物品", "emoji": "🪑" },
-            { "id": "prep", "label": "方位介词", "emoji": "📍" }
+            {
+              "id": "furniture",
+              "label": "家具物品",
+              "emoji": "🪑"
+            },
+            {
+              "id": "prep",
+              "label": "方位介词",
+              "emoji": "📍"
+            }
           ],
           "cardAssignments": [
-            { "text": "desk", "emoji": "🪵", "binId": "furniture" },
-            { "text": "chair", "emoji": "🪑", "binId": "furniture" },
-            { "text": "in", "emoji": "📥", "binId": "prep" },
-            { "text": "under", "emoji": "⬇️", "binId": "prep" }
+            {
+              "text": "desk",
+              "emoji": "🪵",
+              "binId": "furniture"
+            },
+            {
+              "text": "chair",
+              "emoji": "🪑",
+              "binId": "furniture"
+            },
+            {
+              "text": "in",
+              "emoji": "📥",
+              "binId": "prep"
+            },
+            {
+              "text": "under",
+              "emoji": "⬇️",
+              "binId": "prep"
+            }
           ],
           "answer": "classified",
           "explanation": "desk 和 chair 是家具；in 和 under 是表示位置的介词。"
@@ -256,10 +292,10 @@
       "title": "In the Street: Good Rules",
       "durationMin": 8,
       "summary": "学习街道常见词汇 flower, tree, road, car，掌握礼貌劝阻句型 Don't ... 与道歉回应 I'm sorry.",
-      "visualKey": "en-street-rules",
+      "visualKey": "en-greeting",
       "preview": {
         "question": "看到小朋友想摘公园里的花，应该怎么礼貌提醒？",
-        "visualKey": "en-street-rules",
+        "visualKey": "en-greeting",
         "emoji": "🌸",
         "options": [
           "Don't pick the flowers.",

@@ -11,7 +11,7 @@
       "title": "千以内数的读写与比较",
       "durationMin": 9,
       "summary": "认识计数单位“千”，掌握千以内数的组成、读写方法及大小比较顺序。",
-      "visualKey": "math-place-value-1000",
+      "visualKey": "math-place-value",
       "vizLinks": [
         {
           "label": "万以内数的认识",
@@ -24,7 +24,7 @@
       ],
       "preview": {
         "question": "3 个百、5 个十和 2 个一合起来是多少？",
-        "visualKey": "math-place-value-1000",
+        "visualKey": "math-place-value",
         "emoji": "💯",
         "options": [
           "352",
@@ -122,7 +122,7 @@
       "title": "几时几分与时分秒",
       "durationMin": 9,
       "summary": "掌握 1 时 = 60 分、1 分 = 60 秒的换算，会认读钟面上的几时几分并计算简单经过时间。",
-      "visualKey": "math-clock-hms",
+      "visualKey": "math-clock-calendar",
       "vizLinks": [
         {
           "label": "认识时间",
@@ -135,7 +135,7 @@
       ],
       "preview": {
         "question": "分针从数字 12 走到数字 3，一共走了多少分钟？",
-        "visualKey": "math-clock-hms",
+        "visualKey": "math-clock-calendar",
         "emoji": "🕒",
         "options": [
           "15 分钟",
@@ -186,9 +186,21 @@
           "prompt": "把生活中的事情和大约需要的时间连起来：",
           "speakText": "把左边的事情和右边合适的时间连成一对。",
           "pairs": [
-            { "left": "深吸一口气", "right": "大约 2 秒", "emoji": "😮‍💨" },
-            { "left": "做一遍眼保健操", "right": "大约 5 分钟", "emoji": "👀" },
-            { "left": "上一节数学课", "right": "大约 35–40 分钟", "emoji": "📚" }
+            {
+              "left": "深吸一口气",
+              "right": "大约 2 秒",
+              "emoji": "😮‍💨"
+            },
+            {
+              "left": "做一遍眼保健操",
+              "right": "大约 5 分钟",
+              "emoji": "👀"
+            },
+            {
+              "left": "上一节数学课",
+              "right": "大约 35–40 分钟",
+              "emoji": "📚"
+            }
           ],
           "answer": "matched",
           "explanation": "眨眼或呼吸用秒；眼保健操大约 5 分钟；一节课大约 35–40 分钟。"
@@ -214,7 +226,7 @@
       "title": "克和千克的轻与重",
       "durationMin": 8,
       "summary": "建立克（g）和千克（kg）的质量观念，熟练进行 1 千克 = 1000 克的简单换算。",
-      "visualKey": "math-weight-g-kg",
+      "visualKey": "math-balance",
       "vizLinks": [
         {
           "label": "克和千克",
@@ -227,7 +239,7 @@
       ],
       "preview": {
         "question": "1 千克棉花和 1 千克铁，哪一个更重？",
-        "visualKey": "math-weight-g-kg",
+        "visualKey": "math-balance",
         "emoji": "⚖️",
         "options": [
           "一样重",
@@ -278,14 +290,38 @@
           "prompt": "把下面的物品放进合适的质量单位框里：",
           "speakText": "把下面的物品按适合用克还是千克作单位分类。",
           "bins": [
-            { "id": "gram", "label": "用“克”更合适", "emoji": "🪶" },
-            { "id": "kg", "label": "用“千克”更合适", "emoji": "🏋️" }
+            {
+              "id": "gram",
+              "label": "用“克”更合适",
+              "emoji": "🪶"
+            },
+            {
+              "id": "kg",
+              "label": "用“千克”更合适",
+              "emoji": "🏋️"
+            }
           ],
           "cardAssignments": [
-            { "text": "一根羽毛", "emoji": "🪶", "binId": "gram" },
-            { "text": "一个大西瓜", "emoji": "🍉", "binId": "kg" },
-            { "text": "一颗草莓", "emoji": "🍓", "binId": "gram" },
-            { "text": "一桶食用油", "emoji": "🫙", "binId": "kg" }
+            {
+              "text": "一根羽毛",
+              "emoji": "🪶",
+              "binId": "gram"
+            },
+            {
+              "text": "一个大西瓜",
+              "emoji": "🍉",
+              "binId": "kg"
+            },
+            {
+              "text": "一颗草莓",
+              "emoji": "🍓",
+              "binId": "gram"
+            },
+            {
+              "text": "一桶食用油",
+              "emoji": "🫙",
+              "binId": "kg"
+            }
           ],
           "answer": "classified",
           "explanation": "羽毛、草莓很轻用克；大西瓜、一桶油较重用千克。"

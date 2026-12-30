@@ -11,10 +11,10 @@
       "title": "磁铁能吸引什么与南北极",
       "durationMin": 9,
       "summary": "发现磁铁能吸引铁制物体、磁力两端强，掌握同极相斥、异极相吸的规律。",
-      "visualKey": "sci-magnet-poles",
+      "visualKey": "sci-materials",
       "preview": {
         "question": "磁铁靠近下面哪样东西时，会紧紧吸住它？",
-        "visualKey": "sci-magnet-poles",
+        "visualKey": "sci-materials",
         "emoji": "🧲",
         "options": [
           "铁回形针",
@@ -77,14 +77,38 @@
           "prompt": "把下面的物品分进“能被磁铁吸住”和“不能被吸住”的框里：",
           "speakText": "把下面的物品分成能被磁铁吸住和不能被吸住两类。",
           "bins": [
-            { "id": "yes", "label": "能被磁铁吸住", "emoji": "🧲" },
-            { "id": "no", "label": "不能被吸住", "emoji": "🚫" }
+            {
+              "id": "yes",
+              "label": "能被磁铁吸住",
+              "emoji": "🧲"
+            },
+            {
+              "id": "no",
+              "label": "不能被吸住",
+              "emoji": "🚫"
+            }
           ],
           "cardAssignments": [
-            { "text": "铁钉", "emoji": "🔩", "binId": "yes" },
-            { "text": "铁回形针", "emoji": "📎", "binId": "yes" },
-            { "text": "橡皮擦", "emoji": "🧽", "binId": "no" },
-            { "text": "塑料尺", "emoji": "📏", "binId": "no" }
+            {
+              "text": "铁钉",
+              "emoji": "🔩",
+              "binId": "yes"
+            },
+            {
+              "text": "铁回形针",
+              "emoji": "📎",
+              "binId": "yes"
+            },
+            {
+              "text": "橡皮擦",
+              "emoji": "🧽",
+              "binId": "no"
+            },
+            {
+              "text": "塑料尺",
+              "emoji": "📏",
+              "binId": "no"
+            }
           ],
           "answer": "classified",
           "explanation": "铁钉、铁回形针含铁，能被磁铁吸引；橡皮擦和塑料尺不能。"
@@ -110,10 +134,10 @@
       "title": "生活中的推力和拉力",
       "durationMin": 8,
       "summary": "认识推力和拉力是生活中最常见的力，理解力的大小会影响物体运动的距离。",
-      "visualKey": "sci-push-pull",
+      "visualKey": "sci-air-wind",
       "preview": {
         "question": "把抽屉关上去，你对抽屉用的是什么力？",
-        "visualKey": "sci-push-pull",
+        "visualKey": "sci-air-wind",
         "emoji": "🗄️",
         "options": [
           "推力",
@@ -164,15 +188,44 @@
         },
         {
           "id": "science-g2s1-u4-l1-q3",
-          "type": "match_pairs",
-          "prompt": "把生活中的动作和它用的力连成一对：",
+          "type": "classify_bins",
+          "prompt": "把下面的生活动作分进“拉力”或“推力”桶里！",
           "speakText": "把左边的动作和右边的推力或拉力连起来。",
-          "pairs": [
-            { "left": "拉上衣服拉链", "right": "拉力", "emoji": "🧥" },
-            { "left": "往前推秋千", "right": "推力", "emoji": "🛝" },
-            { "left": "放风筝拉紧线", "right": "拉力", "emoji": "🪁" }
+          "bins": [
+            {
+              "id": "pull",
+              "label": "拉力",
+              "emoji": "🧲"
+            },
+            {
+              "id": "push",
+              "label": "推力",
+              "emoji": "✋"
+            }
           ],
-          "answer": "matched",
+          "cardAssignments": [
+            {
+              "text": "拉上衣服拉链",
+              "emoji": "🧥",
+              "binId": "pull"
+            },
+            {
+              "text": "往前推秋千",
+              "emoji": "🎠",
+              "binId": "push"
+            },
+            {
+              "text": "放风筝拉紧线",
+              "emoji": "🪁",
+              "binId": "pull"
+            },
+            {
+              "text": "推开教室门",
+              "emoji": "🚪",
+              "binId": "push"
+            }
+          ],
+          "answer": "classified",
           "explanation": "拉拉链、拉风筝线都是拉力；往前推秋千是推力。"
         }
       ],
@@ -196,10 +249,10 @@
       "title": "上海生活垃圾四分类",
       "durationMin": 8,
       "summary": "认识上海生活垃圾的四个类别（可回收物、有害垃圾、湿垃圾、干垃圾），养成环保好习惯。",
-      "visualKey": "sci-waste-sorting",
+      "visualKey": "sci-materials",
       "preview": {
         "question": "喝完的干净塑料矿泉水瓶，应该放进哪个颜色的垃圾桶？",
-        "visualKey": "sci-waste-sorting",
+        "visualKey": "sci-materials",
         "emoji": "♻️",
         "options": [
           "蓝色可回收物",
@@ -250,16 +303,48 @@
           "prompt": "把下面的生活垃圾投进正确的上海分类桶：",
           "speakText": "把下面的垃圾分成可回收物、湿垃圾、有害垃圾和干垃圾。",
           "bins": [
-            { "id": "recyclable", "label": "可回收物（蓝）", "emoji": "♻️" },
-            { "id": "wet", "label": "湿垃圾（棕）", "emoji": "🍎" },
-            { "id": "hazard", "label": "有害垃圾（红）", "emoji": "☠️" },
-            { "id": "dry", "label": "干垃圾（黑）", "emoji": "🗑️" }
+            {
+              "id": "recyclable",
+              "label": "可回收物（蓝）",
+              "emoji": "♻️"
+            },
+            {
+              "id": "wet",
+              "label": "湿垃圾（棕）",
+              "emoji": "🍎"
+            },
+            {
+              "id": "hazard",
+              "label": "有害垃圾（红）",
+              "emoji": "☠️"
+            },
+            {
+              "id": "dry",
+              "label": "干垃圾（黑）",
+              "emoji": "🗑️"
+            }
           ],
           "cardAssignments": [
-            { "text": "旧报纸", "emoji": "📰", "binId": "recyclable" },
-            { "text": "西瓜皮", "emoji": "🍉", "binId": "wet" },
-            { "text": "过期药品", "emoji": "💊", "binId": "hazard" },
-            { "text": "用过的纸巾", "emoji": "🧻", "binId": "dry" }
+            {
+              "text": "旧报纸",
+              "emoji": "📰",
+              "binId": "recyclable"
+            },
+            {
+              "text": "西瓜皮",
+              "emoji": "🍉",
+              "binId": "wet"
+            },
+            {
+              "text": "过期药品",
+              "emoji": "💊",
+              "binId": "hazard"
+            },
+            {
+              "text": "用过的纸巾",
+              "emoji": "🧻",
+              "binId": "dry"
+            }
           ],
           "answer": "classified",
           "explanation": "旧报纸可回收；西瓜皮是湿垃圾；过期药品是有害垃圾；用过的纸巾污染了，属于干垃圾。"

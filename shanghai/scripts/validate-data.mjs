@@ -112,9 +112,20 @@ function validateQuestion(file, q, ctx) {
     if (!Array.isArray(q.pairs) || q.pairs.length < 2) {
       addError(file, `${ctx}: match_pairs requires pairs array (>= 2)`);
     } else {
+      const seenLeft = new Set();
+      const seenRight = new Set();
       for (const [pi, pair] of q.pairs.entries()) {
         if (!pair || !isNonEmptyString(pair.left) || !isNonEmptyString(pair.right)) {
           addError(file, `${ctx}.pairs[${pi}]: left and right must be non-empty strings`);
+        } else {
+          if (seenLeft.has(pair.left)) {
+            addError(file, `${ctx}.pairs[${pi}]: duplicate left label "${pair.left}"`);
+          }
+          if (seenRight.has(pair.right)) {
+            addError(file, `${ctx}.pairs[${pi}]: duplicate right label "${pair.right}" (use classify_bins instead)`);
+          }
+          seenLeft.add(pair.left);
+          seenRight.add(pair.right);
         }
       }
     }
@@ -130,6 +141,8 @@ function validateQuestion(file, q, ctx) {
       const b = [...q.correctOrder].sort();
       if (a.length !== b.length || a.some((v, i) => v !== b[i])) {
         addError(file, `${ctx}: order_sequence items and correctOrder must contain the same elements`);
+      } else if (q.items.every((v, i) => v === q.correctOrder[i])) {
+        addError(file, `${ctx}: order_sequence items should be shuffled (must differ from correctOrder)`);
       }
     }
   } else if (q.type === 'classify_bins') {

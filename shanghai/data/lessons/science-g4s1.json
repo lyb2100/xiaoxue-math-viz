@@ -173,27 +173,44 @@
         },
         {
           "id": "science-g4s1-u3-l1-q2",
-          "type": "match_pairs",
-          "prompt": "把下面的生活现象和它是“增大摩擦”还是“减小摩擦”连起来：",
+          "type": "classify_bins",
+          "prompt": "把下面的现象分进“增大摩擦”或“减小摩擦”桶里！",
           "speakText": "把下面的生活现象和增大摩擦或减小摩擦连起来。",
-          "pairs": [
+          "bins": [
             {
-              "left": "鞋底印有深花纹",
-              "right": "增大摩擦",
+              "id": "inc",
+              "label": "增大摩擦",
               "emoji": "👟"
             },
             {
-              "left": "给自行车链条加润滑油",
-              "right": "减小摩擦",
-              "emoji": "🚲"
-            },
-            {
-              "left": "冰壶运动员用力擦冰面",
-              "right": "减小摩擦",
-              "emoji": "🥌"
+              "id": "dec",
+              "label": "减小摩擦",
+              "emoji": "🛢️"
             }
           ],
-          "answer": "matched",
+          "cardAssignments": [
+            {
+              "text": "鞋底印有深花纹",
+              "emoji": "👟",
+              "binId": "inc"
+            },
+            {
+              "text": "给自行车链条加润滑油",
+              "emoji": "🚲",
+              "binId": "dec"
+            },
+            {
+              "text": "冰壶运动员用力擦冰面",
+              "emoji": "🥌",
+              "binId": "dec"
+            },
+            {
+              "text": "刹车时捏紧车闸",
+              "emoji": "🛑",
+              "binId": "inc"
+            }
+          ],
+          "answer": "classified",
           "explanation": "深花纹使表面粗糙从而增大摩擦；润滑油和擦冰面让接触面更光滑，减小摩擦。"
         },
         {

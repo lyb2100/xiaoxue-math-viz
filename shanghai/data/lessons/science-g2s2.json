@@ -11,10 +11,10 @@
       "title": "影子是怎么产生的",
       "durationMin": 8,
       "summary": "知道影子产生需要光源、遮挡物和屏三个条件，体验手电筒远近改变影子大小的规律。",
-      "visualKey": "sci-light-shadow",
+      "visualKey": "sci-generic",
       "preview": {
         "question": "在完全漆黑、一点光也没有的房间里，能看到手影吗？",
-        "visualKey": "sci-light-shadow",
+        "visualKey": "sci-generic",
         "emoji": "🔦",
         "options": [
           "不能，需要光源",
@@ -102,10 +102,10 @@
       "title": "哪些东西能溶解在水里",
       "durationMin": 8,
       "summary": "观察食盐、白糖、沙子和食用油在水中的不同变化，知道搅拌和温水能加快溶解。",
-      "visualKey": "sci-dissolve-water",
+      "visualKey": "sci-water-states",
       "preview": {
         "question": "把一勺食盐放进水里轻轻搅拌，食盐去哪儿了？",
-        "visualKey": "sci-dissolve-water",
+        "visualKey": "sci-water-states",
         "emoji": "🧂",
         "options": [
           "均匀溶解在水里了",
@@ -160,14 +160,38 @@
           "prompt": "把下面的物质分进“能溶解”和“不能溶解”的杯子里：",
           "speakText": "把下面的东西分成能溶解在水中和不能溶解在水中两类。",
           "bins": [
-            { "id": "yes", "label": "能溶解在水中", "emoji": "🥤" },
-            { "id": "no", "label": "不能溶解在水中", "emoji": "🪨" }
+            {
+              "id": "yes",
+              "label": "能溶解在水中",
+              "emoji": "🥤"
+            },
+            {
+              "id": "no",
+              "label": "不能溶解在水中",
+              "emoji": "🪨"
+            }
           ],
           "cardAssignments": [
-            { "text": "食盐", "emoji": "🧂", "binId": "yes" },
-            { "text": "白糖", "emoji": "🍬", "binId": "yes" },
-            { "text": "沙子", "emoji": "🏖️", "binId": "no" },
-            { "text": "食用油", "emoji": "🫙", "binId": "no" }
+            {
+              "text": "食盐",
+              "emoji": "🧂",
+              "binId": "yes"
+            },
+            {
+              "text": "白糖",
+              "emoji": "🍬",
+              "binId": "yes"
+            },
+            {
+              "text": "沙子",
+              "emoji": "🏖️",
+              "binId": "no"
+            },
+            {
+              "text": "食用油",
+              "emoji": "🫙",
+              "binId": "no"
+            }
           ],
           "answer": "classified",
           "explanation": "食盐和白糖能溶解在水中；沙子会沉底，食用油会浮在水面，都不能溶解。"
@@ -193,10 +217,10 @@
       "title": "声音是怎么产生的",
       "durationMin": 8,
       "summary": "感知声音是由物体振动产生的，体验声音的强弱（大小）与高低（音调）区别。",
-      "visualKey": "sci-sound-vibration",
+      "visualKey": "sci-air-wind",
       "preview": {
         "question": "把一根皮筋绷紧再轻轻拨动，为什么能听到嗡嗡声？",
-        "visualKey": "sci-sound-vibration",
+        "visualKey": "sci-air-wind",
         "emoji": "🎵",
         "options": [
           "皮筋在快速振动",
@@ -247,9 +271,21 @@
           "prompt": "把发声的乐器和它正在振动的部位连起来：",
           "speakText": "把左边的乐器和右边振动的部位连起来。",
           "pairs": [
-            { "left": "我们说话唱歌", "right": "喉咙里的声带", "emoji": "🗣️" },
-            { "left": "敲小鼓", "right": "紧绷的鼓面", "emoji": "🥁" },
-            { "left": "弹吉他", "right": "拉紧的琴弦", "emoji": "🎸" }
+            {
+              "left": "我们说话唱歌",
+              "right": "喉咙里的声带",
+              "emoji": "🗣️"
+            },
+            {
+              "left": "敲小鼓",
+              "right": "紧绷的鼓面",
+              "emoji": "🥁"
+            },
+            {
+              "left": "弹吉他",
+              "right": "拉紧的琴弦",
+              "emoji": "🎸"
+            }
           ],
           "answer": "matched",
           "explanation": "声带振动发出人声，鼓面振动发出鼓声，琴弦振动发出吉他声。"

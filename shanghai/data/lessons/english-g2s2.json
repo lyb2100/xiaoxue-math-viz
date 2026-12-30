@@ -11,10 +11,10 @@
       "title": "Soft, Hard, Rough and Smooth",
       "durationMin": 8,
       "summary": "用触觉形容词 soft, hard, rough, smooth 描述日常物品，学会问答 How does it feel?",
-      "visualKey": "en-touch-feel",
+      "visualKey": "en-food-weather",
       "preview": {
         "question": "毛绒小熊摸起来软软的，用哪个英文单词？",
-        "visualKey": "en-touch-feel",
+        "visualKey": "en-food-weather",
         "emoji": "🧸",
         "options": [
           "soft",
@@ -95,14 +95,38 @@
           "prompt": "把下面的物品放进对应的触觉框里：",
           "speakText": "Sort the things into soft or hard.",
           "bins": [
-            { "id": "soft", "label": "soft（软的）", "emoji": "🧸" },
-            { "id": "hard", "label": "hard（硬的）", "emoji": "🪨" }
+            {
+              "id": "soft",
+              "label": "soft（软的）",
+              "emoji": "🧸"
+            },
+            {
+              "id": "hard",
+              "label": "hard（硬的）",
+              "emoji": "🪨"
+            }
           ],
           "cardAssignments": [
-            { "text": "a toy bear（玩具熊）", "emoji": "🧸", "binId": "soft" },
-            { "text": "a stone（石头）", "emoji": "🪨", "binId": "hard" },
-            { "text": "a pillow（枕头）", "emoji": "🛏️", "binId": "soft" },
-            { "text": "a desk（木书桌）", "emoji": "🪵", "binId": "hard" }
+            {
+              "text": "a toy bear（玩具熊）",
+              "emoji": "🧸",
+              "binId": "soft"
+            },
+            {
+              "text": "a stone（石头）",
+              "emoji": "🪨",
+              "binId": "hard"
+            },
+            {
+              "text": "a pillow（枕头）",
+              "emoji": "🛏️",
+              "binId": "soft"
+            },
+            {
+              "text": "a desk（木书桌）",
+              "emoji": "🪵",
+              "binId": "hard"
+            }
           ],
           "answer": "classified",
           "explanation": "玩具熊和枕头是 soft（软的）；石头和木书桌是 hard（硬的）。"
@@ -128,10 +152,10 @@
       "title": "Red Light, Stop! Green Light, Go!",
       "durationMin": 8,
       "summary": "认识交通信号灯词汇 light, stop, go, wait，学会用英语提醒和遵守基础交通规则。",
-      "visualKey": "en-traffic-lights",
+      "visualKey": "en-greeting",
       "preview": {
         "question": "红灯亮了，应该说什么指令？",
-        "visualKey": "en-traffic-lights",
+        "visualKey": "en-greeting",
         "emoji": "🚦",
         "options": [
           "Stop!",
@@ -239,10 +263,10 @@
       "title": "Four Seasons in Shanghai",
       "durationMin": 9,
       "summary": "掌握四季名称 spring, summer, autumn, winter 与温度形容词 warm, hot, cool, cold。",
-      "visualKey": "en-four-seasons",
+      "visualKey": "en-food-weather",
       "preview": {
         "question": "上海的冬天冷冷的，应该用哪个词描述冬天的天气？",
-        "visualKey": "en-four-seasons",
+        "visualKey": "en-food-weather",
         "emoji": "❄️",
         "options": [
           "cold",
@@ -317,10 +341,26 @@
           "prompt": "把四季和对应的温度单词连成一对：",
           "speakText": "Match each season with its temperature.",
           "pairs": [
-            { "left": "spring", "right": "warm（温暖）", "emoji": "🌸" },
-            { "left": "summer", "right": "hot（炎热）", "emoji": "☀️" },
-            { "left": "autumn", "right": "cool（凉爽）", "emoji": "🍂" },
-            { "left": "winter", "right": "cold（寒冷）", "emoji": "❄️" }
+            {
+              "left": "spring",
+              "right": "warm（温暖）",
+              "emoji": "🌸"
+            },
+            {
+              "left": "summer",
+              "right": "hot（炎热）",
+              "emoji": "☀️"
+            },
+            {
+              "left": "autumn",
+              "right": "cool（凉爽）",
+              "emoji": "🍂"
+            },
+            {
+              "left": "winter",
+              "right": "cold（寒冷）",
+              "emoji": "❄️"
+            }
           ],
           "answer": "matched",
           "explanation": "春暖 spring-warm，夏热 summer-hot，秋凉 autumn-cool，冬冷 winter-cold。"
