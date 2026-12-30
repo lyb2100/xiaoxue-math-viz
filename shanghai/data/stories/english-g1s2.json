@@ -1,0 +1,146 @@
+{
+  "subject": "english",
+  "grade": 1,
+  "semester": 2,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g1s2-1",
+      "unitId": "english-g1s2-u2",
+      "title": "Sounds on the Farm",
+      "level": "L1-B",
+      "lang": "en-US",
+      "summary": "Tom visits a sunny farm and listens carefully to the sheep, the hen, and the dog.",
+      "paragraphs": [
+        {
+          "text": "Today I go to a big farm with my mother.",
+          "translation": "今天我和妈妈去一个大农场。"
+        },
+        {
+          "text": "I hear \"Baa, baa!\" Look, it is a white sheep!",
+          "translation": "我听见“咩，咩！”看，是一只白绵羊！"
+        },
+        {
+          "text": "I hear \"Cluck, cluck!\" That is a little hen.",
+          "translation": "我听见“咯咯！”那是一只小母鸡。"
+        },
+        {
+          "text": "I hear \"Woof, woof!\" A happy dog runs to me!",
+          "translation": "我听见“汪汪！”一只快乐的小狗向我跑来！"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "farm",
+          "meaning": "农场"
+        },
+        {
+          "word": "sheep",
+          "meaning": "绵羊"
+        },
+        {
+          "word": "hear",
+          "meaning": "听见"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g1s2-1-q1",
+          "type": "single_choice",
+          "prompt": "What color is the sheep on the farm?",
+          "speakText": "What color is the sheep?",
+          "options": [
+            "White",
+            "Black",
+            "Green",
+            "Pink"
+          ],
+          "answer": "White",
+          "explanation": "第 2 段写着：it is a white sheep!"
+        },
+        {
+          "id": "en-story-g1s2-1-q2",
+          "type": "single_choice",
+          "prompt": "Which animal says \"Woof, woof!\"?",
+          "speakText": "Which animal says woof woof?",
+          "options": [
+            "A dog",
+            "A sheep",
+            "A hen",
+            "A fish"
+          ],
+          "answer": "A dog",
+          "explanation": "小狗的叫声是 Woof, woof!"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g1s2-2",
+      "unitId": "english-g1s2-u3",
+      "title": "Yummy Soup and Noodles",
+      "level": "L1-B",
+      "lang": "en-US",
+      "summary": "At dinner time, Leo smells the hot soup and tastes the noodles made by grandma.",
+      "paragraphs": [
+        {
+          "text": "It is dinner time. I am hungry!",
+          "translation": "吃晚饭啦。我饿了！"
+        },
+        {
+          "text": "Grandma says, \"Smell the soup, Leo.\"",
+          "translation": "奶奶说：“利奥，闻一闻这碗汤。”"
+        },
+        {
+          "text": "It smells so nice! I taste the noodles and egg.",
+          "translation": "它闻起来真香！我尝了尝面条和鸡蛋。"
+        },
+        {
+          "text": "I say, \"Yummy! I like soup and milk.\"",
+          "translation": "我说：“真好吃！我喜欢汤和牛奶。”"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "hungry",
+          "meaning": "饥饿的"
+        },
+        {
+          "word": "smell",
+          "meaning": "闻一闻"
+        },
+        {
+          "word": "noodles",
+          "meaning": "面条"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g1s2-2-q1",
+          "type": "single_choice",
+          "prompt": "Who makes dinner for Leo?",
+          "speakText": "Who makes dinner for Leo?",
+          "options": [
+            "Grandma",
+            "A cat",
+            "Ben",
+            "Lily"
+          ],
+          "answer": "Grandma",
+          "explanation": "奶奶端出汤让利奥闻一闻。"
+        },
+        {
+          "id": "en-story-g1s2-2-q2",
+          "type": "true_false",
+          "prompt": "Leo likes soup and milk.",
+          "speakText": "True or false: Leo likes soup and milk.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "最后一句写着：I like soup and milk."
+        }
+      ]
+    }
+  ]
+}

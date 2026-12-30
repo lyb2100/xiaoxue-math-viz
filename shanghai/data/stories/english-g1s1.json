@@ -1,0 +1,146 @@
+{
+  "subject": "english",
+  "grade": 1,
+  "semester": 1,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g1s1-1",
+      "unitId": "english-g1s1-u2",
+      "title": "A Red Pencil",
+      "level": "L1-A",
+      "lang": "en-US",
+      "summary": "Ben borrows a red pencil from his classmate Lily and says thank you politely.",
+      "paragraphs": [
+        {
+          "text": "Hello! I am Ben. I am in the classroom.",
+          "translation": "你好！我是本。我在教室里。"
+        },
+        {
+          "text": "I want to draw a sun, but I have no pencil.",
+          "translation": "我想画一个太阳，可是我没有铅笔。"
+        },
+        {
+          "text": "I ask Lily, \"Give me a pencil, please.\"",
+          "translation": "我问莉莉：“请给我一支铅笔。”"
+        },
+        {
+          "text": "Lily gives me a red pencil. I say, \"Thank you!\"",
+          "translation": "莉莉给了我一支红铅笔。我说：“谢谢你！”"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "classroom",
+          "meaning": "教室"
+        },
+        {
+          "word": "pencil",
+          "meaning": "铅笔"
+        },
+        {
+          "word": "thank you",
+          "meaning": "谢谢你"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g1s1-1-q1",
+          "type": "single_choice",
+          "prompt": "What color is the pencil Lily gives Ben?",
+          "speakText": "What color is the pencil?",
+          "options": [
+            "Red",
+            "Blue",
+            "Yellow",
+            "Green"
+          ],
+          "answer": "Red",
+          "explanation": "故事第 4 段写着：a red pencil（一支红铅笔）。"
+        },
+        {
+          "id": "en-story-g1s1-1-q2",
+          "type": "true_false",
+          "prompt": "Ben says \"Thank you!\" to Lily.",
+          "speakText": "True or false: Ben says thank you to Lily.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "Ben 拿到铅笔后很有礼貌地说了 Thank you!"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g1s1-2",
+      "unitId": "english-g1s1-u4",
+      "title": "I Can Sing!",
+      "level": "L1-A",
+      "lang": "en-US",
+      "summary": "At home, Emma shows her mom and dad what she can do: sing, dance, and draw.",
+      "paragraphs": [
+        {
+          "text": "It is Sunday. My family is at home.",
+          "translation": "今天是星期天。我们全家都在家。"
+        },
+        {
+          "text": "Dad asks, \"Emma, what can you do?\"",
+          "translation": "爸爸问：“艾玛，你会做什么？”"
+        },
+        {
+          "text": "I smile and say, \"I can sing and dance!\"",
+          "translation": "我笑着说：“我会唱歌和跳舞！”"
+        },
+        {
+          "text": "Mom claps and says, \"Good job, Emma!\"",
+          "translation": "妈妈拍手说：“真棒，艾玛！”"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "family",
+          "meaning": "家庭，家人"
+        },
+        {
+          "word": "sing",
+          "meaning": "唱歌"
+        },
+        {
+          "word": "dance",
+          "meaning": "跳舞"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g1s1-2-q1",
+          "type": "single_choice",
+          "prompt": "What can Emma do?",
+          "speakText": "What can Emma do?",
+          "options": [
+            "Sing and dance",
+            "Swim and fly",
+            "Cook soup",
+            "Drive a car"
+          ],
+          "answer": "Sing and dance",
+          "explanation": "Emma 说：I can sing and dance!"
+        },
+        {
+          "id": "en-story-g1s1-2-q2",
+          "type": "single_choice",
+          "prompt": "Who asks \"What can you do?\"",
+          "speakText": "Who asks what can you do?",
+          "options": [
+            "Dad",
+            "A dog",
+            "A bird",
+            "A teacher"
+          ],
+          "answer": "Dad",
+          "explanation": "第 2 段写着：Dad asks, \"Emma, what can you do?\""
+        }
+      ]
+    }
+  ]
+}

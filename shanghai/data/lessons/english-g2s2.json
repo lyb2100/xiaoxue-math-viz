@@ -379,6 +379,352 @@
         }
       ],
       "parentPrompt": "和孩子聊聊最喜欢的季节，用英语说出 “I like ... It is ...”！"
+    },
+    {
+      "id": "english-g2s2-u1-l1",
+      "unitId": "english-g2s2-u1",
+      "title": "Colours & Rainbow",
+      "durationMin": 8,
+      "summary": "掌握 white, black, purple, brown 等颜色词，区分单复数颜色提问 What colour is it / are they?。",
+      "visualKey": "en-phonics",
+      "preview": {
+        "question": "问“这些花是什么颜色的？”（复数），应该用哪个句型？",
+        "visualKey": "en-phonics",
+        "emoji": "🌈",
+        "options": [
+          "What colour are they?",
+          "What colour is it?",
+          "Who is she?"
+        ],
+        "hint": "超过一个要用复数 they 和 are！",
+        "answerReveal": "What colour are they? 回答：They're ..."
+      },
+      "knowledgePoints": [
+        {
+          "title": "More Colours 更多颜色",
+          "content": "white白色 · black黑色 · purple紫色 · brown棕色。",
+          "tip": "找找身边的彩虹颜色大声说出来。"
+        },
+        {
+          "title": "单复数问答",
+          "content": "单个：What colour is it? — It's red. 多个：What colour are they? — They're purple.",
+          "tip": "记住 is 对 it，are 对 they。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "A Colourful Rainbow",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look at the sky! It's a big rainbow.",
+              "translation": "看天空！那是一道大彩虹。"
+            },
+            {
+              "text": "What colour is it? It's red, yellow, and purple.",
+              "translation": "它是什么颜色？它是红、黄和紫色的。"
+            },
+            {
+              "text": "Look at my shoes. What colour are they?",
+              "translation": "看我的鞋子。它们是什么颜色？"
+            },
+            {
+              "text": "They're white and brown. Very nice!",
+              "translation": "它们是白棕相间的。真好看！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s2-u1-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听单词，选出对应的颜色。",
+          "speakText": "purple",
+          "options": [
+            "紫色",
+            "棕色",
+            "白色",
+            "黑色"
+          ],
+          "answer": "紫色",
+          "explanation": "purple 是紫色，brown 是棕色。"
+        },
+        {
+          "id": "english-g2s2-u1-l1-q2",
+          "type": "single_choice",
+          "prompt": "对方指着两只熊猫问 “What colour are they?”，最合适的回答是（ ）。",
+          "speakText": "What colour are they?",
+          "options": [
+            "They're black and white.",
+            "It's black and white.",
+            "Yes, I am.",
+            "I'm fine."
+          ],
+          "answer": "They're black and white.",
+          "explanation": "复数提问用 They're ... 回答；熊猫是黑白色 black and white。"
+        },
+        {
+          "id": "english-g2s2-u1-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把颜色词和中文连成一对：",
+          "speakText": "把左边的英文颜色词和右边的中文意思连成一对。",
+          "pairs": [
+            {
+              "left": "brown",
+              "right": "棕色",
+              "emoji": "🐻"
+            },
+            {
+              "left": "white",
+              "right": "白色",
+              "emoji": "☁️"
+            },
+            {
+              "left": "black",
+              "right": "黑色",
+              "emoji": "🐈‍⬛"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "brown棕色，white白色，black黑色。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What colour is it?",
+          "back": "It's ... （问单个物体的颜色）",
+          "emoji": "🎨"
+        },
+        {
+          "front": "What colour are they?",
+          "back": "They're ... （问多个物体的颜色）",
+          "emoji": "🌈"
+        }
+      ],
+      "parentPrompt": "和孩子在房间里玩“颜色寻宝”，家长说颜色，孩子快速找到一样对应颜色的物品。"
+    },
+    {
+      "id": "english-g2s2-u3-l1",
+      "unitId": "english-g2s2-u3",
+      "title": "Things I Like Doing",
+      "durationMin": 8,
+      "summary": "学习常见户外与文体活动 swimming, skating, hopping, riding，学会用 Do you like ...? 交流爱好。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "想表达“我喜欢游泳”，用哪个句型？",
+        "visualKey": "en-family-school",
+        "emoji": "🏊",
+        "options": [
+          "I like swimming.",
+          "I like swim.",
+          "It is swimming."
+        ],
+        "hint": "like 后面表示“喜欢做某事”要加 -ing 哦！",
+        "answerReveal": "I like swimming! 我喜欢游泳。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "Action Words 活动词组",
+          "content": "skating滑冰 · hopping单脚跳 · swimming游泳 · riding骑车。",
+          "tip": "边做动作边读词组，记得特别牢。"
+        },
+        {
+          "title": "Ask & Answer 询问爱好",
+          "content": "Do you like swimming? — Yes, I do. / No, I don't.",
+          "tip": "Do you...? 用 I do 或 I don't 回答。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "At the Playground",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "I like riding my bicycle in the park.",
+              "translation": "我喜欢在公园里骑自行车。"
+            },
+            {
+              "text": "Do you like skating, Ben?",
+              "translation": "本，你喜欢滑冰吗？"
+            },
+            {
+              "text": "No, I don't. I like swimming.",
+              "translation": "不，我不喜欢。我喜欢游泳。"
+            },
+            {
+              "text": "Look! Kitty likes hopping. Let's play!",
+              "translation": "看！基蒂喜欢单脚跳。我们一起玩吧！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s2-u3-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听单词，选出对应的运动。",
+          "speakText": "skating",
+          "options": [
+            "滑冰",
+            "游泳",
+            "跑步",
+            "唱歌"
+          ],
+          "answer": "滑冰",
+          "explanation": "skating 是滑冰，swimming 是游泳。"
+        },
+        {
+          "id": "english-g2s2-u3-l1-q2",
+          "type": "single_choice",
+          "prompt": "当朋友问 “Do you like hopping?”，如果你想回答“是的，我喜欢”，应该说（ ）。",
+          "speakText": "Do you like hopping?",
+          "options": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "No, I do.",
+            "It's red."
+          ],
+          "answer": "Yes, I do.",
+          "explanation": "用 Do you...? 提问，肯定回答是 Yes, I do.。"
+        },
+        {
+          "id": "english-g2s2-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "在短文里，Ben 喜欢滑冰（skating）。",
+          "speakText": "Does Ben like skating?",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "Ben 说 No, I don't. I like swimming.（他喜欢游泳）。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "I like + -ing",
+          "back": "swimming / skating / hopping / riding",
+          "emoji": "🤸"
+        },
+        {
+          "front": "Do you like ...?",
+          "back": "Yes, I do. / No, I don't.",
+          "emoji": "💬"
+        }
+      ],
+      "parentPrompt": "和孩子用 “Do you like ...?” 互问三个周末最喜欢的运动吧！"
+    },
+    {
+      "id": "english-g2s2-u6-l1",
+      "unitId": "english-g2s2-u6",
+      "title": "My Day & Routines",
+      "durationMin": 8,
+      "summary": "掌握日常作息词组 get up, wash my face, brush my teeth 和时间点表达 at seven o'clock。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "“brush my teeth” 是早上起床后做的哪件事？",
+        "visualKey": "en-family-school",
+        "emoji": "🪥",
+        "options": [
+          "刷牙",
+          "洗脸",
+          "睡觉"
+        ],
+        "hint": "teeth 是“牙齿”的意思哦！",
+        "answerReveal": "刷牙！每天早晚都要 brush my teeth。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "Daily Routines 日常作息",
+          "content": "get up起床 · wash my face洗脸 · brush my teeth刷牙 · go to bed上床睡觉。",
+          "tip": "按早上到晚上的顺序串成顺口溜。"
+        },
+        {
+          "title": "Time Expression 时间表达",
+          "content": "在几点钟前面用介词 at：at seven o'clock（在七点钟）。",
+          "tip": "时间放句末：I get up at seven o'clock."
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Happy Day",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "I get up at seven o'clock in the morning.",
+              "translation": "我早上七点钟起床。"
+            },
+            {
+              "text": "I wash my face and brush my teeth.",
+              "translation": "我洗脸并且刷牙。"
+            },
+            {
+              "text": "I go to school at eight o'clock.",
+              "translation": "我八点钟去上学。"
+            },
+            {
+              "text": "At nine o'clock in the evening, I go to bed.",
+              "translation": "晚上九点钟，我上床睡觉。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s2-u6-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出“我”几点钟去上学。",
+          "speakText": "I go to school at eight o'clock.",
+          "options": [
+            "七点钟",
+            "八点钟",
+            "九点钟",
+            "十点钟"
+          ],
+          "answer": "八点钟",
+          "explanation": "eight o'clock 表示八点钟。"
+        },
+        {
+          "id": "english-g2s2-u6-l1-q2",
+          "type": "order_sequence",
+          "prompt": "按一天的时间先后排列日常活动：",
+          "speakText": "请按一天的顺序排列日常活动。",
+          "items": [
+            "go to bed",
+            "get up",
+            "go to school"
+          ],
+          "correctOrder": [
+            "get up",
+            "go to school",
+            "go to bed"
+          ],
+          "answer": "ordered",
+          "explanation": "先起床 get up，再去上学 go to school，最后睡觉 go to bed。"
+        },
+        {
+          "id": "english-g2s2-u6-l1-q3",
+          "type": "fill_blank",
+          "prompt": "补全句子：I get up ______ seven o'clock.（填介词 at 或 in）",
+          "speakText": "I get up at seven o'clock.",
+          "answer": "at",
+          "explanation": "具体几点钟前面要用介词 at。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Morning Routine",
+          "back": "get up → wash my face → brush my teeth",
+          "emoji": "🌞"
+        },
+        {
+          "front": "介词 at",
+          "back": "at seven o'clock 在七点钟。",
+          "emoji": "🕖"
+        }
+      ],
+      "parentPrompt": "睡前一起回顾今天的作息，请孩子用两句英语说说起床和睡觉的时间。"
     }
   ]
 }

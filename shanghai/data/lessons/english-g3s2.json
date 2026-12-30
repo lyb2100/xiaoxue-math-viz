@@ -574,6 +574,248 @@
         }
       ],
       "parentPrompt": "在家里来一场“图形寻宝”：每人找出 3 个物品并用 It's a circle/square/rectangle! 介绍它。"
+    },
+    {
+      "id": "english-g3s2-u4-l1",
+      "unitId": "english-g3s2-u4",
+      "title": "What Clothes Do You Have?",
+      "durationMin": 9,
+      "summary": "学习衣物词汇 jacket, scarf, gloves, trousers，运用 What do you have? 进行问答，并练习 cl, pl, gl 拼读。",
+      "visualKey": "en-phonics",
+      "preview": {
+        "question": "英语里“我有一双手套”应该怎么说？",
+        "visualKey": "en-phonics",
+        "emoji": "🧤",
+        "options": [
+          "I have a glove.",
+          "I have a pair of gloves.",
+          "I am gloves."
+        ],
+        "hint": "手套通常是成双成对的，要用复数 gloves 或 a pair of gloves！",
+        "answerReveal": "I have a pair of gloves. 一双手套要用复数形式 gloves 哦！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四季衣物词汇与单复数",
+          "content": "jacket（夹克衫）、scarf（围巾）是单数；gloves（手套）、trousers（长裤）常用复数。",
+          "tip": "成双成对的衣物可以搭配 a pair of。"
+        },
+        {
+          "title": "辅音组合 cl, pl, gl 拼读",
+          "content": "cl 读 /kl/（class, clean）；pl 读 /pl/（play, plane）；gl 读 /ɡl/（glove, glass）。",
+          "tip": "把两个辅音连起来快读，不要在中间加元音。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Getting Ready for Winter",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "It is cold today. What do you have, Ben?",
+              "translation": "今天很冷。本，你有什么衣物？"
+            },
+            {
+              "text": "I have a warm jacket and a red scarf.",
+              "translation": "我有一件暖和的夹克衫和一条红围巾。"
+            },
+            {
+              "text": "Look! I have a pair of blue gloves, too.",
+              "translation": "看！我还有一双蓝手套。"
+            },
+            {
+              "text": "Let's put on our trousers and play outside!",
+              "translation": "让我们穿上长裤去外面玩吧！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g3s2-u4-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出对应的衣物中文意思。",
+          "speakText": "I have a yellow scarf.",
+          "options": [
+            "夹克衫",
+            "围巾",
+            "手套",
+            "长裤"
+          ],
+          "answer": "围巾",
+          "explanation": "scarf 的意思是“围巾”，I have a yellow scarf 表示“我有一条黄围巾”。"
+        },
+        {
+          "id": "english-g3s2-u4-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把衣物英文单词和对应的中文连起来：",
+          "speakText": "Match the clothes words with their Chinese meanings.",
+          "pairs": [
+            {
+              "left": "jacket",
+              "right": "夹克衫"
+            },
+            {
+              "left": "gloves",
+              "right": "手套"
+            },
+            {
+              "left": "trousers",
+              "right": "长裤"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "jacket 夹克衫，gloves 手套，trousers 长裤。"
+        },
+        {
+          "id": "english-g3s2-u4-l1-q3",
+          "type": "single_choice",
+          "prompt": "下面哪组单词开头的辅音组合是 gl？",
+          "speakText": "Which pair of words starts with g l?",
+          "options": [
+            "class, clean",
+            "play, plane",
+            "glove, glass",
+            "ship, shop"
+          ],
+          "answer": "glove, glass",
+          "explanation": "glove（手套）和 glass（玻璃杯）都以 gl 开头，发 /ɡl/ 音。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What do you have?",
+          "back": "你有什么？回答：I have a jacket / a pair of gloves.",
+          "emoji": "🧥"
+        },
+        {
+          "front": "辅音组合 cl / pl / gl",
+          "back": "clean（干净）、play（玩）、glove（手套）。",
+          "emoji": "🔤"
+        }
+      ],
+      "parentPrompt": "收拾衣服时，用英语问孩子：What do you have? 鼓励孩子指着衣物说出单词！"
+    },
+    {
+      "id": "english-g3s2-u6-l1",
+      "unitId": "english-g3s2-u6",
+      "title": "Seasons, Activities & Festivals",
+      "durationMin": 9,
+      "summary": "学习季节活动词组 have a picnic, ski, plant trees，掌握儿童节与新年常用祝福语。",
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "六一儿童节到了，英语祝福语应该怎么说？",
+        "visualKey": "en-food-weather",
+        "emoji": "🎉",
+        "options": [
+          "Happy Children's Day!",
+          "Good night!",
+          "I'm hungry."
+        ],
+        "hint": "Children's Day 是“儿童节”，前面加上 Happy！",
+        "answerReveal": "Happy Children's Day! 祝大家儿童节快乐！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "季节活动高频词组",
+          "content": "plant trees（植树）、have a picnic（野餐）、ski（滑雪）。",
+          "tip": "可以用 In spring/summer/autumn/winter, I ... 来介绍季节活动。"
+        },
+        {
+          "title": "常用节日祝福语",
+          "content": "Happy Children's Day!（儿童节快乐！）Happy New Year!（新年快乐！）",
+          "tip": "节日的每个实词首字母都要大写哦。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Fun in Every Season",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "In spring, we often plant trees in the park.",
+              "translation": "在春天，我们经常在公园里植树。"
+            },
+            {
+              "text": "In autumn, my family likes to have a picnic on the grass.",
+              "translation": "在秋天，我的家人喜欢在草地上野餐。"
+            },
+            {
+              "text": "In winter, we can ski and shout Happy New Year!",
+              "translation": "在冬天，我们可以滑雪并大喊新年快乐！"
+            },
+            {
+              "text": "On June 1st, we say Happy Children's Day to our friends!",
+              "translation": "在六月一日，我们对朋友说儿童节快乐！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g3s2-u6-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出句子中提到的活动。",
+          "speakText": "We often have a picnic in autumn.",
+          "options": [
+            "滑雪",
+            "植树",
+            "野餐",
+            "游泳"
+          ],
+          "answer": "野餐",
+          "explanation": "have a picnic 的意思是“野餐”。"
+        },
+        {
+          "id": "english-g3s2-u6-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把英语活动词组和对应的中文连起来：",
+          "speakText": "Match the activity phrases with their meanings.",
+          "pairs": [
+            {
+              "left": "plant trees",
+              "right": "植树"
+            },
+            {
+              "left": "ski",
+              "right": "滑雪"
+            },
+            {
+              "left": "have a picnic",
+              "right": "野餐"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "plant trees 植树，ski 滑雪，have a picnic 野餐。"
+        },
+        {
+          "id": "english-g3s2-u6-l1-q3",
+          "type": "single_choice",
+          "prompt": "新年到来时，下面哪句祝福语最合适？",
+          "speakText": "Which greeting is right for New Year?",
+          "options": [
+            "Happy New Year!",
+            "Happy Birthday!",
+            "Good morning!",
+            "See you tomorrow!"
+          ],
+          "answer": "Happy New Year!",
+          "explanation": "Happy New Year! 意思是“新年快乐！”。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "plant trees / have a picnic / ski",
+          "back": "植树 / 野餐 / 滑雪（一般现在时常用活动词组）。",
+          "emoji": "🌳"
+        },
+        {
+          "front": "节日祝福语",
+          "back": "Happy Children's Day! / Happy New Year!",
+          "emoji": "🎊"
+        }
+      ],
+      "parentPrompt": "和孩子聊聊最喜欢的季节，试着说一句英文：In ..., I like to ...（比如 have a picnic 或 ski）！"
     }
   ]
 }

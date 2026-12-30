@@ -49,7 +49,12 @@
           "type": "single_choice",
           "prompt": "— How do you come to school? — I come to school ______ foot.",
           "speakText": "How do you come to school? I come to school blank foot.",
-          "options": ["by", "on", "in", "at"],
+          "options": [
+            "by",
+            "on",
+            "in",
+            "at"
+          ],
           "answer": "on",
           "explanation": "步行是固定搭配 on foot，乘坐地铁、公交等才用 by。"
         },
@@ -58,7 +63,12 @@
           "type": "single_choice",
           "prompt": "Kitty lives far from school, so she ______ to school by underground.",
           "speakText": "Kitty lives far from school, so she blank to school by underground.",
-          "options": ["come", "comes", "coming", "walk"],
+          "options": [
+            "come",
+            "comes",
+            "coming",
+            "walk"
+          ],
           "answer": "comes",
           "explanation": "主语 Kitty 是第三人称单数，一般现在时动词 come 要加 -s，变成 comes。"
         },
@@ -68,10 +78,26 @@
           "prompt": "把下面的英语出行短语和正确的中文意思配成一对：",
           "speakText": "Match the English transport phrases with their Chinese meanings.",
           "pairs": [
-            { "left": "by underground", "right": "乘地铁", "emoji": "🚇" },
-            { "left": "on foot", "right": "步行", "emoji": "🚶" },
-            { "left": "by bike", "right": "骑自行车", "emoji": "🚲" },
-            { "left": "by bus", "right": "乘公共汽车", "emoji": "🚌" }
+            {
+              "left": "by underground",
+              "right": "乘地铁",
+              "emoji": "🚇"
+            },
+            {
+              "left": "on foot",
+              "right": "步行",
+              "emoji": "🚶"
+            },
+            {
+              "left": "by bike",
+              "right": "骑自行车",
+              "emoji": "🚲"
+            },
+            {
+              "left": "by bus",
+              "right": "乘公共汽车",
+              "emoji": "🚌"
+            }
           ],
           "answer": "matched",
           "explanation": "underground 是地铁（英式常用），foot 用介词 on，其余交通工具直接用 by。"
@@ -82,7 +108,11 @@
         "question": "上海小朋友每天坐地铁上学，英文应该说哪一个？",
         "visualKey": "en-family-school",
         "emoji": "🚇",
-        "options": ["on underground", "by underground", "in bus"],
+        "options": [
+          "on underground",
+          "by underground",
+          "in bus"
+        ],
         "hint": "乘坐交通工具前面用哪一个介词？",
         "answerReveal": "乘地铁是 by underground，步行才是 on foot。"
       },
@@ -166,8 +196,18 @@
           "type": "order_sequence",
           "prompt": "把单词排成正确的问路句子“我怎么去公园？”：",
           "speakText": "Put the words in order to ask how to get to the park.",
-          "items": ["the park?", "get to", "How", "do I"],
-          "correctOrder": ["How", "do I", "get to", "the park?"],
+          "items": [
+            "the park?",
+            "get to",
+            "How",
+            "do I"
+          ],
+          "correctOrder": [
+            "How",
+            "do I",
+            "get to",
+            "the park?"
+          ],
           "answer": "ordered",
           "explanation": "固定问路句型：How do I get to + 地点？"
         }
@@ -177,7 +217,11 @@
         "question": "在街上想请叔叔指路，第一句该说哪一个？",
         "visualKey": "en-greeting",
         "emoji": "🗺️",
-        "options": ["I'm sorry!", "Excuse me!", "Goodbye!"],
+        "options": [
+          "I'm sorry!",
+          "Excuse me!",
+          "Goodbye!"
+        ],
         "hint": "打扰别人之前要说“劳驾、打扰一下”。",
         "answerReveal": "问路前礼貌开口应说 Excuse me!"
       },
@@ -239,7 +283,12 @@
           "type": "single_choice",
           "prompt": "You have a bad cold. You should ______ some warm water.",
           "speakText": "You have a bad cold. You should blank some warm water.",
-          "options": ["drinks", "drinking", "drink", "drank"],
+          "options": [
+            "drinks",
+            "drinking",
+            "drink",
+            "drank"
+          ],
           "answer": "drink",
           "explanation": "情态动词 should 后面接动词原形，所以选 drink。"
         },
@@ -248,7 +297,10 @@
           "type": "true_false",
           "prompt": "句子“You shouldn't eat too many sweets.”的意思是“你应该多吃甜食”。",
           "speakText": "True or false: You shouldn't eat too many sweets means you should eat lots of candy.",
-          "options": ["正确", "错误"],
+          "options": [
+            "正确",
+            "错误"
+          ],
           "answer": "错误",
           "explanation": "shouldn't 是 should not 的缩写，表示“不应该”。"
         },
@@ -258,16 +310,48 @@
           "prompt": "把下面的建议放进正确的“医生叮嘱”篮子里：",
           "speakText": "Sort the health advice into You should and You shouldn't.",
           "bins": [
-            { "id": "do", "label": "You should", "emoji": "✅" },
-            { "id": "dont", "label": "You shouldn't", "emoji": "🚫" }
+            {
+              "id": "do",
+              "label": "You should",
+              "emoji": "✅"
+            },
+            {
+              "id": "dont",
+              "label": "You shouldn't",
+              "emoji": "🚫"
+            }
           ],
           "cardAssignments": [
-            { "text": "have a good rest", "emoji": "🛌", "binId": "do" },
-            { "text": "drink warm water", "emoji": "🥛", "binId": "do" },
-            { "text": "eat too many sweets", "emoji": "🍬", "binId": "dont" },
-            { "text": "go to bed very late", "emoji": "🌙", "binId": "dont" },
-            { "text": "brush teeth twice a day", "emoji": "🪥", "binId": "do" },
-            { "text": "drink ice water with a fever", "emoji": "🧊", "binId": "dont" }
+            {
+              "text": "have a good rest",
+              "emoji": "🛌",
+              "binId": "do"
+            },
+            {
+              "text": "drink warm water",
+              "emoji": "🥛",
+              "binId": "do"
+            },
+            {
+              "text": "eat too many sweets",
+              "emoji": "🍬",
+              "binId": "dont"
+            },
+            {
+              "text": "go to bed very late",
+              "emoji": "🌙",
+              "binId": "dont"
+            },
+            {
+              "text": "brush teeth twice a day",
+              "emoji": "🪥",
+              "binId": "do"
+            },
+            {
+              "text": "drink ice water with a fever",
+              "emoji": "🧊",
+              "binId": "dont"
+            }
           ],
           "answer": "classified",
           "explanation": "好习惯放进 You should（应该），不健康的行为放进 You shouldn't（不应该）。"
@@ -278,7 +362,11 @@
         "question": "朋友牙痛（toothache），下面哪句是正确的英文关心？",
         "visualKey": "en-food-weather",
         "emoji": "🩺",
-        "options": ["You should eat ice cream!", "You shouldn't eat too many sweets!", "You should run fast!"],
+        "options": [
+          "You should eat ice cream!",
+          "You shouldn't eat too many sweets!",
+          "You should run fast!"
+        ],
         "hint": "牙痛可不能再吃太多甜食啦。",
         "answerReveal": "You shouldn't eat too many sweets! 是最贴心的建议。"
       },
@@ -295,6 +383,362 @@
         }
       ],
       "parentPrompt": "睡前互相给对方提一条英文健康小建议：“You should ... / You shouldn't ...”！"
+    },
+    {
+      "id": "english-g5s1-u1-l1",
+      "unitId": "english-g5s1-u1",
+      "title": "My Birthday & Future Job",
+      "durationMin": 11,
+      "summary": "学习序数词与日期表达，熟练运用 I want to be a ... 谈论理想职业与生日计划。",
+      "visualKey": "en-greeting",
+      "knowledgePoints": [
+        {
+          "title": "日期要用序数词",
+          "content": "表达生日日期常用 on + 月份 + 序数词，如 on the 12th of May；1、2、3 分别变为 first, second, third。",
+          "tip": "具体某一天前用介词 on，只说月份用 in。"
+        },
+        {
+          "title": "谈论未来理想职业",
+          "content": "问理想：What do you want to be? 答：I want to be a pilot / doctor / cook. 第三人称用 wants to be。",
+          "tip": "元音音素开头的职业前要用 an，如 an astronaut。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Birthday Wish",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "My birthday is on the fifth of October. I will have a small party at home.",
+              "translation": "我的生日在十月五日。我会在家里办一个小派对。"
+            },
+            {
+              "text": "I want to be a pilot when I grow up, because I love flying in the blue sky.",
+              "translation": "长大后我想当一名飞行员，因为我喜欢在蓝天中飞翔。"
+            },
+            {
+              "text": "My best friend Lily wants to be a teacher. She is kind and helpful.",
+              "translation": "我最好的朋友莉莉想当一名老师。她又善良又乐于助人。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s1-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "My birthday is ______ the third of June.",
+          "speakText": "My birthday is blank the third of June.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "by"
+          ],
+          "answer": "on",
+          "explanation": "具体到某一天（如六月三日）前必须用介词 on。"
+        },
+        {
+          "id": "en-g5s1-u1-l1-q2",
+          "type": "single_choice",
+          "prompt": "— What do you want to be? — I want to be ______ astronaut.",
+          "speakText": "What do you want to be? I want to be blank astronaut.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "some"
+          ],
+          "answer": "an",
+          "explanation": "astronaut 以元音音素 /æ/ 开头，前面用不定冠词 an。"
+        },
+        {
+          "id": "en-g5s1-u1-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把英语序数词缩写与对应单词连线：",
+          "speakText": "Match the ordinal numbers with their English words.",
+          "pairs": [
+            {
+              "left": "1st",
+              "right": "first",
+              "emoji": "🥇"
+            },
+            {
+              "left": "2nd",
+              "right": "second",
+              "emoji": "🥈"
+            },
+            {
+              "left": "3rd",
+              "right": "third",
+              "emoji": "🥉"
+            },
+            {
+              "left": "5th",
+              "right": "fifth",
+              "emoji": "5️⃣"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "记住序数词口诀：一二三特殊记，five 变 f 加 th。"
+        }
+      ],
+      "preview": {
+        "question": "“我想成为一名厨师”用英文怎么说？",
+        "visualKey": "en-greeting",
+        "emoji": "👨‍🍳",
+        "options": [
+          "I want to be a cook.",
+          "I want a cook.",
+          "I am cook."
+        ],
+        "hint": "“想要成为”是固定短语 want to be！",
+        "answerReveal": "正确表达是 I want to be a cook。"
+      },
+      "flashcards": [
+        {
+          "front": "on + 具体日期",
+          "back": "on the 1st of June；只说月份用 in June。",
+          "emoji": "📅"
+        },
+        {
+          "front": "I want to be...",
+          "back": "问职业理想：What do you want to be? 答：I want to be a/an...",
+          "emoji": "🚀"
+        }
+      ],
+      "parentPrompt": "和孩子用英文互问生日日期和未来想做的职业：“When is your birthday? What do you want to be?”"
+    },
+    {
+      "id": "english-g5s1-u3-l1",
+      "unitId": "english-g5s1-u3",
+      "title": "Friends & Hobbies (both / all)",
+      "durationMin": 11,
+      "summary": "掌握 both 与 all 的用法区别，并用频率副词描述自己和朋友的日常爱好。",
+      "visualKey": "en-family-school",
+      "knowledgePoints": [
+        {
+          "title": "both 与 all 的区别",
+          "content": "表示“两者都”用 both（如 both of us）；表示“三者或三者以上都”用 all（如 all the students）。",
+          "tip": "两人用 both，三人及以上用 all。"
+        },
+        {
+          "title": "频率副词表达习惯",
+          "content": "always（总是）> usually（通常）> often（经常）> sometimes（有时）> never（从不），通常放在动词前。",
+          "tip": "如：We sometimes play chess after school."
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Best Friend and I",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Alice and I are in the same class. We both like reading and playing badminton.",
+              "translation": "爱丽丝和我在同一个班。我们俩都喜欢阅读和打羽毛球。"
+            },
+            {
+              "text": "On weekends, we usually visit the park together, and sometimes we ride bikes.",
+              "translation": "周末我们通常一起去公园，有时还会骑自行车。"
+            },
+            {
+              "text": "We never fight with each other. We are always good friends!",
+              "translation": "我们从不吵架。我们永远是好朋友！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s1-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "Tom and Jack are brothers. They ______ like playing football.",
+          "speakText": "Tom and Jack are brothers. They blank like playing football.",
+          "options": [
+            "both",
+            "all",
+            "one",
+            "never"
+          ],
+          "answer": "both",
+          "explanation": "Tom 和 Jack 是两个人，表示“两者都”要用 both。"
+        },
+        {
+          "id": "en-g5s1-u3-l1-q2",
+          "type": "single_choice",
+          "prompt": "______ the five children in our group love music.",
+          "speakText": "Blank the five children in our group love music.",
+          "options": [
+            "Both",
+            "All",
+            "Two",
+            "Every"
+          ],
+          "answer": "All",
+          "explanation": "五个孩子属于三者及以上，表示“全都”用 All。"
+        },
+        {
+          "id": "en-g5s1-u3-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把频率副词与中文意思正确配对：",
+          "speakText": "Match the frequency adverbs with their Chinese meanings.",
+          "pairs": [
+            {
+              "left": "always",
+              "right": "总是",
+              "emoji": "💯"
+            },
+            {
+              "left": "usually",
+              "right": "通常",
+              "emoji": "🔁"
+            },
+            {
+              "left": "sometimes",
+              "right": "有时",
+              "emoji": "🌤️"
+            },
+            {
+              "left": "never",
+              "right": "从不",
+              "emoji": "🚫"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "频率副词按发生频次从高到低记，最容易分清。"
+        }
+      ],
+      "preview": {
+        "question": "爸爸、妈妈和我三个人“都”喜欢上海小笼包，用哪一个词？",
+        "visualKey": "en-family-school",
+        "emoji": "🥟",
+        "options": [
+          "both",
+          "all",
+          "none"
+        ],
+        "hint": "数一数一共有几个人？",
+        "answerReveal": "三个人以上用 all：We all like xiaolongbao!"
+      },
+      "flashcards": [
+        {
+          "front": "both vs all",
+          "back": "both = 两者都；all = 三者及以上都。",
+          "emoji": "👥"
+        },
+        {
+          "front": "频率副词位置",
+          "back": "通常放在实义动词前，be 动词之后。",
+          "emoji": "📌"
+        }
+      ],
+      "parentPrompt": "和孩子用英文找一找你们俩的两个共同爱好：“We both like ...”"
+    },
+    {
+      "id": "english-g5s1-u6-l1",
+      "unitId": "english-g5s1-u6",
+      "title": "Wind, Water & Fire Safety",
+      "durationMin": 11,
+      "summary": "学习描述自然现象的副词，熟练使用 must / mustn't 表达消防安全与节约用水准则。",
+      "visualKey": "en-food-weather",
+      "knowledgePoints": [
+        {
+          "title": "副词让自然现象更生动",
+          "content": "gently（轻轻地）、strongly（猛烈地）、quickly（快速地）常用来修饰动词，如 The wind blows gently。",
+          "tip": "大多数副词以 -ly 结尾，跟在动词后面。"
+        },
+        {
+          "title": "must / mustn't 安全指令",
+          "content": "must 表示“必须”，mustn't 表示“禁止、绝对不能”，后面都直接接动词原形。",
+          "tip": "We must save water. / We mustn't play with fire."
+        }
+      ],
+      "passages": [
+        {
+          "title": "Stay Safe and Save Water",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "When the wind blows gently, the windmill moves slowly and kids fly kites happily.",
+              "translation": "微风轻轻吹拂时，风车慢慢转动，孩子们开心地放风筝。"
+            },
+            {
+              "text": "Water is very useful. We must turn off the tap after washing our hands.",
+              "translation": "水非常有用。洗完手后我们必须关紧水龙头。"
+            },
+            {
+              "text": "Fire can be dangerous! Children mustn't play with matches or near fires.",
+              "translation": "火可能很危险！小朋友绝对不能玩火柴或在火边玩耍。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s1-u6-l1-q1",
+          "type": "single_choice",
+          "prompt": "Look at the trees! The wind is blowing ______ today.",
+          "speakText": "Look at the trees! The wind is blowing blank today.",
+          "options": [
+            "strong",
+            "strongly",
+            "gentle",
+            "quick"
+          ],
+          "answer": "strongly",
+          "explanation": "修饰动词 blowing 需要用副词 strongly（猛烈地）。"
+        },
+        {
+          "id": "en-g5s1-u6-l1-q2",
+          "type": "single_choice",
+          "prompt": "Fire is dangerous. We ______ play with fire at home.",
+          "speakText": "Fire is dangerous. We blank play with fire at home.",
+          "options": [
+            "must",
+            "mustn't",
+            "can",
+            "like"
+          ],
+          "answer": "mustn't",
+          "explanation": "禁止、绝不能玩火，使用否定情态动词 mustn't + 动词原形。"
+        },
+        {
+          "id": "en-g5s1-u6-l1-q3",
+          "type": "true_false",
+          "prompt": "We must turn off the tap to save water.",
+          "speakText": "We must turn off the tap to save water.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "关紧水龙头（turn off the tap）是节约用水的基本好习惯。"
+        }
+      ],
+      "preview": {
+        "question": "看到小朋友玩打火机，你应该用英文怎么提醒他？",
+        "visualKey": "en-food-weather",
+        "emoji": "🔥",
+        "options": [
+          "You mustn't play with fire!",
+          "You must play with fire!"
+        ],
+        "hint": "must 是必须，mustn't 是禁止哦！",
+        "answerReveal": "禁止做危险的事要用 You mustn't play with fire!"
+      },
+      "flashcards": [
+        {
+          "front": "常用副词",
+          "back": "gently 轻轻地；strongly 猛烈地；quickly 快速地。",
+          "emoji": "🌬️"
+        },
+        {
+          "front": "mustn't 含义",
+          "back": "绝对不能、禁止（比 don't 语气更强）。",
+          "emoji": "🚫"
+        }
+      ],
+      "parentPrompt": "带孩子在家里找两个“mustn't”安全规则（比如不碰插座）和两个“must”环保动作，用英文贴上小提示！"
     }
   ]
 }

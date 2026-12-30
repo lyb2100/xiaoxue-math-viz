@@ -340,6 +340,336 @@
         }
       ],
       "parentPrompt": "在厨房找 2 袋包装食品，让孩子读一读净含量是多少克（g）或千克（kg）吧！"
+    },
+    {
+      "id": "math-g2s2-u1-l1",
+      "unitId": "math-g2s2-u1",
+      "title": "分拆巧算与两步混合运算",
+      "durationMin": 9,
+      "summary": "掌握“先乘除、后加减，有括号先算括号”的运算顺序，学会把大数乘法分拆成几个几相加。",
+      "visualKey": "math-order-tree",
+      "vizLinks": [
+        {
+          "label": "混合运算",
+          "href": "../小学/混合运算.html"
+        },
+        {
+          "label": "表内除法（二）",
+          "href": "../小学/表内除法二.html"
+        }
+      ],
+      "preview": {
+        "question": "计算 12 + 3 × 4 时，应该先算哪一步？",
+        "visualKey": "math-order-tree",
+        "emoji": "🌳",
+        "options": [
+          "先算 3 × 4",
+          "先算 12 + 3",
+          "随便算哪步"
+        ],
+        "hint": "乘除是“高级朋友”，没有括号时要先算！",
+        "answerReveal": "先算 3 × 4 = 12，再算 12 + 12 = 24。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "两步混合运算顺序",
+          "content": "没有括号时先乘除后加减；有小括号时要先算小括号里面的。",
+          "tip": "画一条横线标出第一步要算的部分。"
+        },
+        {
+          "title": "分拆成几个几加几个几",
+          "content": "例如 14 × 6 = 10 × 6 + 4 × 6 = 60 + 24 = 84。",
+          "tip": "把十几分拆成 10 和几，算起来超轻松。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s2-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "计算 (18 - 10) × 5 的结果是（ ）。",
+          "speakText": "括号里 18 减 10，再乘 5，等于多少？",
+          "options": [
+            "40",
+            "32",
+            "8",
+            "18"
+          ],
+          "answer": "40",
+          "explanation": "有小括号先算括号里：18 - 10 = 8，再算 8 × 5 = 40。"
+        },
+        {
+          "id": "math-g2s2-u1-l1-q2",
+          "type": "fill_blank",
+          "prompt": "分拆计算：13 × 5 = 10 × 5 + 3 × 5 = 50 + 15 = ______。",
+          "speakText": "13 乘 5 等于多少？",
+          "answer": "65",
+          "explanation": "50 + 15 = 65。"
+        },
+        {
+          "id": "math-g2s2-u1-l1-q3",
+          "type": "order_sequence",
+          "prompt": "按运算顺序排列计算 30 - (4 + 2) × 3 的步骤：",
+          "speakText": "请按先后顺序排列计算步骤。",
+          "items": [
+            "最后算 30 - 18 = 12",
+            "先算括号里的 4 + 2 = 6",
+            "再算乘法 6 × 3 = 18"
+          ],
+          "correctOrder": [
+            "先算括号里的 4 + 2 = 6",
+            "再算乘法 6 × 3 = 18",
+            "最后算 30 - 18 = 12"
+          ],
+          "answer": "ordered",
+          "explanation": "顺序是：括号 → 乘法 → 减法。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "混合运算顺序口诀",
+          "back": "有括号先算括号；无括号先乘除、后加减。",
+          "emoji": "🚦"
+        },
+        {
+          "front": "分拆乘法小技巧",
+          "back": "14 × 6 拆成 10 × 6 + 4 × 6。",
+          "emoji": "✂️"
+        }
+      ],
+      "parentPrompt": "用扑克牌抽三张数字，和孩子一起列一道带括号的两步算式比比谁先算出来。"
+    },
+    {
+      "id": "math-g2s2-u4-l1",
+      "unitId": "math-g2s2-u4",
+      "title": "三位数竖式加减与巧算",
+      "durationMin": 10,
+      "summary": "掌握三位数加减法竖式“相同数位对齐”、进位退位与凑整百巧算方法。",
+      "visualKey": "math-place-value",
+      "vizLinks": [
+        {
+          "label": "万以内加减法（一）",
+          "href": "../小学/万以内加减法一.html"
+        },
+        {
+          "label": "万以内加减法（二）",
+          "href": "../小学/万以内加减法二.html"
+        }
+      ],
+      "preview": {
+        "question": "计算 298 + 156 时，把 298 看作 300 来算，后面还要怎么调整？",
+        "visualKey": "math-place-value",
+        "emoji": "💯",
+        "options": [
+          "减 2",
+          "加 2",
+          "减 10"
+        ],
+        "hint": "298 凑成 300 多加了 2。",
+        "answerReveal": "减 2！300 + 156 - 2 = 454。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "三位数竖式三规则",
+          "content": "相同数位对齐、从个位算起；满十向前一位进 1，不够减向前一位借 1 当 10。",
+          "tip": "进位小“1”和退位小圆点别忘写。"
+        },
+        {
+          "title": "估算与验算好习惯",
+          "content": "算完加法可以用减法验算，算完减法可以用“差 + 减数 = 被减数”验算。",
+          "tip": "养成验算习惯能大大减少粗心。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s2-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "用凑整巧算：399 + 245 = （ ）。",
+          "speakText": "399 加 245 等于多少？",
+          "options": [
+            "644",
+            "645",
+            "646",
+            "634"
+          ],
+          "answer": "644",
+          "explanation": "400 + 245 - 1 = 644。"
+        },
+        {
+          "id": "math-g2s2-u4-l1-q2",
+          "type": "fill_blank",
+          "prompt": "竖式计算：500 - 178 = ______。",
+          "speakText": "500 减 178 等于多少？",
+          "answer": "322",
+          "explanation": "用加法验算：322 + 178 = 500。"
+        },
+        {
+          "id": "math-g2s2-u4-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把算式和正确的得数连成一对：",
+          "speakText": "把左边的三位数算式和右边的得数连成一对。",
+          "pairs": [
+            {
+              "left": "250 + 350",
+              "right": "600",
+              "emoji": "➕"
+            },
+            {
+              "left": "420 - 199",
+              "right": "221",
+              "emoji": "➖"
+            },
+            {
+              "left": "308 + 102",
+              "right": "410",
+              "emoji": "🧮"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "250+350=600，420-200+1=221，308+102=410。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "竖式计算三句话",
+          "back": "数位对齐 · 个位算起 · 进退有标记。",
+          "emoji": "📐"
+        },
+        {
+          "front": "减法怎么验算？",
+          "back": "用 差 + 减数，看是否等于被减数。",
+          "emoji": "✅"
+        }
+      ],
+      "parentPrompt": "让孩子当“小老师”检查一道 400 - 156 的计算题，并用加法验算给你看。"
+    },
+    {
+      "id": "math-g2s2-u6-l1",
+      "unitId": "math-g2s2-u6",
+      "title": "东南西北与角的分类",
+      "durationMin": 9,
+      "summary": "认识地图“上北下南、左西右东”，能准确分辨锐角、直角、钝角与三角形特点。",
+      "visualKey": "math-generic",
+      "vizLinks": [
+        {
+          "label": "位置与方向（一）",
+          "href": "../小学/位置与方向一.html"
+        },
+        {
+          "label": "角的初步认识",
+          "href": "../小学/角的初步认识.html"
+        },
+        {
+          "label": "三角形",
+          "href": "../小学/三角形.html"
+        }
+      ],
+      "preview": {
+        "question": "早晨面向太阳升起的方向站好，你的前面是什么方向？",
+        "visualKey": "math-generic",
+        "emoji": "🌅",
+        "options": [
+          "东",
+          "西",
+          "北"
+        ],
+        "hint": "太阳每天从哪边升起？",
+        "answerReveal": "东！前面是东，后面是西，左面是北，右面是南。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "东南西北与地图方向",
+          "content": "地图通常按“上北下南、左西右东”绘制；东与西相对，南与北相对。",
+          "tip": "画十字方向标最不容易出错。"
+        },
+        {
+          "title": "角的三兄弟",
+          "content": "比直角小的是锐角，等于三角尺直角的是直角，比直角大的是钝角。",
+          "tip": "拿三角尺上的直角顶点去比一比！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s2-u6-l1-q1",
+          "type": "single_choice",
+          "prompt": "在按“上北下南、左西右东”绘制的地图上，医院在学校的右边，那么医院在学校的（ ）面。",
+          "speakText": "地图上医院在学校的右边，那么医院在学校的哪一面？",
+          "options": [
+            "东",
+            "西",
+            "南",
+            "北"
+          ],
+          "answer": "东",
+          "explanation": "地图遵循左西右东，右边就是东面。"
+        },
+        {
+          "id": "math-g2s2-u6-l1-q2",
+          "type": "true_false",
+          "prompt": "锐角比直角小，钝角比直角大。",
+          "speakText": "判断对错：锐角比直角小，钝角比直角大。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "按开口大小排列：锐角 < 直角 < 钝角。"
+        },
+        {
+          "id": "math-g2s2-u6-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的角送回“锐角/直角/钝角”对应的三角形特征：",
+          "speakText": "把下面的角度特点分进比直角小和比直角大两类。",
+          "bins": [
+            {
+              "id": "acute",
+              "label": "比直角小（锐角）",
+              "emoji": "🔺"
+            },
+            {
+              "id": "obtuse",
+              "label": "比直角大（钝角）",
+              "emoji": "📐"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "合拢一点的剪刀口",
+              "emoji": "✂️",
+              "binId": "acute"
+            },
+            {
+              "text": "尖尖的三角尺小角",
+              "emoji": "📏",
+              "binId": "acute"
+            },
+            {
+              "text": "大大的钟表 4 时夹角",
+              "emoji": "🕓",
+              "binId": "obtuse"
+            },
+            {
+              "text": "敞开的笔记本电脑",
+              "emoji": "💻",
+              "binId": "obtuse"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "开口比直角小是锐角，开口比直角大是钝角。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "地图方向口诀",
+          "back": "上北下南，左西右东。",
+          "emoji": "🗺️"
+        },
+        {
+          "front": "角的排队顺序",
+          "back": "锐角 < 直角 < 钝角。",
+          "emoji": "📐"
+        }
+      ],
+      "parentPrompt": "站在客厅中央，用三角尺找找家里哪些角落是直角，并指出哪边是北。"
     }
   ]
 }

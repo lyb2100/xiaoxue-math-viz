@@ -350,6 +350,309 @@
         }
       ],
       "parentPrompt": "拿一张三角尺在家里找一找 3 个直角，看看桌子、相框和地砖上有没有！"
+    },
+    {
+      "id": "math-g2s1-u1-l1",
+      "unitId": "math-g2s1-u1",
+      "title": "两位数加减巧算与“吃掉的是几”",
+      "durationMin": 9,
+      "summary": "熟练两位数加减法与凑整巧算，理解加减法各部分的关系，轻松找出方框里藏着的数。",
+      "visualKey": "math-balance",
+      "vizLinks": [
+        {
+          "label": "100以内加减法（二）",
+          "href": "../小学/100以内加减法二.html"
+        },
+        {
+          "label": "加减法巧算",
+          "href": "../拔高区/qiao-suan-jia-jian.html"
+        }
+      ],
+      "preview": {
+        "question": "计算 28 + 19 时，把 19 看成 20 再减 1，结果是多少？",
+        "visualKey": "math-balance",
+        "emoji": "🧮",
+        "options": [
+          "47",
+          "48",
+          "49"
+        ],
+        "hint": "28 + 20 = 48，多加了 1 再减 1。",
+        "answerReveal": "47！把接近整十的数凑整计算又快又准。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "加减法各部分关系",
+          "content": "加数 + 加数 = 和；一个加数 = 和 - 另一个加数。",
+          "tip": "找“吃掉的是几”就像在天平上求未知数。"
+        },
+        {
+          "title": "凑整巧算小妙招",
+          "content": "28 + 19 = 28 + 20 - 1 = 47；52 - 19 = 52 - 20 + 1 = 33。",
+          "tip": "多加了要减回，多减了要加回。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s1-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "算式 □ + 26 = 60 中，被“吃掉”的 □ 是多少？（ ）",
+          "speakText": "方框加 26 等于 60，方框里应该填多少？",
+          "options": [
+            "34",
+            "36",
+            "44",
+            "86"
+          ],
+          "answer": "34",
+          "explanation": "一个加数 = 和 - 另一个加数，60 - 26 = 34。"
+        },
+        {
+          "id": "math-g2s1-u1-l1-q2",
+          "type": "fill_blank",
+          "prompt": "用巧算算一算：37 + 29 = 37 + 30 - 1 = ______。",
+          "speakText": "用凑整巧算计算 37 加 29 等于多少？",
+          "answer": "66",
+          "explanation": "37 + 30 = 67，再减去多加的 1，67 - 1 = 66。"
+        },
+        {
+          "id": "math-g2s1-u1-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把算式和方框里缺失的数连成一对：",
+          "speakText": "把左边的算式和右边缺失的数字连成一对。",
+          "pairs": [
+            {
+              "left": "□ - 15 = 25",
+              "right": "40",
+              "emoji": "➕"
+            },
+            {
+              "left": "50 - □ = 18",
+              "right": "32",
+              "emoji": "➖"
+            },
+            {
+              "left": "17 + □ = 40",
+              "right": "23",
+              "emoji": "⚖️"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "被减数=差+减数(40)，减数=被减数-差(32)，加数=和-另一个加数(23)。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "加数怎么求？",
+          "back": "加数 = 和 - 另一个加数。",
+          "emoji": "⚖️"
+        },
+        {
+          "front": "多加/多减口诀",
+          "back": "加数多加要减回，减数多减要加回。",
+          "emoji": "✨"
+        }
+      ],
+      "parentPrompt": "超市买东西时，出两道“付了50元，找回18元，东西多少钱”的小题。"
+    },
+    {
+      "id": "math-g2s1-u3-l1",
+      "unitId": "math-g2s1-u3",
+      "title": "收集数据与条形统计图",
+      "durationMin": 8,
+      "summary": "学会用“正”字法分类记录数据，读懂简单条形统计图，一眼比较数量多少。",
+      "visualKey": "math-area-grid",
+      "vizLinks": [
+        {
+          "label": "数据收集整理",
+          "href": "../小学/数据收集整理.html"
+        },
+        {
+          "label": "条形统计图",
+          "href": "../小学/条形统计图.html"
+        }
+      ],
+      "preview": {
+        "question": "一个“正”字有几画，可以代表几份数据？",
+        "visualKey": "math-area-grid",
+        "emoji": "📊",
+        "options": [
+          "5",
+          "4",
+          "6"
+        ],
+        "hint": "数一数“正”字：横、竖、横、竖、横。",
+        "answerReveal": "5 画！用“正”字记录数据既整齐又好数。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "用“正”字做统计",
+          "content": "一个“正”字代表 5，2 个“正”字加 3 画就是 5 × 2 + 3 = 13。",
+          "tip": "画完一个“正”字再开始下一个，不漏不重。"
+        },
+        {
+          "title": "看懂条形统计图",
+          "content": "直条越高，表示数量越多；数格子前先看清楚 1 格代表几。",
+          "tip": "比较差值用“最多的 - 最少的”。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s1-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "班级投票最喜欢的水果，苹果得了“正正”两字再加2画，苹果共得了（ ）票。",
+          "speakText": "两个正字加两画，一共代表多少票？",
+          "options": [
+            "10",
+            "12",
+            "7",
+            "14"
+          ],
+          "answer": "12",
+          "explanation": "每个“正”字表示 5，5 + 5 + 2 = 12（票）。"
+        },
+        {
+          "id": "math-g2s1-u3-l1-q2",
+          "type": "fill_blank",
+          "prompt": "条形统计图中 1 格代表 2 本书，画了 4 格表示有 ______ 本书。",
+          "speakText": "一格代表 2 本书，画了 4 格表示有多少本书？",
+          "answer": "8",
+          "explanation": "4 × 2 = 8（本）。"
+        },
+        {
+          "id": "math-g2s1-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "在同一幅条形统计图中，直条画得越长，表示的数量就越多。",
+          "speakText": "判断对错：同一幅条形统计图中，直条越长表示数量越多。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "条形统计图用直条长度直观表示数量多少。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "正字计数法",
+          "back": "一个“正”字 = 5 画，数起来又快又准。",
+          "emoji": "📝"
+        },
+        {
+          "front": "读统计图第一步",
+          "back": "先看横轴类别和纵轴“1 格代表几”。",
+          "emoji": "📈"
+        }
+      ],
+      "parentPrompt": "和孩子统计家里水果的数量，用小方格在纸上涂出一个迷你条形统计图。"
+    },
+    {
+      "id": "math-g2s1-u6-l1",
+      "unitId": "math-g2s1-u6",
+      "title": "观察物体与趣味数独",
+      "durationMin": 9,
+      "summary": "体会从前面、后面、侧面观察物体看到的形状不同，并掌握简单 4 宫格数独的唯一推理。",
+      "visualKey": "math-generic",
+      "vizLinks": [
+        {
+          "label": "观察物体（一）",
+          "href": "../小学/观察物体一.html"
+        },
+        {
+          "label": "数独游戏",
+          "href": "../游戏/数独.html"
+        }
+      ],
+      "preview": {
+        "question": "小猫坐在小熊的背后看小熊，它主要看到小熊的哪一面？",
+        "visualKey": "math-generic",
+        "emoji": "🧸",
+        "options": [
+          "背面（后背）",
+          "脸和眼睛",
+          "肚皮"
+        ],
+        "hint": "想象自己站到小熊的后面去看它。",
+        "answerReveal": "背面！观察位置不同，看到的画面也不同。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "从不同方向观察",
+          "content": "前面看脸，后面看背，左、右两侧看到侧面，而且左右方向正好相反。",
+          "tip": "拿一个小玩偶转一转观察最清楚。"
+        },
+        {
+          "title": "数独唯一法入门",
+          "content": "在 4 宫格数独中，每一行、每一列、每一小宫里 1~4 每个数字都只能出现一次。",
+          "tip": "先找已经填了 3 个数字的那一行或那一列。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g2s1-u6-l1-q1",
+          "type": "single_choice",
+          "prompt": "在 4 宫格数独中，某一行已经有了数字 1、2、4，那么这一行剩下的空格应该填（ ）。",
+          "speakText": "四宫格数独中，某一行已经有 1、2、4，剩下的空格填几？",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "3",
+          "explanation": "每行必须包含 1、2、3、4 各一次，缺的就是 3。"
+        },
+        {
+          "id": "math-g2s1-u6-l1-q2",
+          "type": "true_false",
+          "prompt": "从不同方向观察一个茶杯（有把手），看到的形状可能不一样。",
+          "speakText": "判断对错：从不同方向观察带把手的茶杯，看到的形状可能不一样。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "正看把手可能藏在后面，侧看能清楚看到把手。"
+        },
+        {
+          "id": "math-g2s1-u6-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把观察位置和看到的特征连起来：",
+          "speakText": "把观察小熊的位置和看到的部位连成一对。",
+          "pairs": [
+            {
+              "left": "站在前面",
+              "right": "看到眼睛和嘴巴",
+              "emoji": "👀"
+            },
+            {
+              "left": "站在后面",
+              "right": "看到后背和小尾巴",
+              "emoji": "🔙"
+            },
+            {
+              "left": "站在上面",
+              "right": "看到头顶和耳朵",
+              "emoji": "🔝"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "不同位置看到的物体局部特征不同。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "观察物体口诀",
+          "back": "站哪面看哪面，左面右面刚好反。",
+          "emoji": "🧭"
+        },
+        {
+          "front": "数独小技巧",
+          "back": "缺 1 个最先填，行、列、宫都不重复。",
+          "emoji": "🔢"
+        }
+      ],
+      "parentPrompt": "摆一个带把手的马克杯在桌上，让孩子走一圈说出不同方向看到的样子。"
     }
   ]
 }

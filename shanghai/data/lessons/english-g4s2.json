@@ -124,6 +124,115 @@
       "parentPrompt": "蒙眼摸盲盒小游戏：选 3 样家里安全的小物件，用英语说 It's hard/soft/thick/thin。"
     },
     {
+      "id": "english-g4s2-u2-l1",
+      "unitId": "english-g4s2-u2",
+      "title": "Cute Animals, Whose & Doing",
+      "durationMin": 9,
+      "summary": "谈论动物的饮食习性，掌握 Whose 归属问答与现在进行时（be + doing）初步表达。",
+      "visualKey": "en-animals",
+      "preview": {
+        "question": "想问“这是谁的小猫？”，应该用哪个疑问词？",
+        "visualKey": "en-animals",
+        "emoji": "🐱",
+        "options": [
+          "Whose",
+          "Who",
+          "Where"
+        ],
+        "hint": "Whose 的意思是“谁的”！",
+        "answerReveal": "Whose cat is this? 回答：It's Lily's cat."
+      },
+      "knowledgePoints": [
+        {
+          "title": "Whose 归属问答与所有格",
+          "content": "— Whose bone is this? — It's the dog's bone. 人名或动物名后加 's 表示“……的”。",
+          "tip": "分清 Who（谁）和 Whose（谁的）。"
+        },
+        {
+          "title": "现在进行时初识",
+          "content": "表示“正在做某事”：主语 + am/is/are + 动词-ing，例如 The rabbit is eating a carrot.",
+          "tip": "千万别漏掉动词前面的 be 动词（am/is/are）。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "In the Pet Corner",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Whose cute puppy is this? It is Tom's puppy!",
+              "translation": "这是谁的可爱小狗？它是汤姆的小狗！"
+            },
+            {
+              "text": "Look! It is running on the grass right now.",
+              "translation": "看！它现在正在草地上奔跑。"
+            },
+            {
+              "text": "The little cat likes fish. It is sleeping under the chair.",
+              "translation": "这只小猫喜欢鱼。它正在椅子下面睡觉。"
+            },
+            {
+              "text": "Both pets are very friendly and lovely.",
+              "translation": "两只宠物都非常友好可爱。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s2-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "— _____ parrot is singing? — It's Danny's parrot.",
+          "speakText": "Blank parrot is singing? It's Danny's parrot.",
+          "options": [
+            "Who",
+            "Whose",
+            "What",
+            "When"
+          ],
+          "answer": "Whose",
+          "explanation": "答句里有所有格 Danny's，说明问的是“谁的”，用 Whose。"
+        },
+        {
+          "id": "english-g4s2-u2-l1-q2",
+          "type": "single_choice",
+          "prompt": "Look! The rabbit _____ eating a carrot.",
+          "speakText": "Look! The rabbit blank eating a carrot.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": "is",
+          "explanation": "主语 the rabbit 是单数第三人称，be 动词用 is，构成现在进行时 is eating。"
+        },
+        {
+          "id": "english-g4s2-u2-l1-q3",
+          "type": "true_false",
+          "prompt": "“The cat is sleeping.” 表示“这只猫正在睡觉。”",
+          "speakText": "True or false: The cat is sleeping means the cat is sleeping right now.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "对",
+          "explanation": "be + doing（is sleeping）表达正在进行的动作。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Whose ... is this?",
+          "back": "这是谁的……？→ It's + 名词's."
+        },
+        {
+          "front": "现在进行时结构",
+          "back": "主语 + am/is/are + 动词-ing（正在做）"
+        }
+      ],
+      "parentPrompt": "让孩子用“Look! ... is ...ing.”描述此刻家里或窗外看到的 2 个正在发生的动作。"
+    },
+    {
       "id": "english-g4s2-u3-l1",
       "unitId": "english-g4s2-u3",
       "title": "What Are You Doing at Home?",
@@ -374,6 +483,242 @@
         }
       ],
       "parentPrompt": "让孩子用“I can play ..., and I can play the ...”说说自己的运动和才艺。"
+    },
+    {
+      "id": "english-g4s2-u5-l1",
+      "unitId": "english-g4s2-u5",
+      "title": "Days of the Week & Habits",
+      "durationMin": 9,
+      "summary": "熟练掌握星期一至星期日与介词 on 的搭配，运用 always/usually/often 描述一周计划。",
+      "visualKey": "en-generic",
+      "preview": {
+        "question": "表示“在星期一”，星期名称前面要用哪个介词？",
+        "visualKey": "en-generic",
+        "emoji": "📅",
+        "options": [
+          "on Monday",
+          "in Monday",
+          "at Monday"
+        ],
+        "hint": "具体到某一天或星期几，用介词 on！",
+        "answerReveal": "on Monday！而且星期几的首字母永远要大写。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "星期拼写与介词搭配",
+          "content": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday。具体某一天用 on。",
+          "tip": "所有星期词首字母都要大写，简称可用 Mon., Tue.。"
+        },
+        {
+          "title": "频率副词排排队",
+          "content": "always（总是 100%）> usually（通常）> often（经常）。位置放在实义动词前面。",
+          "tip": "比如：I usually read books on Friday."
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Weekly Plan",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "What do you do on Tuesday? I always play basketball after school.",
+              "translation": "你星期二做什么？我放学后总是打篮球。"
+            },
+            {
+              "text": "On Wednesday, I usually go to the library.",
+              "translation": "星期三，我通常去图书馆。"
+            },
+            {
+              "text": "I often draw pictures on Saturday morning.",
+              "translation": "我经常在星期六早上画画。"
+            },
+            {
+              "text": "Sunday is a relaxing day with my family!",
+              "translation": "星期日是和家人一起放松的一天！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s2-u5-l1-q1",
+          "type": "order_sequence",
+          "prompt": "按一周从星期一到星期五的顺序排列：",
+          "speakText": "Put Monday through Friday in the right order.",
+          "items": [
+            "Friday",
+            "Wednesday",
+            "Monday",
+            "Thursday",
+            "Tuesday"
+          ],
+          "correctOrder": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "answer": "Monday → Tuesday → Wednesday → Thursday → Friday",
+          "explanation": "星期一到星期五依次为 Monday, Tuesday, Wednesday, Thursday, Friday。"
+        },
+        {
+          "id": "english-g4s2-u5-l1-q2",
+          "type": "single_choice",
+          "prompt": "I usually go swimming _____ Saturday afternoon.",
+          "speakText": "I usually go swimming blank Saturday afternoon.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "of"
+          ],
+          "answer": "on",
+          "explanation": "具体到星期几（或某天的早中晚），介词固定用 on。"
+        },
+        {
+          "id": "english-g4s2-u5-l1-q3",
+          "type": "single_choice",
+          "prompt": "下面哪个频率副词表示的频率最高？",
+          "speakText": "Which adverb means the highest frequency?",
+          "options": [
+            "often",
+            "usually",
+            "always",
+            "sometimes"
+          ],
+          "answer": "always",
+          "explanation": "always 表示“总是（100%）”，频率高于 usually 和 often。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "星期前用哪个介词？",
+          "back": "on（on Monday, on Sunday morning）"
+        },
+        {
+          "front": "频率大小顺序",
+          "back": "always（总是）> usually（通常）> often（经常）"
+        }
+      ],
+      "parentPrompt": "和孩子制作一张英文周计划表，每天放学后选一个频率副词说一句自己的安排。"
+    },
+    {
+      "id": "english-g4s2-u6-l1",
+      "unitId": "english-g4s2-u6",
+      "title": "Festivals Around the World",
+      "durationMin": 10,
+      "summary": "了解中外重要节日、对应月份与美食习俗，能写简短的节日介绍或明信片。",
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "中国的春节（Spring Festival）通常在哪两个月份里？",
+        "visualKey": "en-food-weather",
+        "emoji": "🏮",
+        "options": [
+          "January or February",
+          "July or August",
+          "November or December"
+        ],
+        "hint": "农历正月初一通常落在公历的一月或二月！",
+        "answerReveal": "in January or February！月份前面用介词 in。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "节日与月份介词",
+          "content": "月份前用 in：in May, in September, in October。节日如 Mid-Autumn Festival, Dragon Boat Festival。",
+          "tip": "所有月份词和节日名称首字母都要大写。"
+        },
+        {
+          "title": "描述节日活动与美食",
+          "content": "Spring Festival—dumplings；Dragon Boat Festival—rice dumplings (zongzi)；Mid-Autumn Festival—mooncakes。",
+          "tip": "用 We eat ... and we ... 就能写出漂亮的节日短文。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Favorite Festival",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "The Mid-Autumn Festival is in September or October.",
+              "translation": "中秋节在九月或十月。"
+            },
+            {
+              "text": "At this festival, families get together for dinner.",
+              "translation": "在这个节日里，家人们聚在一起吃晚餐。"
+            },
+            {
+              "text": "We eat sweet mooncakes and look at the bright full moon.",
+              "translation": "我们吃甜甜的月饼，赏明亮的满月。"
+            },
+            {
+              "text": "Children also like carrying colorful lanterns at night!",
+              "translation": "孩子们还喜欢在晚上提着五彩缤纷的灯笼！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s2-u6-l1-q1",
+          "type": "match_pairs",
+          "prompt": "把中外传统节日和它的代表美食连起来：",
+          "speakText": "Match each festival with its traditional food.",
+          "pairs": [
+            {
+              "left": "Spring Festival",
+              "right": "dumplings"
+            },
+            {
+              "left": "Mid-Autumn Festival",
+              "right": "mooncakes"
+            },
+            {
+              "left": "Dragon Boat Festival",
+              "right": "zongzi"
+            }
+          ],
+          "answer": "Spring-dumplings / Mid-Autumn-mooncakes / Dragon Boat-zongzi",
+          "explanation": "每个传统节日都有最具代表性的节令美食。"
+        },
+        {
+          "id": "english-g4s2-u6-l1-q2",
+          "type": "single_choice",
+          "prompt": "Christmas is _____ December.",
+          "speakText": "Christmas is blank December.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "to"
+          ],
+          "answer": "in",
+          "explanation": "表示在某个月份里，用介词 in（in December）。"
+        },
+        {
+          "id": "english-g4s2-u6-l1-q3",
+          "type": "true_false",
+          "prompt": "月份和节日名称在英语中首字母都要大写。",
+          "speakText": "True or false: Months and festival names are capitalized in English.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "对",
+          "explanation": "月份和节日属于专有名词，首字母必须大写。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "in + 月份 vs on + 星期",
+          "back": "in September（在九月）；on Monday（在星期一）"
+        },
+        {
+          "front": "三大传统节日美食",
+          "back": "春节 dumplings / 端午 zongzi / 中秋 mooncakes"
+        }
+      ],
+      "parentPrompt": "让孩子选一个最喜欢的节日，用 3 句简单英语介绍它的时间、活动和美食。"
     }
   ]
 }

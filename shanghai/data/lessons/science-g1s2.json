@@ -308,6 +308,224 @@
         }
       ],
       "parentPrompt": "餐桌上摸一摸勺子、碗、筷子和餐巾纸，猜猜它们分别是什么材料做的！"
+    },
+    {
+      "id": "science-g1s2-u4-l1",
+      "unitId": "science-g1s2-u4",
+      "title": "常见天气与穿衣出行",
+      "durationMin": 7,
+      "summary": "识别晴、阴、雨、雪、风等常见天气现象与符号，学会根据天气安排穿衣和出行。",
+      "visualKey": "sci-air-wind",
+      "preview": {
+        "question": "天气预报说今天有雨（🌧️），出门应该带上什么？",
+        "visualKey": "sci-air-wind",
+        "emoji": "☔",
+        "options": [
+          "雨伞或雨衣",
+          "太阳镜",
+          "游泳圈"
+        ],
+        "hint": "雨天要挡雨、注意路滑。",
+        "answerReveal": "带上雨伞或雨衣，穿防滑的鞋子出门！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "认识常见天气符号",
+          "content": "☀️ 晴天阳光强，☁️ 阴天云层厚，🌧️ 雨天会下雨，❄️ 雪天冷飕飕，💨 大风要注意。",
+          "tip": "每天早上看看窗外，猜猜今天是什么天气。"
+        },
+        {
+          "title": "天气影响我们的生活",
+          "content": "晴天适合晒被子和郊游，雨天要带伞，冬天要穿厚羽绒服保暖。",
+          "tip": "听一听天气预报，穿对衣服不容易感冒。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s2-u4-l1-q1",
+          "type": "match_pairs",
+          "prompt": "把天气和最合适的物品连起来：",
+          "speakText": "把天气和最合适的物品连起来。",
+          "pairs": [
+            {
+              "left": "大晴天",
+              "right": "遮阳帽",
+              "emoji": "🧢"
+            },
+            {
+              "left": "下雨天",
+              "right": "小雨伞",
+              "emoji": "☂️"
+            },
+            {
+              "left": "下雪天",
+              "right": "厚手套",
+              "emoji": "🧤"
+            },
+            {
+              "left": "刮大风",
+              "right": "挡风外套",
+              "emoji": "🧥"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "不同天气要选择不同的衣物和用品。"
+        },
+        {
+          "id": "science-g1s2-u4-l1-q2",
+          "type": "single_choice",
+          "prompt": "下面哪种天气最适合在公园放风筝？",
+          "speakText": "下面哪种天气最适合在公园放风筝？",
+          "options": [
+            "晴天有微风",
+            "下大雨打雷",
+            "下大暴雪",
+            "浓雾看不清"
+          ],
+          "answer": "晴天有微风",
+          "explanation": "风筝需要风力托起来，晴天微风最安全也最合适。"
+        },
+        {
+          "id": "science-g1s2-u4-l1-q3",
+          "type": "true_false",
+          "prompt": "刮风时，树叶会摇晃、旗帜会飘动。",
+          "speakText": "判断对错：刮风时树叶会摇晃，旗帜会飘动。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "虽然看不见风，但可以从摇晃的树叶、飘动的国旗感受到风。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "观察天气小方法",
+          "back": "看天空（云/太阳）、看树叶（风）、感受冷暖。",
+          "emoji": "🌤️"
+        },
+        {
+          "front": "出行小管家",
+          "back": "先看天气预报，再决定穿什么衣服、带不带伞。",
+          "emoji": "🎒"
+        }
+      ],
+      "parentPrompt": "今天一起看一眼天气预报，请孩子当“小小穿衣顾问”，决定明天上学穿什么衣服。"
+    },
+    {
+      "id": "science-g1s2-u5-l1",
+      "unitId": "science-g1s2-u5",
+      "title": "推和拉与实用小工具",
+      "durationMin": 7,
+      "summary": "知道推和拉的力能让物体动起来，认识剪刀、直尺等生活实用小工具。",
+      "visualKey": "sci-materials",
+      "preview": {
+        "question": "把家里的抽屉打开，我们用的是“推”还是“拉”？",
+        "visualKey": "sci-materials",
+        "emoji": "🗄️",
+        "options": [
+          "拉（Pull）",
+          "推（Push）",
+          "吹气"
+        ],
+        "hint": "把手往自己身体这边移动，就是拉。",
+        "answerReveal": "打开抽屉是“拉”，关上抽屉是“推”！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "推力和拉力",
+          "content": "远离自己是“推”，靠近自己是“拉”。推和拉都能让物体动起来或改变方向。",
+          "tip": "推购物车是推，放风筝拉线是拉。"
+        },
+        {
+          "title": "好用的小工具",
+          "content": "剪刀可以剪纸，直尺可以量长度画直线，使用剪刀时要注意安全，尖头不朝向别人。",
+          "tip": "选对工具，做事又快又整齐。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s2-u5-l1-q1",
+          "type": "classify_bins",
+          "prompt": "把下面的动作分成“推”和“拉”：",
+          "speakText": "把下面的动作分成推和拉。",
+          "bins": [
+            {
+              "id": "push",
+              "label": "推（远离自己）",
+              "emoji": "👉"
+            },
+            {
+              "id": "pull",
+              "label": "拉（靠近自己）",
+              "emoji": "👈"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "推开秋千",
+              "emoji": "🛝",
+              "binId": "push"
+            },
+            {
+              "text": "拉开窗帘",
+              "emoji": "🪟",
+              "binId": "pull"
+            },
+            {
+              "text": "关上抽屉",
+              "emoji": "🗄️",
+              "binId": "push"
+            },
+            {
+              "text": "拉着行李箱",
+              "emoji": "🧳",
+              "binId": "pull"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "用力使物体离开自己叫推，使物体靠近自己叫拉。"
+        },
+        {
+          "id": "science-g1s2-u5-l1-q2",
+          "type": "single_choice",
+          "prompt": "想把一张彩色纸整齐地剪成一个圆，应该选什么工具？",
+          "speakText": "想把彩色纸剪成一个圆，应该选什么工具？",
+          "options": [
+            "剪刀",
+            "直尺",
+            "橡皮",
+            "铅笔"
+          ],
+          "answer": "剪刀",
+          "explanation": "剪刀是用来剪纸和布料的工具，使用时注意安全。"
+        },
+        {
+          "id": "science-g1s2-u5-l1-q3",
+          "type": "true_false",
+          "prompt": "把剪刀递给同学时，应该把剪刀尖朝向自己，把柄递给同学。",
+          "speakText": "判断对错：把剪刀递给同学时，要把剪刀柄递给对方。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "把安全的剪刀柄递给别人，防止划伤，是好习惯。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "推 vs 拉",
+          "back": "推让物体离我远去，拉让物体向我靠近。",
+          "emoji": "💪"
+        },
+        {
+          "front": "安全用剪刀",
+          "back": "坐稳再剪，不拿剪刀追跑，递剪刀递手柄。",
+          "emoji": "✂️"
+        }
+      ],
+      "parentPrompt": "在家里走一圈，和孩子一起找 2 个需要“推”的动作和 2 个需要“拉”的动作。"
     }
   ]
 }

@@ -49,7 +49,12 @@
           "type": "single_choice",
           "prompt": "Yesterday I ______ to the insect museum and saw a giant butterfly.",
           "speakText": "Yesterday I blank to the insect museum and saw a giant butterfly.",
-          "options": ["go", "goes", "went", "going"],
+          "options": [
+            "go",
+            "goes",
+            "went",
+            "going"
+          ],
           "answer": "went",
           "explanation": "Yesterday 表示过去时间，动词 go 的过去式是不规则变化 went。"
         },
@@ -67,10 +72,26 @@
           "prompt": "把下面的动词原形和它正确的过去式配成一对：",
           "speakText": "Match the verbs with their past tense forms.",
           "pairs": [
-            { "left": "go", "right": "went", "emoji": "🚶" },
-            { "left": "see", "right": "saw", "emoji": "👀" },
-            { "left": "buy", "right": "bought", "emoji": "🛍️" },
-            { "left": "have", "right": "had", "emoji": "🎉" }
+            {
+              "left": "go",
+              "right": "went",
+              "emoji": "🚶"
+            },
+            {
+              "left": "see",
+              "right": "saw",
+              "emoji": "👀"
+            },
+            {
+              "left": "buy",
+              "right": "bought",
+              "emoji": "🛍️"
+            },
+            {
+              "left": "have",
+              "right": "had",
+              "emoji": "🎉"
+            }
           ],
           "answer": "matched",
           "explanation": "go-went、see-saw、buy-bought、have-had 都是五年级高频不规则过去式。"
@@ -81,7 +102,11 @@
         "question": "想说“我昨天去了博物馆”，动词 go 要变成什么？",
         "visualKey": "en-animals",
         "emoji": "🏛️",
-        "options": ["goed", "went", "goes"],
+        "options": [
+          "goed",
+          "went",
+          "goes"
+        ],
         "hint": "go 的过去式是“变形金刚”，不能直接加 -ed 哦！",
         "answerReveal": "go 的过去式是 went：I went to the museum yesterday."
       },
@@ -143,7 +168,12 @@
           "type": "single_choice",
           "prompt": "Look at the plan! We ______ going to visit Suzhou this Sunday.",
           "speakText": "We blank going to visit Suzhou this Sunday.",
-          "options": ["am", "is", "are", "be"],
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
           "answer": "are",
           "explanation": "主语 We 是复数第一人称，搭配的 be 动词是 are。"
         },
@@ -152,7 +182,10 @@
           "type": "true_false",
           "prompt": "“She is going to reads books tomorrow.” 这个英语句子完全正确。",
           "speakText": "True or false: She is going to reads books tomorrow is correct.",
-          "options": ["正确", "错误"],
+          "options": [
+            "正确",
+            "错误"
+          ],
           "answer": "错误",
           "explanation": "be going to 后面必须接动词原形，应该把 reads 改为 read。"
         },
@@ -161,8 +194,18 @@
           "type": "order_sequence",
           "prompt": "把单词排成正确的将来时句子“我打算明天踢足球”：",
           "speakText": "Put the words in order: I am going to play football tomorrow.",
-          "items": ["tomorrow.", "play football", "going to", "I am"],
-          "correctOrder": ["I am", "going to", "play football", "tomorrow."],
+          "items": [
+            "tomorrow.",
+            "play football",
+            "going to",
+            "I am"
+          ],
+          "correctOrder": [
+            "I am",
+            "going to",
+            "play football",
+            "tomorrow."
+          ],
           "answer": "ordered",
           "explanation": "将来时计划语序：主语 + be going to + 动词短语 + 将来时间。"
         }
@@ -172,7 +215,11 @@
         "question": "明天就要去游乐园了，怎么用英语说“我打算早起”？",
         "visualKey": "en-food-weather",
         "emoji": "✈️",
-        "options": ["I went to get up early.", "I am going to get up early.", "I getting up early."],
+        "options": [
+          "I went to get up early.",
+          "I am going to get up early.",
+          "I getting up early."
+        ],
         "hint": "表示“打算、计划”，用 be going to！",
         "answerReveal": "I am going to get up early. 正确表达了明天的计划。"
       },
@@ -234,7 +281,12 @@
           "type": "single_choice",
           "prompt": "— What does this sign mean? — It ______ we mustn't litter here.",
           "speakText": "What does this sign mean? It blank we mustn't litter here.",
-          "options": ["mean", "means", "meaning", "meant"],
+          "options": [
+            "mean",
+            "means",
+            "meaning",
+            "meant"
+          ],
           "answer": "means",
           "explanation": "主语 It 是第三人称单数，一般现在时动词 mean 要加 -s，变成 means。"
         },
@@ -243,7 +295,12 @@
           "type": "single_choice",
           "prompt": "In the library, we ______ keep quiet.",
           "speakText": "In the library, we blank keep quiet.",
-          "options": ["mustn't", "must", "can't", "shouldn't"],
+          "options": [
+            "mustn't",
+            "must",
+            "can't",
+            "shouldn't"
+          ],
           "answer": "must",
           "explanation": "在图书馆里“必须”保持安静，所以选 must。"
         },
@@ -253,10 +310,26 @@
           "prompt": "把下面的英文公共标志和对应的中文意思连成一对：",
           "speakText": "Match the public signs with their Chinese meanings.",
           "pairs": [
-            { "left": "No littering", "right": "禁止乱扔垃圾", "emoji": "🗑️" },
-            { "left": "Keep quiet", "right": "保持安静", "emoji": "🤫" },
-            { "left": "No swimming", "right": "禁止游泳", "emoji": "🏊" },
-            { "left": "Keep off the grass", "right": "请勿践踏草坪", "emoji": "🌿" }
+            {
+              "left": "No littering",
+              "right": "禁止乱扔垃圾",
+              "emoji": "🗑️"
+            },
+            {
+              "left": "Keep quiet",
+              "right": "保持安静",
+              "emoji": "🤫"
+            },
+            {
+              "left": "No swimming",
+              "right": "禁止游泳",
+              "emoji": "🏊"
+            },
+            {
+              "left": "Keep off the grass",
+              "right": "请勿践踏草坪",
+              "emoji": "🌿"
+            }
           ],
           "answer": "matched",
           "explanation": "No + 动词-ing 表示“禁止做某事”，Keep 表示“保持/远离”。"
@@ -267,7 +340,11 @@
         "question": "在地铁车厢里看到“禁止饮食”标志，英文通常写什么？",
         "visualKey": "en-family-school",
         "emoji": "🚸",
-        "options": ["No eating or drinking", "Keep playing", "Turn left"],
+        "options": [
+          "No eating or drinking",
+          "Keep playing",
+          "Turn left"
+        ],
         "hint": "禁止做某事用 “No + 动词-ing”！",
         "answerReveal": "No eating or drinking 就是“禁止饮食”。"
       },
@@ -284,6 +361,355 @@
         }
       ],
       "parentPrompt": "坐地铁或逛商场时，找 2 个双语标志牌，考考孩子能不能用英文说出它的含义！"
+    },
+    {
+      "id": "english-g5s2-u1-l1",
+      "unitId": "english-g5s2-u1",
+      "title": "Tidy Up & Possessive Pronouns",
+      "durationMin": 11,
+      "summary": "掌握名词性物主代词 mine, yours, theirs，学会用 Put ... in/on ... 整理物品。",
+      "visualKey": "en-family-school",
+      "knowledgePoints": [
+        {
+          "title": "名词性物主代词怎么用",
+          "content": "mine（我的）、yours（你的）、theirs（他们的）后面不再加名词，相当于“形容词性物主代词 + 名词”。",
+          "tip": "my cap = mine；your bag = yours。"
+        },
+        {
+          "title": "整理房间常用指令",
+          "content": "Put the books on the shelf. / Put the toys in the box. 把物品放回正确位置。",
+          "tip": "in 表示在……里面，on 表示在……表面上。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Let's Tidy Up the Room!",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look at the living room! There is a blue cap on the sofa. Is it yours?",
+              "translation": "看看客厅！沙发上有一顶蓝色的帽子。它是你的吗？"
+            },
+            {
+              "text": "No, it isn't mine. It's my brother's. Please put it in his bedroom.",
+              "translation": "不，它不是我的。是我弟弟的。请把它放进他的卧室。"
+            },
+            {
+              "text": "Let's put all the magazines on the table. Now the room is clean and tidy!",
+              "translation": "我们把所有杂志放到桌子上吧。现在房间又干净又整洁！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s2-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "— Whose umbrella is this? — It's not my umbrella. It's ______.",
+          "speakText": "Whose umbrella is this? It is not my umbrella. It is blank.",
+          "options": [
+            "your",
+            "yours",
+            "you",
+            "my"
+          ],
+          "answer": "yours",
+          "explanation": "空格后面没有名词，需要用名词性物主代词 yours（相当于 your umbrella）。"
+        },
+        {
+          "id": "en-g5s2-u1-l1-q2",
+          "type": "single_choice",
+          "prompt": "Please put the apples ______ the basket.",
+          "speakText": "Please put the apples blank the basket.",
+          "options": [
+            "in",
+            "at",
+            "with",
+            "of"
+          ],
+          "answer": "in",
+          "explanation": "把苹果放进篮子里面，用介词 in。"
+        },
+        {
+          "id": "en-g5s2-u1-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把左右两边意思相同的表达连成一对：",
+          "speakText": "Match the equivalent possessive expressions.",
+          "pairs": [
+            {
+              "left": "my book",
+              "right": "mine",
+              "emoji": "📘"
+            },
+            {
+              "left": "your cap",
+              "right": "yours",
+              "emoji": "🧢"
+            },
+            {
+              "left": "their toys",
+              "right": "theirs",
+              "emoji": "🧸"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "记住“有名则形，无名则名”——后面有名词用 my/your/their，没有名词用 mine/yours/theirs。"
+        }
+      ],
+      "preview": {
+        "question": "“这支笔是我的”更简洁的英文表达是？",
+        "visualKey": "en-family-school",
+        "emoji": "✏️",
+        "options": [
+          "This pen is mine.",
+          "This pen is my."
+        ],
+        "hint": "句尾后面没有名词 pen 了哦！",
+        "answerReveal": "后面无名词时要用 mine：This pen is mine."
+      },
+      "flashcards": [
+        {
+          "front": "物主代词黄金口诀",
+          "back": "有名则形（my book），无名则名（mine）。",
+          "emoji": "🎒"
+        },
+        {
+          "front": "tidy up",
+          "back": "整理、收拾干净，如 Let's tidy up the desk.",
+          "emoji": "🧹"
+        }
+      ],
+      "parentPrompt": "收拾书桌时指着东西用英文问：“Whose ... is this? Is it yours or mine?”"
+    },
+    {
+      "id": "english-g5s2-u2-l1",
+      "unitId": "english-g5s2-u2",
+      "title": "Healthy Food & Yesterday's Diet",
+      "durationMin": 11,
+      "summary": "认识健康饮食金字塔词汇，初识一般过去时并用 What did you have...? 谈论昨日饮食。",
+      "visualKey": "en-food-weather",
+      "knowledgePoints": [
+        {
+          "title": "均衡饮食金字塔",
+          "content": "多吃蔬菜水果和谷物（vegetables, fruit, rice），适量鱼蛋奶（fish, eggs, milk），少吃油腻甜食。",
+          "tip": "Eat a lot of vegetables and a little sweet food."
+        },
+        {
+          "title": "一般过去时初识",
+          "content": "询问昨天吃了什么用 What did you have for breakfast? 回答用过去式 I had ...",
+          "tip": "助动词 did 出现后，问句里的动词变回原形 have。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Healthy Breakfast",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Yesterday morning, I had two eggs, some milk and a piece of bread for breakfast.",
+              "translation": "昨天早上，我早饭吃了两个鸡蛋、一些牛奶和一片面包。"
+            },
+            {
+              "text": "At school, I had rice, fish and green vegetables for lunch.",
+              "translation": "在学校，我午饭吃了米饭、鱼和绿色蔬菜。"
+            },
+            {
+              "text": "A healthy diet gives us energy to study and play happily!",
+              "translation": "健康的饮食给我们满满能量去快乐地学习和玩耍！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s2-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "— What ______ you have for breakfast yesterday? — I had noodles and an egg.",
+          "speakText": "What blank you have for breakfast yesterday? I had noodles and an egg.",
+          "options": [
+            "do",
+            "did",
+            "does",
+            "are"
+          ],
+          "answer": "did",
+          "explanation": "yesterday 表示过去时间，助动词用过去式 did。"
+        },
+        {
+          "id": "en-g5s2-u2-l1-q2",
+          "type": "single_choice",
+          "prompt": "To stay healthy, we should eat a lot of ______ every day.",
+          "speakText": "To stay healthy, we should eat a lot of blank every day.",
+          "options": [
+            "sweets",
+            "cola",
+            "vegetables",
+            "ice cream"
+          ],
+          "answer": "vegetables",
+          "explanation": "多吃蔬菜（vegetables）有利于健康，甜食和汽水应该少吃少喝。"
+        },
+        {
+          "id": "en-g5s2-u2-l1-q3",
+          "type": "true_false",
+          "prompt": "I had some milk yesterday. 句中的 had 是 have 的过去式。",
+          "speakText": "In I had some milk yesterday, had is the past tense of have.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "have / has 的一般过去式都是 had。"
+        }
+      ],
+      "preview": {
+        "question": "下面哪一份早餐搭配最健康均衡？",
+        "visualKey": "en-food-weather",
+        "emoji": "🥗",
+        "options": [
+          "milk, eggs and fruit",
+          "three cakes and cola"
+        ],
+        "hint": "找有蛋白质、维生素、低糖的搭配！",
+        "answerReveal": "牛奶、鸡蛋和水果既营养又均衡。"
+      },
+      "flashcards": [
+        {
+          "front": "have → had",
+          "back": "一般现在时用 have/has；一般过去时用 had。",
+          "emoji": "🍽️"
+        },
+        {
+          "front": "a lot of vs a little",
+          "back": "a lot of 许多；a little 一点点（修饰不可数名词）。",
+          "emoji": "⚖️"
+        }
+      ],
+      "parentPrompt": "晚饭时和孩子用英文聊聊今天的早饭和午饭：“What did you have for lunch today?”"
+    },
+    {
+      "id": "english-g5s2-u6-l1",
+      "unitId": "english-g5s2-u6",
+      "title": "Fables & Four Core Tenses Review",
+      "durationMin": 11,
+      "summary": "阅读经典寓言并评价人物特点，系统对比复习小学阶段四大核心时态。",
+      "visualKey": "en-animals",
+      "knowledgePoints": [
+        {
+          "title": "寓言阅读三步走",
+          "content": "找人物（who）、理情节（what happened）、悟道理（what can we learn）。",
+          "tip": "英文寓言末尾常有一句简短的 moral（寓意）。"
+        },
+        {
+          "title": "小学四大核心时态标志词",
+          "content": "一般现在时（every day）、现在进行时（now）、一般将来时（tomorrow）、一般过去时（yesterday）。",
+          "tip": "做题先圈时间标志词，时态一下就判断出来！"
+        }
+      ],
+      "passages": [
+        {
+          "title": "The Tortoise and the Hare",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "A fast hare laughed at a slow tortoise and wanted to have a race.",
+              "translation": "一只跑得快的兔子嘲笑走得慢的乌龟，并想和它赛跑。"
+            },
+            {
+              "text": "During the race, the hare took a nap under a tree, but the tortoise kept walking.",
+              "translation": "比赛中，兔子在树下打了个盹，但乌龟一直在不停地走。"
+            },
+            {
+              "text": "In the end, the tortoise won the race. Slow and steady wins the race!",
+              "translation": "最后，乌龟赢得了比赛。稳扎稳打才能赢得胜利！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-g5s2-u6-l1-q1",
+          "type": "single_choice",
+          "prompt": "Listen! The birds ______ in the garden now.",
+          "speakText": "Listen! The birds blank in the garden now.",
+          "options": [
+            "sing",
+            "sang",
+            "are singing",
+            "will sing"
+          ],
+          "answer": "are singing",
+          "explanation": "标志词 Listen! 和 now 提示动作正在发生，用现在进行时 are singing。"
+        },
+        {
+          "id": "en-g5s2-u6-l1-q2",
+          "type": "single_choice",
+          "prompt": "We ______ visit the Science Museum tomorrow.",
+          "speakText": "We blank visit the Science Museum tomorrow.",
+          "options": [
+            "will",
+            "did",
+            "are",
+            "was"
+          ],
+          "answer": "will",
+          "explanation": "tomorrow 表示将来，用一般将来时 will + 动词原形。"
+        },
+        {
+          "id": "en-g5s2-u6-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把时间标志词与对应的英语时态连线：",
+          "speakText": "Match the time markers with the correct English tenses.",
+          "pairs": [
+            {
+              "left": "every day",
+              "right": "一般现在时",
+              "emoji": "🔁"
+            },
+            {
+              "left": "now / Look!",
+              "right": "现在进行时",
+              "emoji": "👀"
+            },
+            {
+              "left": "yesterday",
+              "right": "一般过去时",
+              "emoji": "⏪"
+            },
+            {
+              "left": "tomorrow",
+              "right": "一般将来时",
+              "emoji": "⏩"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "抓住时间标志词，是分辨英语四大时态最快速的方法。"
+        }
+      ],
+      "preview": {
+        "question": "《龟兔赛跑》最后谁赢了？这告诉我们什么道理？",
+        "visualKey": "en-animals",
+        "emoji": "🐢",
+        "options": [
+          "乌龟赢了，稳扎稳打最重要",
+          "兔子赢了，聪明就能偷懒"
+        ],
+        "hint": "还记得那句著名的英文谚语吗？",
+        "answerReveal": "Slow and steady wins the race!（稳扎稳打赢比赛）"
+      },
+      "flashcards": [
+        {
+          "front": "四大时态速记",
+          "back": "现在(do/does) · 进行(be doing) · 过去(did) · 将来(will do)。",
+          "emoji": "⏱️"
+        },
+        {
+          "front": "寓言黄金句",
+          "back": "Slow and steady wins the race.",
+          "emoji": "🏅"
+        }
+      ],
+      "parentPrompt": "和孩子一起选一个喜欢的英文动词（如 read），轮流用四个时态各造一个短句吧！"
     }
   ]
 }

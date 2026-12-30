@@ -1,0 +1,188 @@
+{
+  "subject": "english",
+  "grade": 4,
+  "semester": 1,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g4s1-1",
+      "unitId": "english-g4s1-u2",
+      "title": "A Busy Day for Uncle Ben",
+      "level": "L4-A",
+      "lang": "en-US",
+      "summary": "Mia visits her uncle Ben, a brave firefighter, and learns why he sometimes feels tired and hungry after helping people.",
+      "paragraphs": [
+        {
+          "text": "Mia's uncle Ben is a brave firefighter. Every morning, he puts on his red uniform and checks the big fire truck.",
+          "translation": "米娅的本叔叔是一名勇敢的消防员。每天早上，他穿上红色制服，检查那辆大消防车。"
+        },
+        {
+          "text": "One afternoon, the bell rings! A small tree house is on fire in the park. Uncle Ben and his team rush there quickly.",
+          "translation": "一天下午，警铃响了！公园里一座小树屋着火了。本叔叔和他的团队迅速赶往那里。"
+        },
+        {
+          "text": "They work together and put out the fire safely. Everyone in the park claps their hands and says, \"Thank you!\"",
+          "translation": "他们齐心协力，安全地扑灭了大火。公园里的每个人都鼓起掌来说：“谢谢你们！”"
+        },
+        {
+          "text": "In the evening, Uncle Ben comes home. He is very tired, hungry, and thirsty. Mia brings him a warm bowl of noodles and a cup of water.",
+          "translation": "傍晚，本叔叔回到家。他又累又饿又渴。米娅给他端来一碗热面条和一杯水。"
+        },
+        {
+          "text": "Uncle Ben smiles happily. \"I am proud of my job!\" he says. Mia wants to help people too when she grows up.",
+          "translation": "本叔叔开心地笑了。“我为我的工作感到骄傲！”他说。米娅长大后也想帮助别人。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "firefighter",
+          "meaning": "消防员"
+        },
+        {
+          "word": "brave",
+          "meaning": "勇敢的"
+        },
+        {
+          "word": "thirsty",
+          "meaning": "口渴的"
+        },
+        {
+          "word": "proud",
+          "meaning": "自豪的、骄傲的"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g4s1-1-q1",
+          "type": "single_choice",
+          "prompt": "What does Mia's uncle Ben do?",
+          "speakText": "What does Mia's uncle Ben do?",
+          "options": [
+            "He is a doctor.",
+            "He is a firefighter.",
+            "He is a cook.",
+            "He is a teacher."
+          ],
+          "answer": "He is a firefighter.",
+          "explanation": "第一段第一句明确说：“Mia's uncle Ben is a brave firefighter.”"
+        },
+        {
+          "id": "en-story-g4s1-1-q2",
+          "type": "single_choice",
+          "prompt": "How does Uncle Ben feel when he comes home in the evening?",
+          "speakText": "How does Uncle Ben feel when he comes home in the evening?",
+          "options": [
+            "Sad and angry",
+            "Cold and afraid",
+            "Tired, hungry, and thirsty",
+            "Sleepy and bored"
+          ],
+          "answer": "Tired, hungry, and thirsty",
+          "explanation": "第四段写道：“He is very tired, hungry, and thirsty.”"
+        },
+        {
+          "id": "en-story-g4s1-1-q3",
+          "type": "true_false",
+          "prompt": "Mia brings her uncle a bowl of noodles and a cup of water.",
+          "speakText": "True or false: Mia brings her uncle a bowl of noodles and a cup of water.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": "True",
+          "explanation": "第四段最后一句说：“Mia brings him a warm bowl of noodles and a cup of water.”"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g4s1-2",
+      "unitId": "english-g4s1-u5",
+      "title": "A Sunny Trip to Green Farm",
+      "level": "L4-A",
+      "lang": "en-US",
+      "summary": "Class 4A visits Green Farm on a sunny Friday. They see friendly animals and remember to follow the farm rules.",
+      "paragraphs": [
+        {
+          "text": "On Friday morning, Class 4A goes to Green Farm by bus. The sky is blue and the grass is fresh and green.",
+          "translation": "星期五早上，四（1）班乘公共汽车去绿色农场。天空蔚蓝，草地新鲜翠绿。"
+        },
+        {
+          "text": "First, the farmer shows them a big sign. It says, \"Don't walk on the grass. Don't litter.\" All the students nod carefully.",
+          "translation": "首先，农场主给他们看了一块大牌子。上面写着：“不要踩踏草坪。不要乱扔垃圾。”所有学生都认真地点点头。"
+        },
+        {
+          "text": "Next, they visit the animal yard. They see fat pigs, white sheep, and busy hens. A little pony eats hay near the gate.",
+          "translation": "接着，他们参观了动物院子。他们看见了胖胖的小猪、白色的绵羊和忙碌的母鸡。一匹小矮马在大门附近吃干草。"
+        },
+        {
+          "text": "At noon, they have a picnic under a tall tree. Tom puts his apple peels and paper bags into the bin.",
+          "translation": "中午，他们在一棵大树下野餐。汤姆把苹果皮和纸袋放进了垃圾桶里。"
+        },
+        {
+          "text": "Before leaving, the farmer gives each child a sweet red apple. \"Great job, polite visitors!\" he says with a big smile.",
+          "translation": "离开前，农场主给每个孩子一个又甜又红的苹果。“做得好，有礼貌的小客人！”他笑着说。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "sign",
+          "meaning": "标志、指示牌"
+        },
+        {
+          "word": "litter",
+          "meaning": "乱扔垃圾"
+        },
+        {
+          "word": "hay",
+          "meaning": "干草"
+        },
+        {
+          "word": "polite",
+          "meaning": "有礼貌的"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g4s1-2-q1",
+          "type": "single_choice",
+          "prompt": "Which rule is on the big sign at Green Farm?",
+          "speakText": "Which rule is on the big sign at Green Farm?",
+          "options": [
+            "Don't talk loudly.",
+            "Don't walk on the grass.",
+            "Don't take photos.",
+            "Don't open the door."
+          ],
+          "answer": "Don't walk on the grass.",
+          "explanation": "第二段牌子上写着：“Don't walk on the grass. Don't litter.”"
+        },
+        {
+          "id": "en-story-g4s1-2-q2",
+          "type": "single_choice",
+          "prompt": "Where does Tom put his apple peels and paper bags?",
+          "speakText": "Where does Tom put his apple peels and paper bags?",
+          "options": [
+            "On the grass",
+            "Near the gate",
+            "Into the bin",
+            "Under the bus"
+          ],
+          "answer": "Into the bin",
+          "explanation": "第四段写道：“Tom puts his apple peels and paper bags into the bin.”"
+        },
+        {
+          "id": "en-story-g4s1-2-q3",
+          "type": "true_false",
+          "prompt": "Class 4A sees pigs, sheep, hens, and a little pony on the farm.",
+          "speakText": "True or false: Class 4A sees pigs, sheep, hens, and a little pony on the farm.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": "True",
+          "explanation": "第三段提到他们看到了 fat pigs, white sheep, busy hens 和 a little pony。"
+        }
+      ]
+    }
+  ]
+}

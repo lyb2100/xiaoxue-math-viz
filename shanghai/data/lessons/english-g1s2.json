@@ -373,6 +373,379 @@
         }
       ],
       "parentPrompt": "明天出门前一起看看窗外，让孩子用英语预报天气：It's sunny / cloudy / rainy!"
+    },
+    {
+      "id": "english-g1s2-u2-l1",
+      "unitId": "english-g1s2-u2",
+      "title": "Listen and Hear: Farm Animals",
+      "durationMin": 7,
+      "summary": "认识农场动物 sheep, hen, dog, cat，会用 What do you hear? I hear ... 进行对话。",
+      "visualKey": "en-animals",
+      "preview": {
+        "question": "听到 “Woof, woof!”，应该说 I hear a ...?",
+        "visualKey": "en-animals",
+        "emoji": "🐶",
+        "options": [
+          "dog",
+          "cat",
+          "sheep"
+        ],
+        "hint": "汪汪叫的是哪只小动物？",
+        "answerReveal": "I hear a dog!（我听见一只小狗在叫！）"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四个农场动物词",
+          "content": "sheep（绵羊）, hen（母鸡）, dog（狗）, cat（猫）。",
+          "tip": "模仿叫声：Baa（羊）, Cluck（鸡）, Woof（狗）, Meow（猫）。"
+        },
+        {
+          "title": "听声音说句子",
+          "content": "问：What do you hear?（你听见了什么？） 答：I hear a ...",
+          "tip": "hear 的意思是“听见”。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "On the Farm",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "What do you hear?",
+              "note": "你听见了什么？"
+            },
+            {
+              "text": "I hear a sheep. Baa, baa!",
+              "note": "我听见一只绵羊。咩，咩！"
+            },
+            {
+              "text": "I hear a hen. Cluck, cluck!",
+              "note": "我听见一只母鸡。咯咯！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s2-u2-l1-q1",
+          "type": "match_pairs",
+          "prompt": "把农场动物和它的英文名字连起来：",
+          "speakText": "Match the farm animals.",
+          "pairs": [
+            {
+              "left": "sheep",
+              "right": "绵羊",
+              "emoji": "🐑"
+            },
+            {
+              "left": "hen",
+              "right": "母鸡",
+              "emoji": "🐔"
+            },
+            {
+              "left": "dog",
+              "right": "小狗",
+              "emoji": "🐶"
+            },
+            {
+              "left": "cat",
+              "right": "小猫",
+              "emoji": "🐱"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "sheep 绵羊，hen 母鸡，dog 狗，cat 猫。"
+        },
+        {
+          "id": "english-g1s2-u2-l1-q2",
+          "type": "listen_choice",
+          "prompt": "听一听，选出你听到的动物：",
+          "speakText": "sheep",
+          "options": [
+            "sheep",
+            "hen",
+            "dog",
+            "cat"
+          ],
+          "answer": "sheep",
+          "explanation": "“sheep” 的意思是绵羊。"
+        },
+        {
+          "id": "english-g1s2-u2-l1-q3",
+          "type": "single_choice",
+          "prompt": "“你听见了什么？”用英文怎么问？",
+          "speakText": "Which sentence means 你听见了什么?",
+          "options": [
+            "What do you hear?",
+            "What do you see?",
+            "What can you do?",
+            "Who is she?"
+          ],
+          "answer": "What do you hear?",
+          "explanation": "hear 是“听见”，see 是“看见”。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What do you hear?",
+          "back": "你听见了什么？",
+          "emoji": "👂"
+        },
+        {
+          "front": "I hear a ...",
+          "back": "我听见一只……（如 I hear a cat.）",
+          "emoji": "🐾"
+        }
+      ],
+      "parentPrompt": "家长学一声动物叫，让孩子闭眼猜并回答 I hear a ...!"
+    },
+    {
+      "id": "english-g1s2-u3-l1",
+      "unitId": "english-g1s2-u3",
+      "title": "Taste and Smell: Food Words",
+      "durationMin": 7,
+      "summary": "学习食物词汇 rice, soup, egg, noodles，练习 Smell/Taste the ... 与 It's nice. / Yummy.",
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "想请别人“闻一闻这碗汤”，应该说哪个动作词？",
+        "visualKey": "en-food-weather",
+        "emoji": "🥣",
+        "options": [
+          "Smell",
+          "Taste",
+          "Hear"
+        ],
+        "hint": "用鼻子闻是 smell，用嘴巴尝是 taste。",
+        "answerReveal": "Smell the soup.（闻一闻这碗汤。）"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四个常见食物词",
+          "content": "rice（米饭）, soup（汤）, egg（鸡蛋）, noodles（面条）。",
+          "tip": "noodles 通常用复数形式（结尾有 s）。"
+        },
+        {
+          "title": "感官指令与赞美",
+          "content": "Smell the ...（闻一闻），Taste the ...（尝一尝），回答 It's nice. / Yummy!",
+          "tip": "Yummy 就是“真好吃！”"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Dinner Time",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Smell the soup, please.",
+              "note": "请闻一闻汤。"
+            },
+            {
+              "text": "It's nice!",
+              "note": "好香呀！"
+            },
+            {
+              "text": "Taste the noodles. Yummy!",
+              "note": "尝一尝面条。真好吃！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s2-u3-l1-q1",
+          "type": "match_pairs",
+          "prompt": "把食物英文和中文意思连起来：",
+          "speakText": "Match the food words.",
+          "pairs": [
+            {
+              "left": "rice",
+              "right": "米饭",
+              "emoji": "🍚"
+            },
+            {
+              "left": "soup",
+              "right": "汤",
+              "emoji": "🥣"
+            },
+            {
+              "left": "egg",
+              "right": "鸡蛋",
+              "emoji": "🥚"
+            },
+            {
+              "left": "noodles",
+              "right": "面条",
+              "emoji": "🍜"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "rice 米饭，soup 汤，egg 鸡蛋，noodles 面条。"
+        },
+        {
+          "id": "english-g1s2-u3-l1-q2",
+          "type": "single_choice",
+          "prompt": "“尝一尝鸡蛋”用英文怎么说？",
+          "speakText": "Which sentence means 尝一尝鸡蛋?",
+          "options": [
+            "Taste the egg.",
+            "Smell the egg.",
+            "Touch the egg.",
+            "See the egg."
+          ],
+          "answer": "Taste the egg.",
+          "explanation": "taste 是“品尝”，smell 是“闻”。"
+        },
+        {
+          "id": "english-g1s2-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "“Yummy!” 的意思是“真好吃！”",
+          "speakText": "True or false: Yummy means 真好吃.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "Yummy 用来夸食物很美味。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Smell vs Taste",
+          "back": "Smell 用鼻子闻，Taste 用嘴巴尝。",
+          "emoji": "👃"
+        },
+        {
+          "front": "It's nice. / Yummy!",
+          "back": "真香！/ 真好吃！",
+          "emoji": "😋"
+        }
+      ],
+      "parentPrompt": "吃饭前请孩子闻一闻桌上的饭菜，用英文说 Smell the soup. It's nice!"
+    },
+    {
+      "id": "english-g1s2-u5-l1",
+      "unitId": "english-g1s2-u5",
+      "title": "Food & Drinks: What do you like?",
+      "durationMin": 7,
+      "summary": "学习饮品词汇 cola, juice, milk, water，会用 What do you like? I like ... 与 Drink some ...",
+      "visualKey": "en-food-weather",
+      "preview": {
+        "question": "口渴想喝“牛奶”，英文单词是哪一个？",
+        "visualKey": "en-food-weather",
+        "emoji": "🥛",
+        "options": [
+          "milk",
+          "water",
+          "juice"
+        ],
+        "hint": "白色的营养饮品是 milk。",
+        "answerReveal": "milk（牛奶）！I like milk."
+      },
+      "knowledgePoints": [
+        {
+          "title": "四个饮品单词",
+          "content": "cola（可乐）, juice（果汁）, milk（牛奶）, water（水）。",
+          "tip": "多喝 water 和 milk，身体更健康！"
+        },
+        {
+          "title": "表达喜好和邀请",
+          "content": "问：What do you like? 答：I like ... 邀请喝水说 Drink some water.",
+          "tip": "like 后面可以直接加饮品单词。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "At the Cafe",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "What do you like?",
+              "note": "你喜欢喝什么？"
+            },
+            {
+              "text": "I like juice and milk.",
+              "note": "我喜欢果汁和牛奶。"
+            },
+            {
+              "text": "Drink some water, please.",
+              "note": "请喝点水吧。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s2-u5-l1-q1",
+          "type": "match_pairs",
+          "prompt": "把饮品英文和中文连起来：",
+          "speakText": "Match the drink words.",
+          "pairs": [
+            {
+              "left": "water",
+              "right": "水",
+              "emoji": "💧"
+            },
+            {
+              "left": "milk",
+              "right": "牛奶",
+              "emoji": "🥛"
+            },
+            {
+              "left": "juice",
+              "right": "果汁",
+              "emoji": "🧃"
+            },
+            {
+              "left": "cola",
+              "right": "可乐",
+              "emoji": "🥤"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "water 水，milk 牛奶，juice 果汁，cola 可乐。"
+        },
+        {
+          "id": "english-g1s2-u5-l1-q2",
+          "type": "listen_choice",
+          "prompt": "听一听，选出你听到的饮品单词：",
+          "speakText": "juice",
+          "options": [
+            "water",
+            "milk",
+            "juice",
+            "cola"
+          ],
+          "answer": "juice",
+          "explanation": "“juice” 的意思是果汁。"
+        },
+        {
+          "id": "english-g1s2-u5-l1-q3",
+          "type": "single_choice",
+          "prompt": "想回答“我喜欢水。”，应该说：",
+          "speakText": "Which sentence means 我喜欢水?",
+          "options": [
+            "I like water.",
+            "I hear water.",
+            "Smell the water.",
+            "I can water."
+          ],
+          "answer": "I like water.",
+          "explanation": "I like ... 用来表达自己喜欢什么。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What do you like?",
+          "back": "你喜欢什么？答：I like ...",
+          "emoji": "❤️"
+        },
+        {
+          "front": "Drink some water.",
+          "back": "喝点水吧！（关心家人健康）",
+          "emoji": "💧"
+        }
+      ],
+      "parentPrompt": "倒水或拿牛奶时，和孩子用 What do you like? / Drink some ..., please. 对话一次。"
     }
   ]
 }

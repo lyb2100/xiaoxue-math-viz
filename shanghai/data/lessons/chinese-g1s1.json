@@ -381,6 +381,619 @@
         }
       ],
       "parentPrompt": "晚饭后玩个反义词接龙：家长说“高”，孩子接“矮”，看能接几轮！"
+    },
+    {
+      "id": "chinese-g1s1-u3-l1",
+      "unitId": "chinese-g1s1-u3",
+      "title": "复韵母与前后鼻韵母",
+      "durationMin": 8,
+      "summary": "掌握复韵母标调口诀，分清前鼻韵母 an/en/in 和后鼻韵母 ang/eng/ing，积累整体认读音节。",
+      "visualKey": "cn-generic",
+      "preview": {
+        "question": "给复韵母 ai 标声调，小帽子应该戴在谁头上？",
+        "visualKey": "cn-generic",
+        "emoji": "🎩",
+        "options": [
+          "戴在 a 上",
+          "戴在 i 上",
+          "两个都戴"
+        ],
+        "hint": "标调口诀：有 a 不放过。",
+        "answerReveal": "有 a 就标在 a 上，比如 āi、ái、ǎi、ài！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "标调小口诀",
+          "content": "有 a 不放过，没 a 找 o e，i u 并列标在后。",
+          "tip": "记住这三句话，复韵母声调不会标错。"
+        },
+        {
+          "title": "分清前后鼻韵母",
+          "content": "an/en/in 舌尖顶住上牙床；ang/eng/ing 舌根往后抬，声音更响亮。",
+          "tip": "读“风 fēng”时嘴巴往后张大，读“分 fēn”时舌尖往前抵。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "秋天的风筝",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "bái yún piāo, fēng er chuī.",
+              "note": "白云飘，风儿吹。注意 bái（复韵母 ai）和 fēng（后鼻韵母 eng）。"
+            },
+            {
+              "text": "xiǎo fēng zhēng, fēi shàng tiān.",
+              "note": "小风筝，飞上天。fēng zhēng 都是后鼻音。"
+            },
+            {
+              "text": "zhēn kāi xīn, xiào hē hē.",
+              "note": "真开心，笑呵呵。zhēn、xīn 是前鼻音。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s1-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "下面哪个音节的声调标在正确的位置上？",
+          "speakText": "下面哪个音节的声调标在正确的位置上？",
+          "options": [
+            "huì",
+            "huí",
+            "hùi",
+            "gǔi"
+          ],
+          "answer": "huì",
+          "explanation": "i 和 u 并列时，声调标在后面那个字母上，所以是 huì（hui 的四声）。"
+        },
+        {
+          "id": "chinese-g1s1-u3-l1-q2",
+          "type": "classify_bins",
+          "prompt": "把下面的韵母放进“前鼻韵母”或“后鼻韵母”的小篮子里：",
+          "speakText": "把下面的韵母分成前鼻韵母和后鼻韵母。",
+          "bins": [
+            {
+              "id": "front",
+              "label": "前鼻韵母 (-n)",
+              "emoji": "👉"
+            },
+            {
+              "id": "back",
+              "label": "后鼻韵母 (-ng)",
+              "emoji": "👈"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "an",
+              "emoji": "🔤",
+              "binId": "front"
+            },
+            {
+              "text": "ang",
+              "emoji": "📣",
+              "binId": "back"
+            },
+            {
+              "text": "in",
+              "emoji": "🎵",
+              "binId": "front"
+            },
+            {
+              "text": "ing",
+              "emoji": "🌟",
+              "binId": "back"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "以 n 结尾的是前鼻韵母，以 ng 结尾的是后鼻韵母。"
+        },
+        {
+          "id": "chinese-g1s1-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "“yuán（圆）”和“yún（云）”都是整体认读音节。",
+          "speakText": "判断对错：yuán 和 yún 都是整体认读音节。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "yuan 和 yun 都是整体认读音节，看到它们可以直接读出来，不用再拼。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "标调口诀：i u 并列",
+          "back": "声调标在后面的字母上，如 niú、guī。",
+          "emoji": "📝"
+        },
+        {
+          "front": "前鼻 vs 后鼻",
+          "back": "an/en/in 是前鼻，ang/eng/ing 是后鼻。",
+          "emoji": "👂"
+        }
+      ],
+      "parentPrompt": "散步时和孩子玩“找后鼻音”游戏：看谁先找到带 ang/eng/ing 的东西（比如灯 dēng、窗 chuāng）！"
+    },
+    {
+      "id": "chinese-g1s1-u4-l1",
+      "unitId": "chinese-g1s1-u4",
+      "title": "轻声朗读与认识自然段",
+      "durationMin": 7,
+      "summary": "在描写四季自然的短文中读好轻声和停顿，学会数出文章有几个自然段。",
+      "visualKey": "cn-poetry-scene",
+      "preview": {
+        "question": "读词语“秋天”和“叶子”时，哪个字的发音要又轻又短？",
+        "visualKey": "cn-poetry-scene",
+        "emoji": "🍂",
+        "options": [
+          "“子”字",
+          "“秋”字",
+          "“叶”字"
+        ],
+        "hint": "读一读：yè zi，后面的字轻轻带过。",
+        "answerReveal": "“叶子”里的“子”读轻声，要读得又轻又短！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "什么是轻声",
+          "content": "词尾的“子、的、了、着”常常读得又轻又短，不标声调。",
+          "tip": "读自然段时注意“了、子、们”轻快带过，更好听。"
+        },
+        {
+          "title": "认识自然段",
+          "content": "每段开头空两格，另起一行，就是一个新的自然段。",
+          "tip": "从头往下找“空两格”的开头，标上 1、2、3 就能数清楚。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "校园的四季",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "春天的风儿吹绿了小草。",
+              "note": "第 1 自然段，“了”读轻声。"
+            },
+            {
+              "text": "夏天到了，树叶变得绿绿的。",
+              "note": "“到了、绿绿的”里“了、的”读轻声。"
+            },
+            {
+              "text": "秋天来了，银杏叶子像小扇子一样飘下来。",
+              "note": "“叶子、扇子”的“子”都读轻声。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s1-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "怎样判断短文里一个新的自然段开始了？",
+          "speakText": "怎样判断短文里一个新的自然段开始了？",
+          "options": [
+            "每段开头空两格",
+            "出现一个句号",
+            "每行最后一个字",
+            "有颜色的字"
+          ],
+          "answer": "每段开头空两格",
+          "explanation": "每个自然段的第一行开头都会空出两个字的位置。"
+        },
+        {
+          "id": "chinese-g1s1-u4-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把季节和对应的自然景象连起来：",
+          "speakText": "把季节和对应的自然景象连起来。",
+          "pairs": [
+            {
+              "left": "春天",
+              "right": "草芽尖尖",
+              "emoji": "🌱"
+            },
+            {
+              "left": "夏天",
+              "right": "荷叶圆圆",
+              "emoji": "🪷"
+            },
+            {
+              "left": "秋天",
+              "right": "谷穗弯弯",
+              "emoji": "🌾"
+            },
+            {
+              "left": "冬天",
+              "right": "雪人笑笑",
+              "emoji": "⛄"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "抓住每个季节最有代表性的景象词语，就能读懂四季。"
+        },
+        {
+          "id": "chinese-g1s1-u4-l1-q3",
+          "type": "fill_blank",
+          "prompt": "“月亮弯弯的”这句话中，“的”字应该读______（填“轻声”或“一声”）。",
+          "speakText": "月亮弯弯的这句话中，的字应该读轻声还是一声？",
+          "answer": "轻声",
+          "explanation": "“的”在形容词叠词后面读轻声，声音轻而短。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "自然段的标志",
+          "back": "第一行开头空两格，就是新的自然段。",
+          "emoji": "📄"
+        },
+        {
+          "front": "常见轻声字",
+          "back": "子、的、了、着、们，读得又轻又短。",
+          "emoji": "🍃"
+        }
+      ],
+      "parentPrompt": "和孩子一起打开绘本，找一找哪一页有 2 个或 3 个自然段，并用手指指着开头空两格的地方。"
+    },
+    {
+      "id": "chinese-g1s1-u6-l1",
+      "unitId": "chinese-g1s1-u6",
+      "title": "叠词、方位词与角色语气",
+      "durationMin": 8,
+      "summary": "用叠词让画面更生动，分清前后左右方位词，模仿小动物的语气朗读。",
+      "visualKey": "cn-story-arc",
+      "preview": {
+        "question": "“弯弯的月儿小小的船”里，“弯弯的”比“弯的”听起来怎么样？",
+        "visualKey": "cn-story-arc",
+        "emoji": "🌙",
+        "options": [
+          "更可爱更形象",
+          "更短更难读",
+          "没有区别"
+        ],
+        "hint": "叠词能把物体的样子说得更生动。",
+        "answerReveal": "叠词“弯弯的、小小的”读起来有节奏，画面更可爱！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "叠词让句子变美",
+          "content": "“蓝蓝的天、闪闪的星、绿绿的草”比单字更形象、更有童趣。",
+          "tip": "读叠词时稍微拉长一点，像在画画一样。"
+        },
+        {
+          "title": "方位词帮我们指路",
+          "content": "前、后、左、右、东、南、西、北，能把东西在哪里说清楚。",
+          "tip": "早晨面对太阳，前面是东，后面是西。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "小兔找影子",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "白白的小兔在草地上跳呀跳。",
+              "note": "“白白的”是叠词，写出小兔可爱的样子。"
+            },
+            {
+              "text": "咦？黑黑的影子跑到我前面啦！",
+              "note": "用好奇的语气读“咦？”"
+            },
+            {
+              "text": "它一会儿在我左边，一会儿又跑到右边，真好玩！",
+              "note": "注意方位词：前面、左边、右边。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s1-u6-l1-q1",
+          "type": "single_choice",
+          "prompt": "“闪闪的______”括号里填哪个词最合适？",
+          "speakText": "闪闪的什么？选出最合适的词。",
+          "options": [
+            "星星",
+            "大石头",
+            "草地",
+            "桌子"
+          ],
+          "answer": "星星",
+          "explanation": "夜空中的星星一闪一闪的，所以说“闪闪的星星”。"
+        },
+        {
+          "id": "chinese-g1s1-u6-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把相反的方位词连成一对：",
+          "speakText": "把相反的方位词连成一对。",
+          "pairs": [
+            {
+              "left": "前",
+              "right": "后",
+              "emoji": "↔️"
+            },
+            {
+              "left": "左",
+              "right": "右",
+              "emoji": "👈"
+            },
+            {
+              "left": "上",
+              "right": "下",
+              "emoji": "↕️"
+            },
+            {
+              "left": "东",
+              "right": "西",
+              "emoji": "🧭"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "前后、左右、上下、东西，是一组组反义方位词。"
+        },
+        {
+          "id": "chinese-g1s1-u6-l1-q3",
+          "type": "true_false",
+          "prompt": "朗读“小鸭子游啊游，真开心呀！”时，要用高兴、轻快的语气。",
+          "speakText": "判断对错：朗读小鸭子真开心呀，要用高兴轻快的语气。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "根据句子的意思和角色心情调整语气，朗读就会很生动。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "叠词魔法",
+          "back": "弯弯的月儿、蓝蓝的天空、红红的苹果。",
+          "emoji": "✨"
+        },
+        {
+          "front": "太阳指方向",
+          "back": "早晨面向太阳：前东后西，左北右南。",
+          "emoji": "🧭"
+        }
+      ],
+      "parentPrompt": "晚上关灯用手电筒照一照，让孩子说说影子在自己的前、后、左还是右。"
+    },
+    {
+      "id": "chinese-g1s1-u7-l1",
+      "unitId": "chinese-g1s1-u7",
+      "title": "说完整的话与形近字辨析",
+      "durationMin": 7,
+      "summary": "读懂故事里人物的想法，把“谁在干什么”说完整，分清常见形近字。",
+      "visualKey": "cn-story-arc",
+      "preview": {
+        "question": "“大”字加一笔，可以变成哪两个不同的汉字？",
+        "visualKey": "cn-story-arc",
+        "emoji": "🔍",
+        "options": [
+          "太 和 犬",
+          "木 和 本",
+          "日 和 目"
+        ],
+        "hint": "在“大”字下面加一点，或在右上角加一点。",
+        "answerReveal": "下面加一点是“太”，右上角加一点是“犬”！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "把一句话说完整",
+          "content": "说清楚“谁 + 在哪里 + 干什么”，别人一听就明白。",
+          "tip": "例如：“小明（谁）在教室里（哪里）画画（干什么）。”"
+        },
+        {
+          "title": "火眼金睛辨形近字",
+          "content": "像“木/本”“日/目”“人/八”长得像，要看清多一横还是少一竖。",
+          "tip": "组个词记住它：木头、书本；太阳、目光。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "自己穿衣服",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "早上，乐乐觉得自己长大了。",
+              "note": "乐乐的想法：想学会自己照顾自己。"
+            },
+            {
+              "text": "乐乐在房间里认真地扣上外套的扣子。",
+              "note": "谁（乐乐）+ 在哪里（房间里）+ 干什么（扣扣子）。"
+            },
+            {
+              "text": "妈妈笑着说：“你真棒！”",
+              "note": "自己做事会让人觉得很自豪。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s1-u7-l1-q1",
+          "type": "single_choice",
+          "prompt": "下面哪句话说得最完整？",
+          "speakText": "下面哪句话说得最完整？",
+          "options": [
+            "小猫在太阳下睡觉。",
+            "小猫。",
+            "睡觉。",
+            "在太阳下。"
+          ],
+          "answer": "小猫在太阳下睡觉。",
+          "explanation": "这句话说清了“谁（小猫）+ 在哪里（太阳下）+ 干什么（睡觉）”。"
+        },
+        {
+          "id": "chinese-g1s1-u7-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把形近字和正确的组词连起来：",
+          "speakText": "把长得像的字和正确的组词连起来。",
+          "pairs": [
+            {
+              "left": "日",
+              "right": "太阳、日光",
+              "emoji": "☀️"
+            },
+            {
+              "left": "目",
+              "right": "眼睛、目光",
+              "emoji": "👀"
+            },
+            {
+              "left": "木",
+              "right": "大树、木头",
+              "emoji": "🌳"
+            },
+            {
+              "left": "本",
+              "right": "书本、本子",
+              "emoji": "📒"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "“目”比“日”多一横，“本”比“木”多一横，组词就不容易混。"
+        },
+        {
+          "id": "chinese-g1s1-u7-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把词语连成一句通顺完整的话：",
+          "speakText": "把词语按顺序连成一句话。",
+          "items": [
+            "唱歌。",
+            "小鸟",
+            "在树上"
+          ],
+          "correctOrder": [
+            "小鸟",
+            "在树上",
+            "唱歌。"
+          ],
+          "answer": "ordered",
+          "explanation": "按照“谁（小鸟）+ 在哪里（在树上）+ 干什么（唱歌）”的顺序排列。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "完整句子三要素",
+          "back": "谁 + 在哪里 + 干什么。",
+          "emoji": "🗣️"
+        },
+        {
+          "front": "形近字口诀",
+          "back": "日有一横，目有两横；木加一横变成书本的本。",
+          "emoji": "🔎"
+        }
+      ],
+      "parentPrompt": "今天请孩子自己整理书包或穿鞋，再让他用“谁在哪里干什么”说一句话夸夸自己。"
+    },
+    {
+      "id": "chinese-g1s1-u8-l1",
+      "unitId": "chinese-g1s1-u8",
+      "title": "看图读文与提取关键信息",
+      "durationMin": 8,
+      "summary": "借助插图猜字读懂短文，圈出“谁、时间、在哪里、做了什么”等关键信息。",
+      "visualKey": "cn-five-senses",
+      "preview": {
+        "question": "遇到不认识的字时，哪一个好办法最能帮我们猜出它的意思？",
+        "visualKey": "cn-five-senses",
+        "emoji": "🖼️",
+        "options": [
+          "看图画和偏旁",
+          "直接跳过不看",
+          "把书合起来"
+        ],
+        "hint": "汉字常有图画和偏旁的提示。",
+        "answerReveal": "看图画、看偏旁、联系上下文，就能猜出字的意思！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "看图猜字小侦探",
+          "content": "插图能提示事物样子，偏旁能提示意思，比如带“氵”常和水有关。",
+          "tip": "读完再回头看看图，核对一下猜得对不对。"
+        },
+        {
+          "title": "圈出关键信息",
+          "content": "读短文时用笔轻轻圈出“谁”“在哪里”“干什么”，答题又快又准。",
+          "tip": "看图写话也可以按这几个问题一步一步说。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "小乌鸦喝水",
+          "lang": "zh-CN",
+          "sentences": [
+            {
+              "text": "一只乌鸦口渴了，到处找水喝。",
+              "note": "角色：小乌鸦；遇到了什么困难：口渴找不到水。"
+            },
+            {
+              "text": "它看见一个瓶子，可是瓶口小，水又不多。",
+              "note": "看图就能明白为什么喝不到水。"
+            },
+            {
+              "text": "乌鸦把小石子一颗一颗放进瓶子里，水升高了，它喝到了水。",
+              "note": "办法：放小石子让水位升高。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese-g1s1-u8-l1-q1",
+          "type": "single_choice",
+          "prompt": "短文里，小乌鸦用什么办法喝到了瓶子里的水？",
+          "speakText": "短文里，小乌鸦用什么办法喝到了瓶子里的水？",
+          "options": [
+            "放小石子让水升高",
+            "把瓶子打翻",
+            "叫大象来帮忙",
+            "飞走了不喝了"
+          ],
+          "answer": "放小石子让水升高",
+          "explanation": "小乌鸦把小石子一颗颗放进瓶子里，水位升高后就喝到了水。"
+        },
+        {
+          "id": "chinese-g1s1-u8-l1-q2",
+          "type": "fill_blank",
+          "prompt": "带有“氵（三点水）”偏旁的字，通常和______有关（填一个字）。",
+          "speakText": "带有三点水偏旁的字，通常和什么有关？填一个字。",
+          "answer": "水",
+          "explanation": "如江、河、湖、海、清，都和水有关。"
+        },
+        {
+          "id": "chinese-g1s1-u8-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把小乌鸦喝水的过程按先后顺序排好：",
+          "speakText": "把小乌鸦喝水的过程按先后顺序排好。",
+          "items": [
+            "喝到了瓶子里的水",
+            "把小石子放进瓶子",
+            "口渴了找到瓶子"
+          ],
+          "correctOrder": [
+            "口渴了找到瓶子",
+            "把小石子放进瓶子",
+            "喝到了瓶子里的水"
+          ],
+          "answer": "ordered",
+          "explanation": "先找瓶子，再放石子，最后才喝到水。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "猜字三招",
+          "back": "看插图、看偏旁、联系前后句子的意思。",
+          "emoji": "🕵️"
+        },
+        {
+          "front": "看图说话口诀",
+          "back": "先看谁，再看在哪儿，最后说他在干什么。",
+          "emoji": "🖼️"
+        }
+      ],
+      "parentPrompt": "找一张孩子喜欢的绘本插图，让孩子不看文字，自己说说图上有谁、在哪里、在干什么。"
     }
   ]
 }

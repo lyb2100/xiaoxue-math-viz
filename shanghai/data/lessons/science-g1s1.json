@@ -302,6 +302,212 @@
         }
       ],
       "parentPrompt": "收拾袜子或玩具时，让孩子自己想一个分类标准（颜色或大小）来整理！"
+    },
+    {
+      "id": "science-g1s1-u3-l1",
+      "unitId": "science-g1s1-u3",
+      "title": "比较长短与简易测量",
+      "durationMin": 7,
+      "summary": "学会对齐起点比较物体长短，用回形针或手掌做简易测量。",
+      "visualKey": "sci-generic",
+      "preview": {
+        "question": "比较两支铅笔谁更长，最重要的一步是什么？",
+        "visualKey": "sci-generic",
+        "emoji": "✏️",
+        "options": [
+          "先把一端对齐",
+          "随便放着看",
+          "闭上眼睛猜"
+        ],
+        "hint": "不对齐起点的话，比出来的长短会不准哦！",
+        "answerReveal": "先把两支铅笔的一端对齐，再看另一端谁伸出去更远！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "比较长短要对齐起点",
+          "content": "把物体放在平平的桌面上，一端对齐同一条线，再比较另一端。",
+          "tip": "不对齐就比较，容易被眼睛“骗”到。"
+        },
+        {
+          "title": "用统一的小工具测量",
+          "content": "可以用回形针、小棒或手掌一拃一拃连着量，记得首尾相接不重叠。",
+          "tip": "量的时候用同一种工具，结果才方便比较。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s1-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "用回形针测量课本有多长时，下面哪种摆法是正确的？",
+          "speakText": "用回形针测量课本有多长时，哪种摆法是正确的？",
+          "options": [
+            "首尾相接排成直线",
+            "中间留很大的空隙",
+            "叠在一起放",
+            "随便撒在书上"
+          ],
+          "answer": "首尾相接排成直线",
+          "explanation": "测量时要一个接一个首尾相接、排成直线，不能留空也不能重叠。"
+        },
+        {
+          "id": "science-g1s1-u3-l1-q2",
+          "type": "true_false",
+          "prompt": "比较两根绳子的长短时，不需要拉直，弯着也能比准。",
+          "speakText": "判断对错：比较两根绳子的长短时，弯着也能比准。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "要把绳子拉直并且一端对齐，才能准确比出长短。"
+        },
+        {
+          "id": "science-g1s1-u3-l1-q3",
+          "type": "order_sequence",
+          "prompt": "把“比较两支铅笔长短”的步骤排好顺序：",
+          "speakText": "把比较两支铅笔长短的步骤排好顺序。",
+          "items": [
+            "看另一端说出谁更长",
+            "把一端对齐同一条线",
+            "把两支铅笔平放桌上"
+          ],
+          "correctOrder": [
+            "把两支铅笔平放桌上",
+            "把一端对齐同一条线",
+            "看另一端说出谁更长"
+          ],
+          "answer": "ordered",
+          "explanation": "先平放，再对齐起点，最后看终点比长短。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "比较长短黄金法则",
+          "back": "拉直放平，一端对齐，再看另一端。",
+          "emoji": "📏"
+        },
+        {
+          "front": "简易测量小工具",
+          "back": "回形针、积木、手掌（拃），要首尾相接。",
+          "emoji": "📎"
+        }
+      ],
+      "parentPrompt": "找一把尺子或几枚回形针，请孩子量一量餐桌上一根筷子大概有几个回形针那么长。"
+    },
+    {
+      "id": "science-g1s1-u5-l1",
+      "unitId": "science-g1s1-u5",
+      "title": "认识身体与保护眼牙",
+      "durationMin": 7,
+      "summary": "认识人体的头、躯干和四肢，掌握保护眼睛与牙齿的科学小习惯。",
+      "visualKey": "sci-generic",
+      "preview": {
+        "question": "每天早晚刷牙，是为了保护我们身体的哪个好朋友？",
+        "visualKey": "sci-generic",
+        "emoji": "🦷",
+        "options": [
+          "牙齿",
+          "耳朵",
+          "脚丫"
+        ],
+        "hint": "吃东西后如果不刷牙，食物残渣会伤害它。",
+        "answerReveal": "保护牙齿！早晚刷牙、饭后漱口，牙齿才会白白又健康。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "身体的三大部分",
+          "content": "人的身体主要分为：头（含眼耳口鼻）、躯干（身体中间）、四肢（两只手和两条腿）。",
+          "tip": "照着镜子从上到下指一指，马上记住！"
+        },
+        {
+          "title": "保护眼睛和牙齿",
+          "content": "看书保持“一尺”距离，多做户外活动；早晚刷牙，少吃甜食。",
+          "tip": "每隔 20 分钟看一眼远处的绿树，眼睛会很舒服。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g1s1-u5-l1-q1",
+          "type": "classify_bins",
+          "prompt": "把保护身体的小习惯放进“保护眼睛”或“保护牙齿”的篮子里：",
+          "speakText": "把这些好习惯分成保护眼睛和保护牙齿。",
+          "bins": [
+            {
+              "id": "eyes",
+              "label": "保护眼睛",
+              "emoji": "👀"
+            },
+            {
+              "id": "teeth",
+              "label": "保护牙齿",
+              "emoji": "🦷"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "不在暗处看书",
+              "emoji": "💡",
+              "binId": "eyes"
+            },
+            {
+              "text": "早晚认真刷牙",
+              "emoji": "🪥",
+              "binId": "teeth"
+            },
+            {
+              "text": "多去户外看远处",
+              "emoji": "🌳",
+              "binId": "eyes"
+            },
+            {
+              "text": "少吃糖饭后漱口",
+              "emoji": "🥤",
+              "binId": "teeth"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "眼睛和牙齿都是我们要天天爱护的宝贝。"
+        },
+        {
+          "id": "science-g1s1-u5-l1-q2",
+          "type": "single_choice",
+          "prompt": "下面哪一项属于人体的“四肢”？",
+          "speakText": "下面哪一项属于人体的四肢？",
+          "options": [
+            "双手和双腿",
+            "眼睛和耳朵",
+            "胸口和肚子",
+            "头发"
+          ],
+          "answer": "双手和双腿",
+          "explanation": "“四肢”指两只胳膊（手）和两条腿（脚）。"
+        },
+        {
+          "id": "science-g1s1-u5-l1-q3",
+          "type": "true_false",
+          "prompt": "躺在床上看书很舒服，也不会伤害眼睛。",
+          "speakText": "判断对错：躺在床上看书不会伤害眼睛。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "躺着看书距离过近、光线不好，容易造成近视。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "身体三部分",
+          "back": "头、躯干、四肢。",
+          "emoji": "🧍"
+        },
+        {
+          "front": "护眼小口诀",
+          "back": "胸离桌一拳，眼离书一尺，手离笔尖一寸。",
+          "emoji": "👀"
+        }
+      ],
+      "parentPrompt": "今晚和孩子比赛谁的刷牙姿势更认真，提醒他上下刷、里面外面都刷干净。"
     }
   ]
 }

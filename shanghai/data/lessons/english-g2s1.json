@@ -400,6 +400,355 @@
         }
       ],
       "parentPrompt": "出门散步看到花草树木时，和孩子用英语说说 flower, tree, road, car！"
+    },
+    {
+      "id": "english-g2s1-u1-l1",
+      "unitId": "english-g2s1-u1",
+      "title": "Good Morning & Letters Aa–Ff",
+      "durationMin": 8,
+      "summary": "熟练运用不同时段的英语问候语与 How are you?，认读字母 Aa–Ff 的大小写与常见发音。",
+      "visualKey": "en-greeting",
+      "preview": {
+        "question": "早上在校门口遇见老师，你应该说哪一句问候语？",
+        "visualKey": "en-greeting",
+        "emoji": "👋",
+        "options": [
+          "Good morning!",
+          "Good night!",
+          "Goodbye!"
+        ],
+        "hint": "morning 是“早上”哦！",
+        "answerReveal": "Good morning! 早上好！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "Polite Greetings 礼貌问候",
+          "content": "Good morning. / Good afternoon. / How are you? — Fine, thank you.",
+          "tip": "微笑着挥挥手，说出完整句子。"
+        },
+        {
+          "title": "Letters Aa–Ff 字母朋友",
+          "content": "Aa (apple) · Bb (bag) · Cc (cat) · Dd (dog) · Ee (egg) · Ff (fish).",
+          "tip": "把字母和熟悉的小物品一起记忆。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "At the School Gate",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Good morning, Miss Fang!",
+              "translation": "方老师，早上好！"
+            },
+            {
+              "text": "Good morning, Alice. How are you?",
+              "translation": "早上好，爱丽丝。你好吗？"
+            },
+            {
+              "text": "I'm fine, thank you. And you?",
+              "translation": "我很好，谢谢你。你呢？"
+            },
+            {
+              "text": "I'm very well. Look! A is for apple!",
+              "translation": "我非常好。看！A 代表苹果！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s1-u1-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出正确的中文意思。",
+          "speakText": "Good afternoon!",
+          "options": [
+            "早上好！",
+            "下午好！",
+            "晚安！",
+            "再见！"
+          ],
+          "answer": "下午好！",
+          "explanation": "afternoon 表示“下午”，Good afternoon! 是“下午好！”。"
+        },
+        {
+          "id": "english-g2s1-u1-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把字母和对应的例词连成一对：",
+          "speakText": "把左边的字母和右边的单词连成一对。",
+          "pairs": [
+            {
+              "left": "Aa",
+              "right": "apple",
+              "emoji": "🍎"
+            },
+            {
+              "left": "Bb",
+              "right": "bag",
+              "emoji": "🎒"
+            },
+            {
+              "left": "Cc",
+              "right": "cat",
+              "emoji": "🐱"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "A-apple, B-bag, C-cat。"
+        },
+        {
+          "id": "english-g2s1-u1-l1-q3",
+          "type": "fill_blank",
+          "prompt": "补全答句：— How are you? — I'm ______, thank you.（我很好，谢谢你。）",
+          "speakText": "I am fine, thank you.",
+          "answer": "fine",
+          "explanation": "回答近况常用 I'm fine, thank you."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "How are you?",
+          "back": "I'm fine, thank you. 我很好，谢谢！",
+          "emoji": "😊"
+        },
+        {
+          "front": "Letters Aa–Ff",
+          "back": "apple, bag, cat, dog, egg, fish",
+          "emoji": "🔤"
+        }
+      ],
+      "parentPrompt": "明天早上起床和孩子互相用 “Good morning! How are you?” 打招呼吧！"
+    },
+    {
+      "id": "english-g2s1-u3-l1",
+      "unitId": "english-g2s1-u3",
+      "title": "My Friends: He's and She's",
+      "durationMin": 8,
+      "summary": "学会用 He's / She's 介绍好朋友，掌握 thin, fat, boy, girl 及字母 Mm–Rr。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "介绍一个女同学时，应该用哪个词开头？",
+        "visualKey": "en-family-school",
+        "emoji": "👧",
+        "options": [
+          "She's",
+          "He's",
+          "It's"
+        ],
+        "hint": "女孩用 she，男孩用 he。",
+        "answerReveal": "She's! She's my friend. 她是我的朋友。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "He's 与 She's",
+          "content": "男孩用 He's (He is)；女孩用 She's (She is)。如 He's fat. / She's thin.",
+          "tip": "读准“他/她”对应的英文，不混淆。"
+        },
+        {
+          "title": "Core Words 核心单词",
+          "content": "boy男孩 · girl女孩 · fat胖的 · thin瘦的 · friend朋友。",
+          "tip": "fat（胖）和 thin（瘦）是一对反义词。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Meet My Friends",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look at this boy. He's Eddie.",
+              "translation": "看这个男孩。他是埃迪。"
+            },
+            {
+              "text": "He's my friend. He's tall and thin.",
+              "translation": "他是我的朋友。他又高又瘦。"
+            },
+            {
+              "text": "Look at that girl. She's Kitty.",
+              "translation": "看那个女孩。她是基蒂。"
+            },
+            {
+              "text": "She's short. We play together happily!",
+              "translation": "她矮矮的。我们一起玩得很开心！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s1-u3-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听句子，选出Kitty的特征。",
+          "speakText": "She is Kitty. She is short.",
+          "options": [
+            "很高",
+            "矮矮的",
+            "很胖",
+            "很大"
+          ],
+          "answer": "矮矮的",
+          "explanation": "句子中说 She is short.（她是矮矮的）。"
+        },
+        {
+          "id": "english-g2s1-u3-l1-q2",
+          "type": "single_choice",
+          "prompt": "你想向妈妈介绍男孩汤姆是你的朋友，应该说（ ）。",
+          "speakText": "He is my friend.",
+          "options": [
+            "He's my friend.",
+            "She's my friend.",
+            "It's a bag.",
+            "I'm fine."
+          ],
+          "answer": "He's my friend.",
+          "explanation": "男孩用 He's，所以说 He's my friend."
+        },
+        {
+          "id": "english-g2s1-u3-l1-q3",
+          "type": "match_pairs",
+          "prompt": "把英语单词和中文意思连成一对：",
+          "speakText": "把左边的英文单词和右边的中文意思连成一对。",
+          "pairs": [
+            {
+              "left": "thin",
+              "right": "瘦的",
+              "emoji": "🧍"
+            },
+            {
+              "left": "boy",
+              "right": "男孩",
+              "emoji": "👦"
+            },
+            {
+              "left": "girl",
+              "right": "女孩",
+              "emoji": "👧"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "thin瘦的，boy男孩，girl女孩。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "He's / She's",
+          "back": "He's = 他是（男孩） · She's = 她是（女孩）。",
+          "emoji": "👫"
+        },
+        {
+          "front": "fat vs. thin",
+          "back": "fat 胖的 · thin 瘦的。",
+          "emoji": "↔️"
+        }
+      ],
+      "parentPrompt": "指着家里照片上的人物，请孩子用 “He's ... / She's ...” 介绍两位家人或朋友。"
+    },
+    {
+      "id": "english-g2s1-u6-l1",
+      "unitId": "english-g2s1-u6",
+      "title": "In the Forest & Numbers 1–10",
+      "durationMin": 8,
+      "summary": "认识森林动物 fox, hippo, tiger, monkey，学会用数字 1–10 和复数描述动物数量。",
+      "visualKey": "en-animals",
+      "preview": {
+        "question": "“Look at the monkey!” 你看到了哪只森林小动物？",
+        "visualKey": "en-animals",
+        "emoji": "🐒",
+        "options": [
+          "猴子",
+          "老虎",
+          "河马"
+        ],
+        "hint": "monkey 喜欢爬树吃香蕉哦！",
+        "answerReveal": "猴子！monkey 就是猴子。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "Forest Animals 森林动物",
+          "content": "fox狐狸 · hippo河马 · tiger老虎 · monkey猴子。",
+          "tip": "模仿动物叫声或动作记单词更快。"
+        },
+        {
+          "title": "Numbers & Plurals 数字与复数",
+          "content": "one fox · two foxes · three monkeys · five tigers.",
+          "tip": "数量超过 1 个时，名词通常要加 s（或 es）。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "In the Forest",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look at the forest! I see a fox.",
+              "translation": "看这片森林！我看见一只狐狸。"
+            },
+            {
+              "text": "Look at the river. Two big hippos are swimming.",
+              "translation": "看这条河。两只大河马在游泳。"
+            },
+            {
+              "text": "Oh! Count the monkeys! One, two, three, four, five!",
+              "translation": "哦！数一数猴子！一、二、三、四、五！"
+            },
+            {
+              "text": "Five little monkeys are in the tree!",
+              "translation": "五只小猴子在树上！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g2s1-u6-l1-q1",
+          "type": "listen_choice",
+          "prompt": "听单词，选出正确的动物。",
+          "speakText": "hippo",
+          "options": [
+            "老虎",
+            "河马",
+            "狐狸",
+            "小猫"
+          ],
+          "answer": "河马",
+          "explanation": "hippo 的意思是河马。"
+        },
+        {
+          "id": "english-g2s1-u6-l1-q2",
+          "type": "single_choice",
+          "prompt": "表达“三只老虎”，下面哪一项正确？（ ）",
+          "speakText": "three tigers",
+          "options": [
+            "three tiger",
+            "three tigers",
+            "one tigers",
+            "two fox"
+          ],
+          "answer": "three tigers",
+          "explanation": "数量是 three（三），名词 tiger 要用复数 tigers。"
+        },
+        {
+          "id": "english-g2s1-u6-l1-q3",
+          "type": "fill_blank",
+          "prompt": "短文里树上一共有几只小猴子？（填英文数字单词）",
+          "speakText": "Five little monkeys are in the tree.",
+          "answer": "five",
+          "explanation": "最后一句说 Five little monkeys are in the tree!"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "fox / hippo / tiger",
+          "back": "fox狐狸 · hippo河马 · tiger老虎",
+          "emoji": "🐯"
+        },
+        {
+          "front": "复数小提醒",
+          "back": "1 只不加 s，2 只以上通常加 s（monkeys, tigers）。",
+          "emoji": "🔢"
+        }
+      ],
+      "parentPrompt": "拿出家里的小玩偶或积木，和孩子比赛用英语快速从 one 数到 ten。"
     }
   ]
 }

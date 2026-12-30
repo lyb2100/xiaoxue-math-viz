@@ -355,6 +355,385 @@
         }
       ],
       "parentPrompt": "餐后吃水果时，让孩子用“one, two, three...”数一数盘里有几块水果！"
+    },
+    {
+      "id": "english-g1s1-u2-l1",
+      "unitId": "english-g1s1-u2",
+      "title": "My Classmates & Stationery",
+      "durationMin": 7,
+      "summary": "学习文具词汇 book, ruler, pencil, rubber，会用 Give me ..., please. 礼貌请求并说 Thank you.",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "想向同学借一把尺子，哪句话最有礼貌？",
+        "visualKey": "en-family-school",
+        "emoji": "📏",
+        "options": [
+          "Give me a ruler, please.",
+          "Ruler!",
+          "No, thank you."
+        ],
+        "hint": "加上 please 会很有礼貌哦！",
+        "answerReveal": "Give me a ruler, please.（请给我一把尺子。）"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四个常用文具词",
+          "content": "book（书）, ruler（尺子）, pencil（铅笔）, rubber（橡皮）。",
+          "tip": "边指书包里的文具，边大声读出来。"
+        },
+        {
+          "title": "礼貌借东西",
+          "content": "借东西说 Give me a ..., please. 拿到后记得说 Thank you!",
+          "tip": "please 和 thank you 是最有礼貌的魔法词。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "In the Classroom",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Give me a pencil, please.",
+              "note": "请给我一支铅笔。"
+            },
+            {
+              "text": "Here you are.",
+              "note": "给你。"
+            },
+            {
+              "text": "Thank you!",
+              "note": "谢谢你！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s1-u2-l1-q1",
+          "type": "match_pairs",
+          "prompt": "把英文文具词和中文意思连起来：",
+          "speakText": "Match the stationery words with their meanings.",
+          "pairs": [
+            {
+              "left": "book",
+              "right": "书",
+              "emoji": "📘"
+            },
+            {
+              "left": "ruler",
+              "right": "尺子",
+              "emoji": "📏"
+            },
+            {
+              "left": "pencil",
+              "right": "铅笔",
+              "emoji": "✏️"
+            },
+            {
+              "left": "rubber",
+              "right": "橡皮",
+              "emoji": "🧽"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "book 书，ruler 尺子，pencil 铅笔，rubber 橡皮。"
+        },
+        {
+          "id": "english-g1s1-u2-l1-q2",
+          "type": "listen_choice",
+          "prompt": "听一听，选出你听到的文具单词：",
+          "speakText": "ruler",
+          "options": [
+            "book",
+            "ruler",
+            "pencil",
+            "rubber"
+          ],
+          "answer": "ruler",
+          "explanation": "“ruler” 的意思是尺子。"
+        },
+        {
+          "id": "english-g1s1-u2-l1-q3",
+          "type": "single_choice",
+          "prompt": "同学把橡皮递给你说 “Here you are.”，你应该回答：",
+          "speakText": "What should you say after Here you are?",
+          "options": [
+            "Thank you!",
+            "Goodbye!",
+            "Good morning!",
+            "I'm fine."
+          ],
+          "answer": "Thank you!",
+          "explanation": "别人递给你东西时，要礼貌地说 “Thank you!”。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Give me a ..., please.",
+          "back": "请给我一个……（礼貌请求句型）。",
+          "emoji": "🙏"
+        },
+        {
+          "front": "Here you are. / Thank you!",
+          "back": "给你。/ 谢谢你！",
+          "emoji": "🤝"
+        }
+      ],
+      "parentPrompt": "收拾文具盒时和孩子玩“你递我说”：家长说 Give me a pencil, please. 让孩子递上来。"
+    },
+    {
+      "id": "english-g1s1-u4-l1",
+      "unitId": "english-g1s1-u4",
+      "title": "My Abilities: I can ...",
+      "durationMin": 7,
+      "summary": "掌握动作词汇 dance, read, sing, draw，学会提问 What can you do? 并用 I can ... 回答。",
+      "visualKey": "en-generic",
+      "preview": {
+        "question": "你想说“我会画画”，英文应该怎么说？",
+        "visualKey": "en-generic",
+        "emoji": "🎨",
+        "options": [
+          "I can draw.",
+          "I can read.",
+          "I can sing."
+        ],
+        "hint": "“画画”是 draw。",
+        "answerReveal": "I can draw.（我会画画。）"
+      },
+      "knowledgePoints": [
+        {
+          "title": "四个动作本领词",
+          "content": "dance（跳舞）, read（阅读）, sing（唱歌）, draw（画画）。",
+          "tip": "一边做动作一边读单词，记得更快！"
+        },
+        {
+          "title": "问本领、答本领",
+          "content": "问：What can you do?（你会做什么？） 答：I can ...（我会……）",
+          "tip": "can 后面直接跟动作原形。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Talent Show",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "What can you do?",
+              "note": "你会做什么？"
+            },
+            {
+              "text": "I can sing and dance.",
+              "note": "我会唱歌和跳舞。"
+            },
+            {
+              "text": "I can read a book.",
+              "note": "我会看书。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s1-u4-l1-q1",
+          "type": "match_pairs",
+          "prompt": "把动作单词和中文意思连起来：",
+          "speakText": "Match the action words.",
+          "pairs": [
+            {
+              "left": "sing",
+              "right": "唱歌",
+              "emoji": "🎤"
+            },
+            {
+              "left": "dance",
+              "right": "跳舞",
+              "emoji": "💃"
+            },
+            {
+              "left": "read",
+              "right": "阅读",
+              "emoji": "📖"
+            },
+            {
+              "left": "draw",
+              "right": "画画",
+              "emoji": "🎨"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "sing 唱歌，dance 跳舞，read 阅读，draw 画画。"
+        },
+        {
+          "id": "english-g1s1-u4-l1-q2",
+          "type": "single_choice",
+          "prompt": "“What can you do?” 最好的回答是：",
+          "speakText": "What can you do?",
+          "options": [
+            "I can sing.",
+            "I am five.",
+            "Thank you.",
+            "Here you are."
+          ],
+          "answer": "I can sing.",
+          "explanation": "用 What can you do? 提问时，用 I can ... 回答。"
+        },
+        {
+          "id": "english-g1s1-u4-l1-q3",
+          "type": "true_false",
+          "prompt": "“I can draw.” 的意思是“我会画画。”",
+          "speakText": "True or false: I can draw means 我会画画.",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "can 表示“会、能”，draw 是“画画”。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What can you do?",
+          "back": "你会做什么？",
+          "emoji": "❓"
+        },
+        {
+          "front": "I can ...",
+          "back": "我会……（例如 I can sing and dance.）",
+          "emoji": "⭐"
+        }
+      ],
+      "parentPrompt": "和孩子开个家庭小小才艺秀，互相问 What can you do? 再表演一个动作！"
+    },
+    {
+      "id": "english-g1s1-u5-l1",
+      "unitId": "english-g1s1-u5",
+      "title": "My Family: Who is he / she?",
+      "durationMin": 7,
+      "summary": "学习家庭成员词汇 grandfather, grandmother, father, mother，会用 Who is he/she? 问答。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "介绍妈妈时，应该说 He's my mother 还是 She's my mother?",
+        "visualKey": "en-family-school",
+        "emoji": "👩",
+        "options": [
+          "She's my mother.",
+          "He's my mother.",
+          "It's my mother."
+        ],
+        "hint": "妈妈是女性，要用 she。",
+        "answerReveal": "She's my mother.（她是我的妈妈。）"
+      },
+      "knowledgePoints": [
+        {
+          "title": "分清 he 和 she",
+          "content": "男性（grandfather, father）用 he；女性（grandmother, mother）用 she。",
+          "tip": "He's = He is；She's = She is。"
+        },
+        {
+          "title": "介绍家人句型",
+          "content": "问：Who is he / she? 答：He's / She's my ...",
+          "tip": "拿出全家福指一指，练习起来最有趣。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Family Photo",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Who is he?",
+              "note": "他是谁？"
+            },
+            {
+              "text": "He's my father.",
+              "note": "他是我的爸爸。"
+            },
+            {
+              "text": "She's my grandmother.",
+              "note": "她是我的奶奶/外婆。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g1s1-u5-l1-q1",
+          "type": "classify_bins",
+          "prompt": "把家人称呼放进 He（他）或 She（她）的盒子里：",
+          "speakText": "Sort the family words into He and She.",
+          "bins": [
+            {
+              "id": "he",
+              "label": "He's（男）",
+              "emoji": "👨"
+            },
+            {
+              "id": "she",
+              "label": "She's（女）",
+              "emoji": "👩"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "father",
+              "emoji": "👨",
+              "binId": "he"
+            },
+            {
+              "text": "mother",
+              "emoji": "👩",
+              "binId": "she"
+            },
+            {
+              "text": "grandfather",
+              "emoji": "👴",
+              "binId": "he"
+            },
+            {
+              "text": "grandmother",
+              "emoji": "👵",
+              "binId": "she"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "爸爸和爷爷/外公用 He；妈妈和奶奶/外婆用 She。"
+        },
+        {
+          "id": "english-g1s1-u5-l1-q2",
+          "type": "single_choice",
+          "prompt": "问“她是谁？”，正确的英文是：",
+          "speakText": "Which sentence means 她是谁?",
+          "options": [
+            "Who is she?",
+            "Who is he?",
+            "What is this?",
+            "How are you?"
+          ],
+          "answer": "Who is she?",
+          "explanation": "who 表示“谁”，she 表示“她”。"
+        },
+        {
+          "id": "english-g1s1-u5-l1-q3",
+          "type": "fill_blank",
+          "prompt": "“爸爸”的英文是 ______（填一个单词，小写）。",
+          "speakText": "爸爸的英文怎么拼？",
+          "answer": "father",
+          "explanation": "father 爸爸，mother 妈妈。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Who is he / she?",
+          "back": "他 / 她是谁？",
+          "emoji": "👨‍👩‍👧"
+        },
+        {
+          "front": "grandfather / grandmother",
+          "back": "爷爷（外公）/ 奶奶（外婆）。",
+          "emoji": "👴"
+        }
+      ],
+      "parentPrompt": "和孩子翻看手机里的全家福，用 Who is he/she? 互相考一考。"
     }
   ]
 }

@@ -1,0 +1,188 @@
+{
+  "subject": "english",
+  "grade": 5,
+  "semester": 2,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g5s2-1",
+      "unitId": "english-g5s2-u2",
+      "title": "The Rainbow Lunchbox Challenge",
+      "level": "L5-B",
+      "lang": "en-US",
+      "summary": "After eating too much sweet food on Monday, Ben tries a colorful, healthy rainbow lunchbox for the rest of the week.",
+      "paragraphs": [
+        {
+          "text": "On Monday, Ben felt tired in class. His mom asked, \"What did you have for lunch today?\" Ben said softly, \"Chips and sweet juice.\"",
+          "translation": "星期一，本在课堂上觉得很困倦。妈妈问他：“你今天午饭吃了什么？”本小声说：“薯片和甜果汁。”"
+        },
+        {
+          "text": "Mom smiled and suggested a \"Rainbow Lunchbox Challenge.\" Every day, the lunchbox should have food in at least three natural colors.",
+          "translation": "妈妈笑着提议发起一个“彩虹午餐盒挑战”。每天的午餐盒里都要有至少三种天然颜色的食物。"
+        },
+        {
+          "text": "On Tuesday, Ben packed red tomatoes, green broccoli, yellow corn, and steamed fish with rice.",
+          "translation": "星期二，本装了红番茄、绿西兰花、黄玉米，还有清蒸鱼和米饭。"
+        },
+        {
+          "text": "At school, his classmates loved how bright it looked! By Friday, Ben had much more energy during PE class.",
+          "translation": "在学校里，同学们都觉得他的午餐盒色彩真漂亮！到了星期五，本在体育课上精力充沛多了。"
+        },
+        {
+          "text": "\"A healthy diet really tastes great!\" Ben cheered, ready for a wonderful weekend.",
+          "translation": "“健康饮食味道真棒！”本欢呼道，准备好迎接美好的周末。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "challenge",
+          "meaning": "挑战"
+        },
+        {
+          "word": "natural",
+          "meaning": "天然的"
+        },
+        {
+          "word": "broccoli",
+          "meaning": "西兰花"
+        },
+        {
+          "word": "energy",
+          "meaning": "精力、能量"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g5s2-1-q1",
+          "type": "single_choice",
+          "prompt": "What did Ben have for lunch on Monday?",
+          "speakText": "What did Ben have for lunch on Monday?",
+          "options": [
+            "Fish and rice",
+            "Chips and sweet juice",
+            "Green broccoli and corn",
+            "Bread and milk"
+          ],
+          "answer": "Chips and sweet juice",
+          "explanation": "第一段本说自己周一吃了薯片和甜果汁（Chips and sweet juice）。"
+        },
+        {
+          "id": "en-story-g5s2-1-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出“彩虹午餐盒”每天至少要有几种天然颜色的食物。",
+          "speakText": "Every day, the lunchbox should have food in at least three natural colors.",
+          "options": [
+            "两种",
+            "三种",
+            "五种",
+            "一种"
+          ],
+          "answer": "三种",
+          "explanation": "第二段说 at least three natural colors（至少三种天然颜色）。"
+        },
+        {
+          "id": "en-story-g5s2-1-q3",
+          "type": "true_false",
+          "prompt": "By Friday, Ben felt more energetic during PE class.",
+          "speakText": "By Friday, Ben felt more energetic during PE class.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "对",
+          "explanation": "第四段提到 By Friday, Ben had much more energy during PE class."
+        }
+      ]
+    },
+    {
+      "id": "en-story-g5s2-2",
+      "unitId": "english-g5s2-u6",
+      "title": "The Owl Who Listened",
+      "level": "L5-B",
+      "lang": "en-US",
+      "summary": "In a quiet forest, a wise old owl teaches a noisy young fox why listening carefully is just as important as speaking.",
+      "paragraphs": [
+        {
+          "text": "Once upon a time, a clever young fox loved to talk all day. Whenever the forest animals had a meeting, he always spoke first and never stopped.",
+          "translation": "从前，一只聪明的小狐狸喜欢整天说话。每当森林动物开会时，他总是第一个抢着说，从不停下来。"
+        },
+        {
+          "text": "One autumn evening, the fox got lost near the dark river. He shouted loudly for help, but his own echo confused him.",
+          "translation": "一个秋天的傍晚，小狐狸在漆黑的河边迷路了。他大声呼救，但自己的回声把他弄糊涂了。"
+        },
+        {
+          "text": "A quiet owl perched on a branch above him. \"Stop talking for one minute and listen,\" she whispered softly.",
+          "translation": "一只安静的猫头鹰停在他头顶的树枝上。“先别说话一分钟，仔细听，”她轻声说道。"
+        },
+        {
+          "text": "The fox closed his mouth and listened. Soon, he heard the gentle bells of the village gate not far to the east!",
+          "translation": "小狐狸闭上嘴仔细听。很快，他听见东边不远处传来村庄大门轻柔的铃铛声！"
+        },
+        {
+          "text": "He followed the sound safely home. From that day on, he remembered the owl's lesson: we have two ears and one mouth for a reason.",
+          "translation": "他顺着声音安全回了家。从那天起，他牢记猫头鹰的话：我们有两只耳朵、一张嘴是有道理的。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "echo",
+          "meaning": "回声"
+        },
+        {
+          "word": "confuse",
+          "meaning": "使困惑、弄糊涂"
+        },
+        {
+          "word": "whisper",
+          "meaning": "低语、轻声说"
+        },
+        {
+          "word": "village",
+          "meaning": "村庄"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g5s2-2-q1",
+          "type": "single_choice",
+          "prompt": "What sound helped the fox find his way home?",
+          "speakText": "What sound helped the fox find his way home?",
+          "options": [
+            "The loud thunder",
+            "The gentle bells of the village gate",
+            "A barking dog",
+            "His own echo"
+          ],
+          "answer": "The gentle bells of the village gate",
+          "explanation": "第四段说他听到了村庄大门轻柔的铃铛声（the gentle bells of the village gate）。"
+        },
+        {
+          "id": "en-story-g5s2-2-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出猫头鹰给了小狐狸什么建议。",
+          "speakText": "Stop talking for one minute and listen.",
+          "options": [
+            "继续大声呼喊",
+            "马上爬上高树",
+            "停止说话一分钟并仔细听",
+            "闭上眼睛睡一觉"
+          ],
+          "answer": "停止说话一分钟并仔细听",
+          "explanation": "第三段猫头鹰建议：Stop talking for one minute and listen."
+        },
+        {
+          "id": "en-story-g5s2-2-q3",
+          "type": "true_false",
+          "prompt": "At the end of the story, the fox learned that listening carefully is very important.",
+          "speakText": "At the end of the story, the fox learned that listening carefully is very important.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "对",
+          "explanation": "最后一段寓意：我们有两只耳朵一张嘴是有道理的（学会倾听非常重要）。"
+        }
+      ]
+    }
+  ]
+}

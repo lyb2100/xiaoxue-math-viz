@@ -1,0 +1,188 @@
+{
+  "subject": "english",
+  "grade": 5,
+  "semester": 1,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g5s1-1",
+      "unitId": "english-g5s1-u1",
+      "title": "The Birthday Time Capsule",
+      "level": "L5-A",
+      "lang": "en-US",
+      "summary": "On her eleventh birthday, Maya and her friends write down their future dreams and seal them inside a small tin box.",
+      "paragraphs": [
+        {
+          "text": "It is the twelfth of October, Maya's eleventh birthday. She invites her best friends to a small garden party.",
+          "translation": "十月十二日是玛雅十一岁的生日。她邀请最好的朋友们来参加一场小型花园派对。"
+        },
+        {
+          "text": "After eating the cake, Maya takes out a shiny tin box. \"Let's make a time capsule!\" she says excitedly.",
+          "translation": "吃完蛋糕后，玛雅拿出一个闪闪发光的铁盒。“我们来做一个时间胶囊吧！”她兴奋地说。"
+        },
+        {
+          "text": "Every friend writes a short note about their future job. Leo writes, \"I want to be a pilot and fly across the ocean.\"",
+          "translation": "每位朋友都写了一张关于未来职业的小纸条。利奥写道：“我想当一名飞行员，飞越大海。”"
+        },
+        {
+          "text": "Maya writes, \"I want to be an astronaut!\" Then they both put their notes inside and close the box carefully.",
+          "translation": "玛雅写道：“我想当一名宇航员！”然后他们俩把纸条放进去，小心翼翼地盖好盒子。"
+        },
+        {
+          "text": "They agree to open the box on Maya's twentieth birthday and see how their dreams grow.",
+          "translation": "他们约定在玛雅二十岁生日那天打开盒子，看看梦想是如何发芽成长的。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "capsule",
+          "meaning": "胶囊；密封盒"
+        },
+        {
+          "word": "excitedly",
+          "meaning": "兴奋地"
+        },
+        {
+          "word": "ocean",
+          "meaning": "海洋"
+        },
+        {
+          "word": "agree",
+          "meaning": "同意、约定"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g5s1-1-q1",
+          "type": "single_choice",
+          "prompt": "When is Maya's birthday?",
+          "speakText": "When is Maya's birthday?",
+          "options": [
+            "On the 12th of October",
+            "On the 20th of October",
+            "On the 11th of May",
+            "On the 1st of June"
+          ],
+          "answer": "On the 12th of October",
+          "explanation": "第一段开头写道 It is the twelfth of October, Maya's eleventh birthday."
+        },
+        {
+          "id": "en-story-g5s1-1-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出利奥长大了想成为什么。",
+          "speakText": "Leo wants to be a pilot and fly across the ocean.",
+          "options": [
+            "一名医生",
+            "一名宇航员",
+            "一名飞行员",
+            "一名厨师"
+          ],
+          "answer": "一名飞行员",
+          "explanation": "第三段说 I want to be a pilot（飞行员）。"
+        },
+        {
+          "id": "en-story-g5s1-1-q3",
+          "type": "true_false",
+          "prompt": "Maya and her friends will open the tin box next week.",
+          "speakText": "Maya and her friends will open the tin box next week.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "错",
+          "explanation": "最后一段说他们约定在玛雅二十岁生日（on Maya's twentieth birthday）时打开。"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g5s1-2",
+      "unitId": "english-g5s1-u6",
+      "title": "The Windy Kite Rescue",
+      "level": "L5-A",
+      "lang": "en-US",
+      "summary": "When the wind suddenly blows strongly in Century Park, Sam and his sister follow safety rules to help retrieve a lost kite.",
+      "paragraphs": [
+        {
+          "text": "On Sunday afternoon, Sam and his sister Mia fly a butterfly kite in Century Park. At first, the wind blows gently.",
+          "translation": "星期天下午，山姆和妹妹米娅在世纪公园放蝴蝶风筝。起初，微风轻轻地吹拂着。"
+        },
+        {
+          "text": "Suddenly, dark clouds arrive and the wind blows strongly! The kite string breaks, and the kite flies up into a tall tree.",
+          "translation": "突然，乌云聚集，大风猛烈地刮了起来！风筝线断了，风筝飞进了一棵大树里。"
+        },
+        {
+          "text": "Mia wants to climb the tree, but Sam stops her. \"We mustn't climb tall trees. It is very dangerous!\"",
+          "translation": "米娅想爬树去拿，但山姆拦住了她。“我们绝对不能爬高树，太危险了！”"
+        },
+        {
+          "text": "Instead, they walk to the park guard office and politely ask for help. The guard uses a long pole to bring the kite down safely.",
+          "translation": "于是，他们走到公园管理员办公室，礼貌地寻求帮助。管理员用一根长竿安全地把风筝取了下来。"
+        },
+        {
+          "text": "\"Thank you!\" Sam and Mia smile. They learn that staying calm and safe always comes first.",
+          "translation": "“谢谢您！”山姆和米娅笑着说。他们明白了保持冷静和安全永远是第一位的。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "suddenly",
+          "meaning": "突然"
+        },
+        {
+          "word": "dangerous",
+          "meaning": "危险的"
+        },
+        {
+          "word": "politely",
+          "meaning": "礼貌地"
+        },
+        {
+          "word": "calm",
+          "meaning": "冷静的"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g5s1-2-q1",
+          "type": "single_choice",
+          "prompt": "Where did the butterfly kite land when the string broke?",
+          "speakText": "Where did the butterfly kite land when the string broke?",
+          "options": [
+            "In the river",
+            "In a tall tree",
+            "On a bus",
+            "Inside a shop"
+          ],
+          "answer": "In a tall tree",
+          "explanation": "第二段说 the kite flies up into a tall tree."
+        },
+        {
+          "id": "en-story-g5s1-2-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出谁帮忙把风筝安全取了下来。",
+          "speakText": "The park guard uses a long pole to bring the kite down safely.",
+          "options": [
+            "公园管理员",
+            "消防员",
+            "一位同学",
+            "山姆的爸爸"
+          ],
+          "answer": "公园管理员",
+          "explanation": "第四段说 The guard uses a long pole to bring the kite down safely."
+        },
+        {
+          "id": "en-story-g5s1-2-q3",
+          "type": "true_false",
+          "prompt": "Sam climbed the tall tree to get the kite himself.",
+          "speakText": "Sam climbed the tall tree to get the kite himself.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "错",
+          "explanation": "山姆提醒妹妹不能爬高树，而是去向公园管理员礼貌求助。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "subject": "english",
+  "grade": 2,
+  "semester": 2,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g2s2-1",
+      "unitId": "english-g2s2-u1",
+      "title": "A Rainbow Kite",
+      "level": "L2-B",
+      "lang": "en-US",
+      "summary": "Mia flies a colourful kite with her dad on a windy afternoon and learns to name all its bright colours.",
+      "paragraphs": [
+        {
+          "text": "It is a windy afternoon. Mia and her dad go to the hill with a big kite.",
+          "translation": "这是一个有风的下午。米娅和爸爸带着一只大风筝去小山丘。"
+        },
+        {
+          "text": "\"What colour is your kite, Mia?\" Dad asks. \"It's red, yellow, purple, and blue!\" Mia says.",
+          "translation": "“米娅，你的风筝是什么颜色的？”爸爸问。“它是红、黄、紫和蓝色的！”米娅说。"
+        },
+        {
+          "text": "Mia runs fast and the wind lifts the kite high into the sky. It looks like a little rainbow!",
+          "translation": "米娅快跑起来，风把风筝托得高高的。它看起来像一道小彩虹！"
+        },
+        {
+          "text": "Two white clouds float beside the kite. Mia laughs and waves, \"Fly high, rainbow kite!\"",
+          "translation": "两朵白云飘在风筝旁边。米娅笑着挥手：“飞高吧，彩虹风筝！”"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "windy",
+          "meaning": "有风的"
+        },
+        {
+          "word": "kite",
+          "meaning": "风筝"
+        },
+        {
+          "word": "float",
+          "meaning": "飘浮"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g2s2-1-q1",
+          "type": "single_choice",
+          "prompt": "Where do Mia and her dad go to fly the kite?",
+          "speakText": "Where do Mia and her dad go to fly the kite?",
+          "options": [
+            "To the hill",
+            "To the room",
+            "To the school",
+            "To the shop"
+          ],
+          "answer": "To the hill",
+          "explanation": "第一段说 Mia and her dad go to the hill.（去小山丘）。"
+        },
+        {
+          "id": "en-story-g2s2-1-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出天空中有几朵白云。",
+          "speakText": "Two white clouds float beside the kite.",
+          "options": [
+            "一朵",
+            "两朵",
+            "三朵",
+            "四朵"
+          ],
+          "answer": "两朵",
+          "explanation": "第四段说 Two white clouds（两朵白云）。"
+        },
+        {
+          "id": "en-story-g2s2-1-q3",
+          "type": "true_false",
+          "prompt": "Mia's kite is only black and brown.",
+          "speakText": "Mia's kite is only black and brown.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "错",
+          "explanation": "第二段说风筝是红、黄、紫、蓝色的（red, yellow, purple, and blue）。"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g2s2-2",
+      "unitId": "english-g2s2-u6",
+      "title": "Sam's Happy Morning",
+      "level": "L2-B",
+      "lang": "en-US",
+      "summary": "Sam wakes up at seven o'clock, gets ready all by himself, and arrives at school with a big smile.",
+      "paragraphs": [
+        {
+          "text": "Ring! Ring! Sam gets up at seven o'clock in the morning. Today is Monday.",
+          "translation": "叮铃铃！山姆早上七点钟起床。今天是星期一。"
+        },
+        {
+          "text": "First, he washes his face and brushes his teeth carefully in the bathroom.",
+          "translation": "首先，他在浴室里认真地洗脸和刷牙。"
+        },
+        {
+          "text": "At half past seven, Sam eats warm bread and drinks a cup of milk with Mum.",
+          "translation": "七点半，山姆和妈妈一起吃热乎乎的面包，喝一杯牛奶。"
+        },
+        {
+          "text": "At eight o'clock, Sam says \"Goodbye, Mum!\" and walks to school happily.",
+          "translation": "八点钟，山姆说“再见，妈妈！”，开心地走路去上学。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "carefully",
+          "meaning": "认真地、仔细地"
+        },
+        {
+          "word": "bathroom",
+          "meaning": "浴室、卫生间"
+        },
+        {
+          "word": "warm",
+          "meaning": "温暖的、热乎乎的"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g2s2-2-q1",
+          "type": "single_choice",
+          "prompt": "What time does Sam get up?",
+          "speakText": "What time does Sam get up?",
+          "options": [
+            "At six o'clock",
+            "At seven o'clock",
+            "At eight o'clock",
+            "At nine o'clock"
+          ],
+          "answer": "At seven o'clock",
+          "explanation": "第一段说 Sam gets up at seven o'clock."
+        },
+        {
+          "id": "en-story-g2s2-2-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出山姆几点钟去上学。",
+          "speakText": "At eight o'clock, Sam walks to school happily.",
+          "options": [
+            "七点钟",
+            "七点半",
+            "八点钟",
+            "九点钟"
+          ],
+          "answer": "八点钟",
+          "explanation": "第四段说 At eight o'clock（八点钟）。"
+        },
+        {
+          "id": "en-story-g2s2-2-q3",
+          "type": "true_false",
+          "prompt": "Sam drinks a cup of milk for breakfast.",
+          "speakText": "Sam drinks a cup of milk for breakfast.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "对",
+          "explanation": "第三段说 Sam eats warm bread and drinks a cup of milk."
+        }
+      ]
+    }
+  ]
+}

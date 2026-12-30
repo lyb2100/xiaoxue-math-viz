@@ -1,0 +1,138 @@
+{
+  "subject": "chinese",
+  "grade": 1,
+  "semester": 2,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "cn-story-g1s2-1",
+      "unitId": "chinese-g1s2-u3",
+      "title": "借半把雨伞",
+      "level": "L1-B",
+      "lang": "zh-CN",
+      "summary": "放学突然下起小雨，乐乐主动把自己的小雨伞分一半给忘记带伞的小雨。",
+      "paragraphs": [
+        {
+          "text": "下午放学时，天空飘起了滴答滴答的小雨。同学们纷纷撑开了雨伞。"
+        },
+        {
+          "text": "小雨站在校门口，皱着眉头，因为他今天忘记带伞了。"
+        },
+        {
+          "text": "乐乐走过去，笑着说：“没关系，我们一起撑我的伞回家吧！”"
+        },
+        {
+          "text": "一把伞下挤着两个好朋友，虽然肩膀有点湿，可是心里却暖暖的。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "纷纷",
+          "meaning": "大家一个接一个地做同一件事。"
+        },
+        {
+          "word": "没关系",
+          "meaning": "安慰别人说“不要紧”。"
+        },
+        {
+          "word": "暖暖的",
+          "meaning": "心里觉得很温暖、很高兴。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cn-story-g1s2-1-q1",
+          "type": "single_choice",
+          "prompt": "为什么小雨站在校门口皱着眉头？",
+          "speakText": "为什么小雨站在校门口皱着眉头？",
+          "options": [
+            "他忘记带伞了",
+            "他丢了铅笔",
+            "他不想回家",
+            "他肚子饿了"
+          ],
+          "answer": "他忘记带伞了",
+          "explanation": "第 2 段写明了他今天忘记带伞。"
+        },
+        {
+          "id": "cn-story-g1s2-1-q2",
+          "type": "true_false",
+          "prompt": "乐乐主动和小雨共撑一把伞，是个乐于分享的好伙伴。",
+          "speakText": "判断对错：乐乐主动和小雨共撑一把伞，是个乐于分享的好伙伴。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "和朋友分享雨伞，大家心里都很温暖。"
+        }
+      ]
+    },
+    {
+      "id": "cn-story-g1s2-2",
+      "unitId": "chinese-g1s2-u7",
+      "title": "小闹钟的早操",
+      "level": "L1-B",
+      "lang": "zh-CN",
+      "summary": "小兔学会晚上早睡、听小闹钟早起，从此每天都神气地准时上学。",
+      "paragraphs": [
+        {
+          "text": "以前，小兔早上总爱赖床，常常最后一个跑进教室。"
+        },
+        {
+          "text": "后来，它给自己定了个好习惯：晚上八点半上床睡觉，请小闹钟帮忙。"
+        },
+        {
+          "text": "第二天早上，小闹钟“叮铃铃”一响，小兔马上跳起来伸懒腰。"
+        },
+        {
+          "text": "它开开心心地吃完早饭，背着书包早早到了学校，老师夸它真棒！"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "赖床",
+          "meaning": "醒来了还不想从被窝里起来。"
+        },
+        {
+          "word": "习惯",
+          "meaning": "每天坚持做、慢慢变成自然的事。"
+        },
+        {
+          "word": "马上",
+          "meaning": "立刻、很快地去做。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cn-story-g1s2-2-q1",
+          "type": "single_choice",
+          "prompt": "是谁帮小兔每天早上准时起床的？",
+          "speakText": "是谁帮小兔每天早上准时起床的？",
+          "options": [
+            "小闹钟",
+            "小猫",
+            "小鸟",
+            "大风"
+          ],
+          "answer": "小闹钟",
+          "explanation": "小闹钟“叮铃铃”叫醒了小兔。"
+        },
+        {
+          "id": "cn-story-g1s2-2-q2",
+          "type": "single_choice",
+          "prompt": "小兔改掉赖床习惯后，结果怎么样？",
+          "speakText": "小兔改掉赖床习惯后，结果怎么样？",
+          "options": [
+            "早早到了学校受到表扬",
+            "又迟到了",
+            "忘了背书包",
+            "没有吃早饭"
+          ],
+          "answer": "早早到了学校受到表扬",
+          "explanation": "早睡早起让小兔精神满满，还得到了老师表扬。"
+        }
+      ]
+    }
+  ]
+}

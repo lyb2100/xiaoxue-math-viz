@@ -1,0 +1,188 @@
+{
+  "subject": "english",
+  "grade": 4,
+  "semester": 2,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g4s2-1",
+      "unitId": "english-g4s2-u5",
+      "title": "Amy's Colorful Week",
+      "level": "L4-B",
+      "lang": "en-US",
+      "summary": "Amy shares her weekly timetable and discovers that balancing study, sports, and rest makes every day enjoyable.",
+      "paragraphs": [
+        {
+          "text": "Amy keeps a colorful notebook for her weekly plan. On Monday and Wednesday, she usually goes to the reading club after school.",
+          "translation": "艾米有一本色彩缤纷的笔记本用来记录每周计划。星期一和星期三，她通常放学后去阅读俱乐部。"
+        },
+        {
+          "text": "On Tuesday afternoon, Amy always plays badminton with her best friend Lucy. They love running and laughing on the playground.",
+          "translation": "星期二下午，艾米总是和她最好的朋友露西打羽毛球。她们喜欢在操场上奔跑和欢笑。"
+        },
+        {
+          "text": "Thursday is music day! Amy often practices the piano for thirty minutes before dinner.",
+          "translation": "星期四是音乐日！艾米经常在晚饭前练习三十分钟钢琴。"
+        },
+        {
+          "text": "On Friday evening, she finishes her homework early and helps her parents water the plants on the balcony.",
+          "translation": "星期五晚上，她早早完成作业，帮父母给阳台上的植物浇水。"
+        },
+        {
+          "text": "At the weekend, Amy visits her grandparents on Saturday and rests on Sunday. \"A good plan makes my week happy and easy!\" she says.",
+          "translation": "周末，艾米星期六去看望爷爷奶奶，星期日休息。“好计划让我的一周既开心又轻松！”她说。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "timetable",
+          "meaning": "时间表、日程表"
+        },
+        {
+          "word": "usually",
+          "meaning": "通常"
+        },
+        {
+          "word": "badminton",
+          "meaning": "羽毛球"
+        },
+        {
+          "word": "practice",
+          "meaning": "练习"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g4s2-1-q1",
+          "type": "single_choice",
+          "prompt": "What does Amy usually do on Monday and Wednesday?",
+          "speakText": "What does Amy usually do on Monday and Wednesday?",
+          "options": [
+            "She plays badminton.",
+            "She goes to the reading club.",
+            "She practices the piano.",
+            "She visits her grandparents."
+          ],
+          "answer": "She goes to the reading club.",
+          "explanation": "第一段说：“On Monday and Wednesday, she usually goes to the reading club after school.”"
+        },
+        {
+          "id": "en-story-g4s2-1-q2",
+          "type": "single_choice",
+          "prompt": "How long does Amy practice the piano on Thursday?",
+          "speakText": "How long does Amy practice the piano on Thursday?",
+          "options": [
+            "Ten minutes",
+            "Twenty minutes",
+            "Thirty minutes",
+            "One hour"
+          ],
+          "answer": "Thirty minutes",
+          "explanation": "第三段提到：“Amy often practices the piano for thirty minutes before dinner.”"
+        },
+        {
+          "id": "en-story-g4s2-1-q3",
+          "type": "true_false",
+          "prompt": "Amy visits her grandparents on Sunday.",
+          "speakText": "True or false: Amy visits her grandparents on Sunday.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": "False",
+          "explanation": "第五段说她是星期六看望爷爷奶奶（on Saturday），星期日休息（rests on Sunday）。"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g4s2-2",
+      "unitId": "english-g4s2-u6",
+      "title": "Lanterns and Mooncakes",
+      "level": "L4-B",
+      "lang": "en-US",
+      "summary": "Ben sends a postcard to his pen friend in London to share how his family celebrates the Mid-Autumn Festival in Shanghai.",
+      "paragraphs": [
+        {
+          "text": "Dear Sam, how are you? Yesterday was the Mid-Autumn Festival in China! It is one of my favorite festivals.",
+          "translation": "亲爱的萨姆，你好吗？昨天是中国的中秋节！这是我最喜欢的节日之一。"
+        },
+        {
+          "text": "In the evening, my whole family had a big dinner together. After dinner, we walked along the river with paper lanterns.",
+          "translation": "晚上，我们全家人一起吃了一顿丰盛的晚餐。晚饭后，我们提着纸灯笼沿着河边散步。"
+        },
+        {
+          "text": "The full moon looked like a bright silver plate in the dark sky. Grandma told us the old story of Chang'e.",
+          "translation": "满月在深色的夜空中像一个明亮的银盘。奶奶给我们讲了古老的嫦娥故事。"
+        },
+        {
+          "text": "We also ate sweet mooncakes and juicy pomelos. My favorite mooncake has lotus seed paste inside!",
+          "translation": "我们还吃了甜甜的月饼和多汁的柚子。我最喜欢的月饼里面有莲蓉馅！"
+        },
+        {
+          "text": "What festival do you like best in London? Please write back and tell me! Best wishes, Ben.",
+          "translation": "你在伦敦最喜欢什么节日？请回信告诉我！祝好，本。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "festival",
+          "meaning": "节日"
+        },
+        {
+          "word": "lantern",
+          "meaning": "灯笼"
+        },
+        {
+          "word": "mooncake",
+          "meaning": "月饼"
+        },
+        {
+          "word": "celebrate",
+          "meaning": "庆祝"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g4s2-2-q1",
+          "type": "single_choice",
+          "prompt": "What did the full moon look like in the dark sky?",
+          "speakText": "What did the full moon look like in the dark sky?",
+          "options": [
+            "A red lantern",
+            "A bright silver plate",
+            "A small boat",
+            "A sweet apple"
+          ],
+          "answer": "A bright silver plate",
+          "explanation": "第三段写道：“The full moon looked like a bright silver plate in the dark sky.”"
+        },
+        {
+          "id": "en-story-g4s2-2-q2",
+          "type": "single_choice",
+          "prompt": "What did Ben's family eat at the Mid-Autumn Festival?",
+          "speakText": "What did Ben's family eat at the Mid-Autumn Festival?",
+          "options": [
+            "Dumplings and noodles",
+            "Bread and milk",
+            "Mooncakes and pomelos",
+            "Pizza and cake"
+          ],
+          "answer": "Mooncakes and pomelos",
+          "explanation": "第四段写道：“We also ate sweet mooncakes and juicy pomelos.”"
+        },
+        {
+          "id": "en-story-g4s2-2-q3",
+          "type": "true_false",
+          "prompt": "Ben wrote this postcard to his pen friend in London.",
+          "speakText": "True or false: Ben wrote this postcard to his pen friend in London.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": "True",
+          "explanation": "摘要和最后一段均表明是写给伦敦笔友 Sam 的明信片。"
+        }
+      ]
+    }
+  ]
+}

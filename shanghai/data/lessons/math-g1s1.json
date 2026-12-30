@@ -369,6 +369,210 @@
         }
       ],
       "parentPrompt": "收拾玩具时玩“找形状”游戏：看看家里哪个是圆柱、哪个是长方体！"
+    },
+    {
+      "id": "math-g1s1-u2-l1",
+      "unitId": "math-g1s1-u2",
+      "title": "10 以内加减法与连加连减",
+      "durationMin": 8,
+      "summary": "理解加减法的意义，学会在数射线上跳格子计算，掌握连加、连减与加减混合。",
+      "visualKey": "math-balance",
+      "vizLinks": [
+        {
+          "label": "6 到 10 的认识",
+          "href": "../小学/6到10的认识.html"
+        },
+        {
+          "label": "100 以内加减法",
+          "href": "../小学/100以内加减法.html"
+        }
+      ],
+      "preview": {
+        "question": "树上有 4 只小鸟，又飞来 3 只，后来飞走 2 只，现在还有几只？",
+        "visualKey": "math-balance",
+        "emoji": "🐦",
+        "options": [
+          "5 只",
+          "4 只",
+          "6 只"
+        ],
+        "hint": "先算 4 + 3 = 7，再算 7 - 2。",
+        "answerReveal": "4 + 3 - 2 = 5（只），树上还有 5 只小鸟！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "加减法在数射线上跳",
+          "content": "加法往右跳，数字变大；减法往左跳，数字变小。",
+          "tip": "画一条数射线跳一跳，算题就像玩跳房子一样轻松。"
+        },
+        {
+          "title": "连加连减按顺序算",
+          "content": "从左到右一步一步算，把第一步的得数记在心里或写在下面。",
+          "tip": "比如 2 + 4 + 3：先算 2+4=6，再算 6+3=9。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s1-u2-l1-q1",
+          "type": "single_choice",
+          "prompt": "算一算：3 + 5 - 4 = ?",
+          "speakText": "三加五减四等于几？",
+          "options": [
+            "4",
+            "5",
+            "3",
+            "6"
+          ],
+          "answer": "4",
+          "explanation": "先算 3 + 5 = 8，再算 8 - 4 = 4。"
+        },
+        {
+          "id": "math-g1s1-u2-l1-q2",
+          "type": "fill_blank",
+          "prompt": "在数射线上，从 9 往左跳 3 格，会停在数字 ______。",
+          "speakText": "在数射线上，从 9 往左跳 3 格，会停在数字几？",
+          "answer": "6",
+          "explanation": "往左跳是减法，9 - 3 = 6。"
+        },
+        {
+          "id": "math-g1s1-u2-l1-q3",
+          "type": "true_false",
+          "prompt": "10 - 2 - 3 的结果和 10 - 5 一样。",
+          "speakText": "判断对错：10 减 2 减 3 的结果和 10 减 5 一样。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "10 - 2 - 3 = 8 - 3 = 5；10 - 5 = 5，结果相同。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "数射线口诀",
+          "back": "加法向右跳（变大），减法向左跳（变小）。",
+          "emoji": "📏"
+        },
+        {
+          "front": "加减混合顺序",
+          "back": "从左往右一步一步算，记得先写第一步得数。",
+          "emoji": "➕"
+        }
+      ],
+      "parentPrompt": "拿 10 颗糖果或积木，和孩子玩“我先放几个、再拿走几个，猜猜剩几个”的小游戏。"
+    },
+    {
+      "id": "math-g1s1-u5-l1",
+      "unitId": "math-g1s1-u5",
+      "title": "位置、找规律与加倍减半",
+      "durationMin": 8,
+      "summary": "分清上下前后左右的位置，发现图形和数字规律，认识数墙与加倍减半。",
+      "visualKey": "math-order-tree",
+      "vizLinks": [
+        {
+          "label": "位置",
+          "href": "../小学/位置.html"
+        },
+        {
+          "label": "找规律",
+          "href": "../小学/找规律.html"
+        },
+        {
+          "label": "找规律小游戏",
+          "href": "../游戏/找规律.html"
+        }
+      ],
+      "preview": {
+        "question": "按规律接下去：🔴 🔵 🔴 🔵 🔴 ( )，括号里是什么？",
+        "visualKey": "math-order-tree",
+        "emoji": "🔴",
+        "options": [
+          "🔵",
+          "🔴",
+          "🟢"
+        ],
+        "hint": "看看颜色是不是一个红一个蓝重复出现？",
+        "answerReveal": "红蓝交替重复，下一个是蓝色圆点 🔵！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "找规律先找“一组”",
+          "content": "观察重复出现的部分，用铅笔把每组圈起来，下一项就一目了然。",
+          "tip": "数字规律可以看相邻两个数每次加几或减几。"
+        },
+        {
+          "title": "加倍与减半",
+          "content": "把一个数再加一次就是“加倍”（如 4 加倍是 8）；把总数平均分成两份就是“减半”。",
+          "tip": "记住 1~5 的加倍：2、4、6、8、10。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s1-u5-l1-q1",
+          "type": "single_choice",
+          "prompt": "按规律填数：2、4、6、8、( )。",
+          "speakText": "按规律填数：二、四、六、八，下一个是几？",
+          "options": [
+            "10",
+            "9",
+            "12",
+            "7"
+          ],
+          "answer": "10",
+          "explanation": "每个数都比前一个数多 2，8 + 2 = 10。"
+        },
+        {
+          "id": "math-g1s1-u5-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把左边的数和它“加倍”后的结果连起来：",
+          "speakText": "把左边的数和它加倍后的结果连起来。",
+          "pairs": [
+            {
+              "left": "2 的加倍",
+              "right": "4",
+              "emoji": "✌️"
+            },
+            {
+              "left": "3 的加倍",
+              "right": "6",
+              "emoji": "🎲"
+            },
+            {
+              "left": "4 的加倍",
+              "right": "8",
+              "emoji": "🐙"
+            },
+            {
+              "left": "5 的加倍",
+              "right": "10",
+              "emoji": "👐"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "加倍就是自己加自己：2+2=4，3+3=6，4+4=8，5+5=10。"
+        },
+        {
+          "id": "math-g1s1-u5-l1-q3",
+          "type": "fill_blank",
+          "prompt": "10 的一半（减半）是 ______。",
+          "speakText": "10 的一半是多少？",
+          "answer": "5",
+          "explanation": "因为 5 + 5 = 10，所以 10 减半是 5。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "什么是加倍？",
+          "back": "两个一样的数相加，例如 3 的加倍是 3 + 3 = 6。",
+          "emoji": "✖️"
+        },
+        {
+          "front": "什么是减半？",
+          "back": "把总数平均分成相等的两份，取其中一份。",
+          "emoji": "➗"
+        }
+      ],
+      "parentPrompt": "整理桌上的文具时，让孩子说出铅笔在书本的左边还是右边，橡皮在笔袋的里面还是外面。"
     }
   ]
 }

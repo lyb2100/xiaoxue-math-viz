@@ -323,6 +323,192 @@
         }
       ],
       "parentPrompt": "拿一把小尺子，和孩子一起量一量遥控器、汤勺分别有多少厘米吧！"
+    },
+    {
+      "id": "math-g1s2-u1-l1",
+      "unitId": "math-g1s2-u1",
+      "title": "20 以内复习与数墙推理",
+      "durationMin": 8,
+      "summary": "熟练运用凑十法和破十法做 20 以内加减法，学会用“计算三角”和“数墙”推理。",
+      "visualKey": "math-balance",
+      "vizLinks": [
+        {
+          "label": "凑十法",
+          "href": "../小学/凑十法.html"
+        },
+        {
+          "label": "竖式谜",
+          "href": "../拔高区/shu-shi-mi.html"
+        }
+      ],
+      "preview": {
+        "question": "数墙规则：上面一块砖等于下面两块砖之和。下面两块是 6 和 7，上面是多少？",
+        "visualKey": "math-balance",
+        "emoji": "🧱",
+        "options": [
+          "13",
+          "12",
+          "14"
+        ],
+        "hint": "把 6 和 7 加起来，用凑十法算一算。",
+        "answerReveal": "6 + 7 = 6 + 4 + 3 = 13，上面的砖是 13！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "数墙小秘密",
+          "content": "已知下面两块求上面，用加法；已知上面和一块下面，求另一块用减法。",
+          "tip": "从信息最多的那两块砖开始推算。"
+        },
+        {
+          "title": "计算三角互逆关系",
+          "content": "两个角上的数加起来等于中间的数，减掉一个角就是另一个角。",
+          "tip": "算完用加法反过来检验一下，就不容易出错。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s2-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "数墙上面一块是 15，左下角是 8，右下角是多少？",
+          "speakText": "数墙上面一块是 15，左下角是 8，右下角是多少？",
+          "options": [
+            "7",
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": "7",
+          "explanation": "15 - 8 = 7，因为 8 + 7 = 15。"
+        },
+        {
+          "id": "math-g1s2-u1-l1-q2",
+          "type": "fill_blank",
+          "prompt": "用凑十法计算：9 + 6 = ______。",
+          "speakText": "9 加 6 等于多少？",
+          "answer": "15",
+          "explanation": "把 6 分成 1 和 5，9 + 1 = 10，10 + 5 = 15。"
+        },
+        {
+          "id": "math-g1s2-u1-l1-q3",
+          "type": "true_false",
+          "prompt": "在计算三角里，两个小部分合起来一定等于总数。",
+          "speakText": "判断对错：在计算三角里，两个小部分合起来一定等于总数。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "部分 + 部分 = 总数，总数 - 一部分 = 另一部分。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "数墙口诀",
+          "back": "往上算用加法，往下找空砖用减法。",
+          "emoji": "🧱"
+        },
+        {
+          "front": "凑十歌",
+          "back": "九凑一，八凑二，七凑三来六凑四，五五相凑就满十。",
+          "emoji": "🔟"
+        }
+      ],
+      "parentPrompt": "在纸上画一个 3 层的简单数墙，填上 3 个数，让孩子像小侦探一样把空白砖填满。"
+    },
+    {
+      "id": "math-g1s2-u4-l1",
+      "unitId": "math-g1s2-u4",
+      "title": "100 以内加减法与进退位",
+      "durationMin": 9,
+      "summary": "掌握两位数加减一位数、整十数和两位数竖式计算，理解进位与退位规则。",
+      "visualKey": "math-place-value",
+      "vizLinks": [
+        {
+          "label": "100 以内加减法",
+          "href": "../小学/100以内加减法.html"
+        },
+        {
+          "label": "100 以内加减法二",
+          "href": "../小学/100以内加减法二.html"
+        },
+        {
+          "label": "加减巧算",
+          "href": "../拔高区/qiao-suan-jia-jian.html"
+        }
+      ],
+      "preview": {
+        "question": "计算 36 + 27 时，个位 6 + 7 = 13，十位上要怎么算？",
+        "visualKey": "math-place-value",
+        "emoji": "🧮",
+        "options": [
+          "3 + 2 再加进位的 1",
+          "只算 3 + 2",
+          "直接写 5"
+        ],
+        "hint": "个位满十，要向十位进 1 哦！",
+        "answerReveal": "3 + 2 + 1 = 6，所以 36 + 27 = 63！"
+      },
+      "knowledgePoints": [
+        {
+          "title": "竖式计算三句话",
+          "content": "相同数位要对齐，从个位算起；个位满十向十位进 1。",
+          "tip": "进位的“1”要轻轻写小一点，提醒自己别漏加。"
+        },
+        {
+          "title": "退位减法别忘记",
+          "content": "个位不够减，就从十位退 1 当 10 再减；十位计算时要少 1。",
+          "tip": "可以在十位数字上面点一个小圆点做记号。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "math-g1s2-u4-l1-q1",
+          "type": "single_choice",
+          "prompt": "算一算：45 + 30 = ?",
+          "speakText": "四十五加三十等于多少？",
+          "options": [
+            "75",
+            "48",
+            "65",
+            "85"
+          ],
+          "answer": "75",
+          "explanation": "40 + 30 = 70，再加个位上的 5，结果是 75。"
+        },
+        {
+          "id": "math-g1s2-u4-l1-q2",
+          "type": "fill_blank",
+          "prompt": "算一算：52 - 18 = ______。",
+          "speakText": "五十二减十八等于多少？",
+          "answer": "34",
+          "explanation": "个位 12 - 8 = 4，十位 4 - 1 = 3，结果是 34。"
+        },
+        {
+          "id": "math-g1s2-u4-l1-q3",
+          "type": "true_false",
+          "prompt": "列竖式计算 28 + 34 时，十位 2 + 3 之后还要加上进位的 1。",
+          "speakText": "判断对错：列竖式计算 28 加 34 时，十位 2 加 3 之后还要加上进位的 1。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "正确",
+          "explanation": "个位 8 + 4 = 12 满十进 1，所以十位是 2 + 3 + 1 = 6，结果 62。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "进位加法口诀",
+          "back": "数位对齐，个位算起，满十向十位进 1。",
+          "emoji": "⬆️"
+        },
+        {
+          "front": "退位减法口诀",
+          "back": "个位不够减，向十位借 1 当 10，十位记得少 1。",
+          "emoji": "⬇️"
+        }
+      ],
+      "parentPrompt": "逛超市买两件小零食，让孩子口算一下一共要付多少钱（例如 12 元 + 15 元）。"
     }
   ]
 }

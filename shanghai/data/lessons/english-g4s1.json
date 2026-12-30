@@ -136,6 +136,240 @@
       "parentPrompt": "用英语介绍家里的一位成员：“This is my ... His/Her name is ...”吧！"
     },
     {
+      "id": "english-g4s1-u2-l1",
+      "unitId": "english-g4s1-u2",
+      "title": "Feelings & Jobs Around Us",
+      "durationMin": 9,
+      "summary": "掌握常见情绪形容词与职业词汇，学会用 What does ... do? 询问他人的职业。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "想问“你的爸爸是做什么工作的？”，英语怎么说？",
+        "visualKey": "en-family-school",
+        "emoji": "🚒",
+        "options": [
+          "What does your father do?",
+          "How old is your father?",
+          "Where is your father?"
+        ],
+        "hint": "询问职业用 What does + 第三人称单数 + do?！",
+        "answerReveal": "What does your father do? 回答用 He is a doctor / firefighter / cook."
+      },
+      "knowledgePoints": [
+        {
+          "title": "情绪与职业高频词",
+          "content": "情绪：happy, tired, hungry, thirsty；职业：doctor, firefighter, police officer, cook。",
+          "tip": "读 firefighter 时分成 fire + fighter，立刻记牢。"
+        },
+        {
+          "title": "职业问答句型",
+          "content": "— What does your mother do? — She is a doctor. 记得单数职业前加 a / an。",
+          "tip": "主语是 he/she 时，助动词要用 does。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "People Who Help Us",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Look! This is my aunt Lisa. What does she do?",
+              "translation": "看！这是我的丽莎阿姨。她是做什么工作的？"
+            },
+            {
+              "text": "She is a doctor. She helps sick people every day.",
+              "translation": "她是一名医生。她每天帮助生病的人。"
+            },
+            {
+              "text": "My uncle is a cook. He makes yummy food for us.",
+              "translation": "我的叔叔是一名厨师。他给我们做美味的食物。"
+            },
+            {
+              "text": "They are sometimes tired, but they are always happy!",
+              "translation": "他们有时会累，但总是很开心！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s1-u2-l1-q1",
+          "type": "match_pairs",
+          "prompt": "把英文职业词汇和对应的中文意思连起来：",
+          "speakText": "Match the job words with their Chinese meanings.",
+          "pairs": [
+            {
+              "left": "firefighter",
+              "right": "消防员"
+            },
+            {
+              "left": "doctor",
+              "right": "医生"
+            },
+            {
+              "left": "cook",
+              "right": "厨师"
+            }
+          ],
+          "answer": "firefighter-消防员 / doctor-医生 / cook-厨师",
+          "explanation": "这三个都是本单元核心职业名词。"
+        },
+        {
+          "id": "english-g4s1-u2-l1-q2",
+          "type": "single_choice",
+          "prompt": "— _____ does your uncle do? — He is a police officer.",
+          "speakText": "Blank does your uncle do? He is a police officer.",
+          "options": [
+            "Who",
+            "What",
+            "Where",
+            "How"
+          ],
+          "answer": "What",
+          "explanation": "询问职业的固定句型是 What does ... do?"
+        },
+        {
+          "id": "english-g4s1-u2-l1-q3",
+          "type": "true_false",
+          "prompt": "“I am thirsty. I want some water.” 的意思是“我饿了，我想吃点饭。”",
+          "speakText": "True or false: I am thirsty means I want some water.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "错",
+          "explanation": "thirsty 是“口渴的”，hungry 才是“饥饿的”。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What does she do?",
+          "back": "她是做什么工作的？→ She is a/an + 职业."
+        },
+        {
+          "front": "hungry vs thirsty",
+          "back": "hungry（饿的）配食物；thirsty（渴的）配水"
+        }
+      ],
+      "parentPrompt": "和孩子用英语说说家里 2 位亲人的职业，练习句型“He/She is a ...”。"
+    },
+    {
+      "id": "english-g4s1-u3-l1",
+      "unitId": "english-g4s1-u3",
+      "title": "Relatives & My Family Tree",
+      "durationMin": 9,
+      "summary": "认识 uncle, aunt, cousin 等大家庭称谓，掌握句型 Do you have any ...? 问答。",
+      "visualKey": "en-family-school",
+      "preview": {
+        "question": "英语里“堂兄/表妹”统称哪一个词？",
+        "visualKey": "en-family-school",
+        "emoji": "🌳",
+        "options": [
+          "cousin",
+          "uncle",
+          "aunt"
+        ],
+        "hint": "uncle 是叔叔/舅舅，aunt 是阿姨/姑姑！",
+        "answerReveal": "cousin 可以表示堂兄弟姐妹或表兄弟姐妹。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "亲属称谓词汇",
+          "content": "uncle（叔/伯/舅/姑父/姨父）、aunt（姑/姨/婶/舅妈）、cousin（堂/表兄弟姐妹）。",
+          "tip": "英语里的亲属称谓比中文简单，按辈分记忆很快。"
+        },
+        {
+          "title": "Do you have any ...? 句型",
+          "content": "询问“你有……吗？”：Do you have any cousins? 回答：Yes, I do. / No, I don't.",
+          "tip": "疑问句和否定句里通常用 any，肯定句里常用 some。"
+        }
+      ],
+      "passages": [
+        {
+          "title": "My Big Family",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Hello! I'm Sam. Here is my family tree.",
+              "translation": "你好！我是萨姆。这是我的家庭树。"
+            },
+            {
+              "text": "I have one uncle and one aunt. They live in Shanghai.",
+              "translation": "我有一位叔叔和一位婶婶。他们住在上海。"
+            },
+            {
+              "text": "Do you have any cousins? Yes, I have two cousins, Leo and Amy.",
+              "translation": "你有堂兄弟姐妹吗？有的，我有两个堂兄妹，利奥和艾米。"
+            },
+            {
+              "text": "We often play together on Sunday. I love my family!",
+              "translation": "我们经常在星期日一起玩。我爱我的家人！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s1-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "— Do you have _____ cousins? — Yes, I have one cousin.",
+          "speakText": "Do you have blank cousins? Yes, I have one cousin.",
+          "options": [
+            "a",
+            "an",
+            "any",
+            "is"
+          ],
+          "answer": "any",
+          "explanation": "在一般疑问句中，复数名词前常用 any 表示“一些、任何”。"
+        },
+        {
+          "id": "english-g4s1-u3-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把亲属英文词和对应的中文分类连起来：",
+          "speakText": "Match the family words.",
+          "pairs": [
+            {
+              "left": "uncle",
+              "right": "叔叔 / 舅舅"
+            },
+            {
+              "left": "aunt",
+              "right": "阿姨 / 姑姑"
+            },
+            {
+              "left": "cousin",
+              "right": "堂(表)兄弟姐妹"
+            }
+          ],
+          "answer": "uncle-叔叔/舅舅 / aunt-阿姨/姑姑 / cousin-堂(表)兄弟姐妹",
+          "explanation": "记住这三个称谓就能介绍完整的大家庭树。"
+        },
+        {
+          "id": "english-g4s1-u3-l1-q3",
+          "type": "true_false",
+          "prompt": "回答“Do you have any aunts?”时，肯定回答是“Yes, I do.”。",
+          "speakText": "True or false: Yes, I do is the positive answer to Do you have any aunts?",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "对",
+          "explanation": "以 Do 开头的疑问句，肯定回答用 Yes, I do.，否定用 No, I don't."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Do you have any cousins?",
+          "back": "你有堂/表兄弟姐妹吗？→ Yes, I do. / No, I don't."
+        },
+        {
+          "front": "some vs any",
+          "back": "肯定句常用 some，疑问句和否定句常用 any"
+        }
+      ],
+      "parentPrompt": "和孩子在纸上画一棵简单的英文 Family Tree，标出 grandparents、uncle、aunt 和 cousin。"
+    },
+    {
       "id": "english-g4s1-u4-l1",
       "unitId": "english-g4s1-u4",
       "title": "Around My Home & Prepositions",
@@ -269,6 +503,139 @@
         }
       ],
       "parentPrompt": "回家路上，让孩子用“There is a ... beside/near ...”描述小区门口的 2 处地方。"
+    },
+    {
+      "id": "english-g4s1-u5-l1",
+      "unitId": "english-g4s1-u5",
+      "title": "On the Farm & Phonics (a_e / i_e)",
+      "durationMin": 8,
+      "summary": "掌握农场动植物词汇和常见禁止祈使句，学习长元音 a_e、i_e 的自然拼读规律。",
+      "visualKey": "en-phonics",
+      "preview": {
+        "question": "在农场里看见“请不要乱扔垃圾”的提示牌，上面写着什么？",
+        "visualKey": "en-phonics",
+        "emoji": "🚜",
+        "options": [
+          "Don't litter.",
+          "Don't swim.",
+          "Don't sing."
+        ],
+        "hint": "litter 的意思是“乱扔垃圾”！",
+        "answerReveal": "Don't litter. 表示“不要乱扔垃圾”，Don't + 动词原形表示禁止。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "祈使句表达禁止与提醒",
+          "content": "Don't litter.（不要乱扔垃圾）Don't walk on the grass.（不要践踏草坪）Don't open the gate.（不要打开门）。",
+          "tip": "Don't 后面一定要接动词原形！"
+        },
+        {
+          "title": "长元音拼读 a_e 与 i_e",
+          "content": "a_e 发字母 A 的本音 /eɪ/：cake, lake, gate；i_e 发字母 I 的本音 /aɪ/：kite, bike, five。",
+          "tip": "结尾的 e 不发音，是“魔法 e”，让前面的元音读本音！"
+        }
+      ],
+      "passages": [
+        {
+          "title": "Rules on the Farm",
+          "lang": "en-US",
+          "sentences": [
+            {
+              "text": "Welcome to our farm! You can see pigs, sheep, and hens.",
+              "translation": "欢迎来到我们的农场！你可以看到猪、绵羊和母鸡。"
+            },
+            {
+              "text": "Look at the big gate. Please don't open it.",
+              "translation": "看这扇大门。请不要打开它。"
+            },
+            {
+              "text": "Don't walk on the grass, and don't litter here.",
+              "translation": "不要踩踏草坪，也不要在这里乱扔垃圾。"
+            },
+            {
+              "text": "Be polite and have a nice day near the lake!",
+              "translation": "做个有礼貌的游客，在湖边度过愉快的一天！"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "english-g4s1-u5-l1-q1",
+          "type": "classify_bins",
+          "prompt": "把下面的单词按“魔法 e”发音规则分到正确的桶里：",
+          "speakText": "Sort the words by their vowel sounds: a_e or i_e.",
+          "bins": [
+            {
+              "id": "ae",
+              "label": "a_e /eɪ/",
+              "emoji": "🎂"
+            },
+            {
+              "id": "ie",
+              "label": "i_e /aɪ/",
+              "emoji": "🪁"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "cake",
+              "binId": "ae"
+            },
+            {
+              "text": "gate",
+              "binId": "ae"
+            },
+            {
+              "text": "kite",
+              "binId": "ie"
+            },
+            {
+              "text": "bike",
+              "binId": "ie"
+            }
+          ],
+          "answer": "a_e: cake, gate / i_e: kite, bike",
+          "explanation": "结尾的魔法 e 不发音，让前面的 a 读 /eɪ/、i 读 /aɪ/。"
+        },
+        {
+          "id": "english-g4s1-u5-l1-q2",
+          "type": "single_choice",
+          "prompt": "Don't _____ on the grass.",
+          "speakText": "Don't blank on the grass.",
+          "options": [
+            "walk",
+            "walks",
+            "walking",
+            "walked"
+          ],
+          "answer": "walk",
+          "explanation": "否定祈使句结构为 Don't + 动词原形。"
+        },
+        {
+          "id": "english-g4s1-u5-l1-q3",
+          "type": "true_false",
+          "prompt": "名词 sheep 的复数形式还是 sheep，不用加 s。",
+          "speakText": "True or false: The plural of sheep is still sheep.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "对",
+          "explanation": "sheep 单复数同形：one sheep, five sheep。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Don't walk on the grass.",
+          "back": "不要踩踏草坪。（Don't + 动词原形）"
+        },
+        {
+          "front": "魔法 e 规则",
+          "back": "a_e 读 /eɪ/ (cake, gate)；i_e 读 /aɪ/ (kite, bike)"
+        }
+      ],
+      "parentPrompt": "周末去公园散步时，和孩子找 2 块提示牌，试试用“Don't ...”把它们翻译成英文。"
     },
     {
       "id": "english-g4s1-u6-l1",

@@ -1,0 +1,172 @@
+{
+  "subject": "english",
+  "grade": 2,
+  "semester": 1,
+  "reviewStatus": "ai_draft_pending_review",
+  "stories": [
+    {
+      "id": "en-story-g2s1-1",
+      "unitId": "english-g2s1-u1",
+      "title": "Good Morning, Sunny Park!",
+      "level": "L2-A",
+      "lang": "en-US",
+      "summary": "Alice walks to Sunny Park in the morning and greets her friends and a cute little dog.",
+      "paragraphs": [
+        {
+          "text": "It is a sunny morning. Alice takes her red bag and walks to the park.",
+          "translation": "这是一个阳光明媚的早上。爱丽丝拿着她的红书包走到公园。"
+        },
+        {
+          "text": "At the gate, she sees her friend Danny. \"Good morning, Danny! How are you?\" she asks.",
+          "translation": "在门口，她看见了朋友丹尼。“早上好，丹尼！你好吗？”她问。"
+        },
+        {
+          "text": "\"I'm fine, thank you!\" Danny smiles. He has a small apple in his hand.",
+          "translation": "“我很好，谢谢你！”丹尼笑着说。他手里拿着一个小苹果。"
+        },
+        {
+          "text": "Woof! Woof! A brown dog runs to them. Alice says, \"Hello, little dog! Let's play!\"",
+          "translation": "汪！汪！一只棕色的小狗跑向他们。爱丽丝说：“你好，小狗！我们一起玩吧！”"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "sunny",
+          "meaning": "晴朗的、阳光明媚的"
+        },
+        {
+          "word": "gate",
+          "meaning": "大门"
+        },
+        {
+          "word": "smile",
+          "meaning": "微笑"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g2s1-1-q1",
+          "type": "single_choice",
+          "prompt": "What colour is Alice's bag?",
+          "speakText": "What colour is Alice's bag?",
+          "options": [
+            "Blue",
+            "Red",
+            "Green",
+            "Yellow"
+          ],
+          "answer": "Red",
+          "explanation": "第一段说 Alice takes her red bag.（爱丽丝的书包是红色的）。"
+        },
+        {
+          "id": "en-story-g2s1-1-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出丹尼手里拿着什么。",
+          "speakText": "Danny has a small apple in his hand.",
+          "options": [
+            "一根香蕉",
+            "一只小狗",
+            "一个小苹果",
+            "一本书"
+          ],
+          "answer": "一个小苹果",
+          "explanation": "第三段说 He has a small apple in his hand."
+        },
+        {
+          "id": "en-story-g2s1-1-q3",
+          "type": "true_false",
+          "prompt": "Alice says \"Good night!\" to Danny at the gate.",
+          "speakText": "Alice says Good night to Danny at the gate.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "错",
+          "explanation": "现在是早上，爱丽丝说的是 \"Good morning, Danny!\"（早上好）。"
+        }
+      ]
+    },
+    {
+      "id": "en-story-g2s1-2",
+      "unitId": "english-g2s1-u6",
+      "title": "Count the Forest Friends",
+      "level": "L2-A",
+      "lang": "en-US",
+      "summary": "Ben and Kitty visit a green forest and count foxes, hippos, and playful monkeys together.",
+      "paragraphs": [
+        {
+          "text": "Today Ben and Kitty visit a big green forest. They want to count the animals.",
+          "translation": "今天本和基蒂去了一片大大的绿森林。他们想数一数动物。"
+        },
+        {
+          "text": "\"Look! One little fox is behind the tree,\" Kitty whispers.",
+          "translation": "“看！一只小狐狸在树后面，”基蒂小声说。"
+        },
+        {
+          "text": "Near the river, Ben sees two big hippos. They like swimming in the cool water.",
+          "translation": "在河边，本看见两只大河马。它们喜欢在凉凉的水里游泳。"
+        },
+        {
+          "text": "Up in the tree, four monkeys jump and laugh. \"One, two, three, four! What a happy forest!\"",
+          "translation": "在树上，四只猴子又跳又笑。“一、二、三、四！多快乐的森林啊！”"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "forest",
+          "meaning": "森林"
+        },
+        {
+          "word": "count",
+          "meaning": "数数"
+        },
+        {
+          "word": "cool",
+          "meaning": "凉爽的"
+        }
+      ],
+      "questions": [
+        {
+          "id": "en-story-g2s1-2-q1",
+          "type": "single_choice",
+          "prompt": "How many hippos does Ben see near the river?",
+          "speakText": "How many hippos does Ben see near the river?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": "Two",
+          "explanation": "第三段说 Ben sees two big hippos.（两只大河马）。"
+        },
+        {
+          "id": "en-story-g2s1-2-q2",
+          "type": "listen_choice",
+          "prompt": "听句子，选出树上有几只猴子。",
+          "speakText": "Four monkeys jump and laugh in the tree.",
+          "options": [
+            "一只",
+            "两只",
+            "三只",
+            "四只"
+          ],
+          "answer": "四只",
+          "explanation": "第四段说 four monkeys（四只猴子）。"
+        },
+        {
+          "id": "en-story-g2s1-2-q3",
+          "type": "true_false",
+          "prompt": "The little fox is in the river.",
+          "speakText": "The little fox is in the river.",
+          "options": [
+            "对",
+            "错"
+          ],
+          "answer": "错",
+          "explanation": "第二段说小狐狸在树后面（behind the tree），河里的是大河马。"
+        }
+      ]
+    }
+  ]
+}

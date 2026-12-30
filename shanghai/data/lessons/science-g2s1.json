@@ -363,6 +363,215 @@
         }
       ],
       "parentPrompt": "今晚扔垃圾时，请孩子当“分类小督导”，看看家里每样垃圾有没有投对！"
+    },
+    {
+      "id": "science-g2s1-u1-l1",
+      "unitId": "science-g2s1-u1",
+      "title": "我们的地球家园：土壤、太阳与月亮",
+      "durationMin": 8,
+      "summary": "认识土壤里生活着哪些小生命，了解太阳早中晚方向变化和月亮形状的变化现象。",
+      "visualKey": "sci-generic",
+      "preview": {
+        "question": "我们每天看到的月亮形状会一直保持圆圆的吗？",
+        "visualKey": "sci-generic",
+        "emoji": "🌙",
+        "options": [
+          "不会，有时弯有时圆",
+          "每天都完全一样",
+          "只有白天才能看到"
+        ],
+        "hint": "想想中秋节的圆月和月牙儿。",
+        "answerReveal": "不会！月相会从弯弯的月牙慢慢变成圆月再变弯。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "土壤是植物的家",
+          "content": "土壤里不仅有沙粒、枯叶和水，还有蚯蚓、蚂蚁等小动物，为植物提供养分。",
+          "tip": "观察土壤后记得把小动物放回自然。"
+        },
+        {
+          "title": "太阳位置与月相变化",
+          "content": "早晨太阳在东边，中午偏南，傍晚在西边；月亮形状每天会有规律地变化。",
+          "tip": "连续观察一周月亮，就能发现它的神奇变化。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g2s1-u1-l1-q1",
+          "type": "single_choice",
+          "prompt": "傍晚太阳快下山的时候，它通常出现在（ ）方。",
+          "speakText": "傍晚太阳快下山的时候，它通常出现在哪个方向？",
+          "options": [
+            "东",
+            "西",
+            "北",
+            "头顶"
+          ],
+          "answer": "西",
+          "explanation": "太阳东升西落，傍晚在西边。"
+        },
+        {
+          "id": "science-g2s1-u1-l1-q2",
+          "type": "true_false",
+          "prompt": "土壤里只有泥土和石头，没有任何小生命。",
+          "speakText": "判断对错：土壤里没有任何小生命。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": "错误",
+          "explanation": "土壤里生活着蚯蚓、蚂蚁、小虫子等许多生物。"
+        },
+        {
+          "id": "science-g2s1-u1-l1-q3",
+          "type": "classify_bins",
+          "prompt": "把下面的自然事物分进“地面上的地球家园”和“天空中的天体”：",
+          "speakText": "把下面的事物分进地面上的地球家园和天空中的天体。",
+          "bins": [
+            {
+              "id": "earth",
+              "label": "地面上",
+              "emoji": "🌱"
+            },
+            {
+              "id": "sky",
+              "label": "天空中",
+              "emoji": "🌌"
+            }
+          ],
+          "cardAssignments": [
+            {
+              "text": "土壤",
+              "emoji": "🪨",
+              "binId": "earth"
+            },
+            {
+              "text": "小草",
+              "emoji": "🌿",
+              "binId": "earth"
+            },
+            {
+              "text": "太阳",
+              "emoji": "☀️",
+              "binId": "sky"
+            },
+            {
+              "text": "月亮",
+              "emoji": "🌙",
+              "binId": "sky"
+            }
+          ],
+          "answer": "classified",
+          "explanation": "土壤和小草在地面上；太阳和月亮在天空中。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "太阳东升西落",
+          "back": "早晨在东，中午偏南，傍晚在西。",
+          "emoji": "🌅"
+        },
+        {
+          "front": "土壤里有什么？",
+          "back": "沙粒、枯叶、水分、空气以及蚯蚓蚂蚁等小动物。",
+          "emoji": "🪱"
+        }
+      ],
+      "parentPrompt": "连续三个晴朗的晚上，陪孩子抬头看看月亮，用笔画出它的形状。"
+    },
+    {
+      "id": "science-g2s1-u3-l1",
+      "unitId": "science-g2s1-u3",
+      "title": "比较材料性能与做小帽子",
+      "durationMin": 8,
+      "summary": "对比纸、布、塑料和金属的硬度、防水性与轻重，理解不同用途要选合适的材料。",
+      "visualKey": "sci-materials",
+      "preview": {
+        "question": "如果想做一顶下雨天戴的“防水小帽子”，选哪种材料最合适？",
+        "visualKey": "sci-materials",
+        "emoji": "🧢",
+        "options": [
+          "塑料",
+          "普通餐巾纸",
+          "干棉花"
+        ],
+        "hint": "下雨天需要水滴不会渗进去的材料。",
+        "answerReveal": "塑料！塑料防水又轻便，最适合做雨衣雨帽。"
+      },
+      "knowledgePoints": [
+        {
+          "title": "材料的特性不同",
+          "content": "塑料防水轻便、金属坚硬结实、布柔软透气、纸容易折叠但怕水。",
+          "tip": "可以用看、摸、滴水的方法测试材料。"
+        },
+        {
+          "title": "按需要选材料",
+          "content": "遮阳帽要轻便透气（草编/布）；安全帽要坚硬结实（硬塑料/金属）。",
+          "tip": "没有最好的材料，只有最合适的材料。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "science-g2s1-u3-l1-q1",
+          "type": "single_choice",
+          "prompt": "下列材料中，防水本领最强的是（ ）。",
+          "speakText": "下列材料中，防水本领最强的是哪一种？",
+          "options": [
+            "普通打印纸",
+            "塑料薄膜",
+            "棉布手帕",
+            "干海绵"
+          ],
+          "answer": "塑料薄膜",
+          "explanation": "塑料不吸水、不渗水，防水本领最强。"
+        },
+        {
+          "id": "science-g2s1-u3-l1-q2",
+          "type": "match_pairs",
+          "prompt": "把帽子功能和最合适的材料连成一对：",
+          "speakText": "把帽子的功能和最合适的材料连成一对。",
+          "pairs": [
+            {
+              "left": "下雨天防水帽",
+              "right": "塑料",
+              "emoji": "🌧️"
+            },
+            {
+              "left": "夏天遮阳透气帽",
+              "right": "草编或棉布",
+              "emoji": "☀️"
+            },
+            {
+              "left": "冬天保暖毛线帽",
+              "right": "毛线",
+              "emoji": "❄️"
+            }
+          ],
+          "answer": "matched",
+          "explanation": "根据不同用途挑选具有对应性能的材料。"
+        },
+        {
+          "id": "science-g2s1-u3-l1-q3",
+          "type": "fill_blank",
+          "prompt": "用铁、铝等做的材料统称为______，它们通常比较坚硬结实。",
+          "speakText": "用铁、铝等做的材料统称为什么？",
+          "answer": "金属",
+          "explanation": "铁、铝、铜等都属于金属材料，坚硬且有光泽。"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "防水小测试",
+          "back": "各滴一滴水，看水珠是滚开还是渗进去。",
+          "emoji": "💧"
+        },
+        {
+          "front": "选材金原则",
+          "back": "看用途选特性：雨天选防水，冬天选保暖。",
+          "emoji": "🛠️"
+        }
+      ],
+      "parentPrompt": "在家里找三样物品（杯子、勺子、毛巾），说说它们分别是什么材料做的、为什么选这种材料。"
     }
   ]
 }
